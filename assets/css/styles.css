@@ -102,14 +102,12 @@ svg{ fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; str
 
 .sec-head{ max-width:760px; margin-bottom:clamp(30px,5vw,54px); }
 .sec-head--center{ margin-inline:auto; text-align:center; }
+/* section label: plain, small, muted (no dash, no caps, no tracking) */
 .eyebrow{
-  display:inline-flex; align-items:center; gap:10px;
-  color:var(--brand-deep); font-weight:800; font-size:13.5px; letter-spacing:.14em; text-transform:uppercase;
-  margin-bottom:14px;
+  display:block; color:var(--text-2); font-weight:600; font-size:var(--fs-sm);
+  letter-spacing:0; text-transform:none; line-height:1.5;
+  margin-bottom:8px;
 }
-html[lang="ar"] .eyebrow{ letter-spacing:.02em; font-size:14px; }
-.eyebrow::before{ content:""; width:26px; height:3px; border-radius:3px; background:var(--brand); flex:none; }
-.eyebrow--center::after{ content:""; width:26px; height:3px; border-radius:3px; background:var(--brand); flex:none; }
 .lead{ color:var(--text-2); font-size:var(--fs-lead); line-height:1.85; margin:0; }
 .section--dark .lead{ color:#A9AFB8; }
 
@@ -292,8 +290,9 @@ html[lang="ar"] .site-nav a{ font-size:15.5px; }
 html[lang="ar"] .hero h1{ letter-spacing:0; }
 .hero h1 .hl{
   font-style:normal; position:relative; white-space:nowrap;
-  background:linear-gradient(90deg,#FF6A5C,#FFC15C 55%,#FFD97A);
-  -webkit-background-clip:text; background-clip:text; color:transparent;
+  color:var(--brand);
+  /* soft dark halo keeps the brand red readable over light parts of the photo */
+  text-shadow:0 0 6px rgba(20,22,26,.6), 0 0 18px rgba(20,22,26,.85), 0 0 34px rgba(20,22,26,.6);
 }
 .hero h1 .hl::after{
   content:""; position:absolute; inset-inline:0; bottom:.06em; height:.14em;
@@ -445,11 +444,6 @@ html[lang="ar"] .stat-label{ font-size:14.5px; }
 .services-grid{ display:grid; grid-template-columns:.9fr 2sc; }
 .svc-layout{ display:grid; grid-template-columns:380px 1fr; gap:clamp(24px,4vw,56px); align-items:start; }
 .svc-intro{ position:sticky; top:calc(var(--header-h) + 24px); }
-.svc-intro .big-num{
-  font-size:clamp(58px,7vw,92px); font-weight:800; color:var(--paper-3);
-  line-height:1; letter-spacing:-.03em;
-  -webkit-text-stroke:2px var(--brand-hot); color:transparent;
-}
 .svc-list{ border-top:1px solid var(--line); }
 .svc-row{
   display:grid; grid-template-columns:64px 1fr auto; gap:18px; align-items:center;
@@ -508,6 +502,14 @@ html[lang="ar"] .stat-label{ font-size:14.5px; }
 [dir="rtl"] .rail-hint svg{ transform:scaleX(-1); }
 [dir="rtl"] .rail-hint svg{ animation-name:swipeHintRtl; }
 @keyframes swipeHintRtl{ 0%,100%{ transform:scaleX(-1) translateX(0);} 50%{ transform:scaleX(-1) translateX(-7px);} }
+/* desktop: all 8 equipment cards visible as a 4 x 2 grid; the swipe rail stays below 1080px */
+@media (min-width:1080px){
+  .equip-rail{
+    grid-auto-flow:row; grid-template-columns:repeat(4, minmax(0, 1fr)); grid-auto-columns:auto;
+    overflow:visible; scroll-snap-type:none; padding:0;
+  }
+  .rail-hint{ display:none; }
+}
 .safety-note{
   margin-top:26px; display:flex; align-items:center; justify-content:center; gap:10px;
   color:var(--brand-deep); font-weight:800;
@@ -836,7 +838,6 @@ html.no-io .rv.in{ transition:none; }
 .svc-intro .vmv-card{ padding:18px 18px; }
 .svc-intro .vmv-card .vmv-ico{ width:40px; height:40px; margin-bottom:10px; }
 .svc-intro .vmv-card h3{ margin-bottom:5px; }
-.svc-intro .big-num{ margin-top:26px; }
 @media (max-width:1080px){ .svc-intro .vmv{ grid-template-columns:repeat(3,1fr); } }
 @media (max-width:620px){ .svc-intro .vmv{ grid-template-columns:1fr; } }
 
@@ -851,8 +852,10 @@ html.lang-fade body{ animation:langFade .5s var(--e); }
 
 /* featured works mosaic */
 .feat-grid{ display:grid; grid-template-columns:1.6fr 1fr; gap:16px; }
-.feat-grid figure{
-  margin:0; position:relative; overflow:hidden; border-radius:var(--r-l);
+/* each featured photo is a button that opens the lightbox */
+.feat-grid .feat-item{
+  display:block; width:100%; margin:0; padding:0; border:0; font:inherit; color:inherit; cursor:zoom-in;
+  position:relative; overflow:hidden; border-radius:var(--r-l);
   background:var(--paper-3); aspect-ratio:16/10;
 }
 /* main photo fills the height of the two stacked photos beside it */
@@ -860,19 +863,22 @@ html.lang-fade body{ animation:langFade .5s var(--e); }
 /* wide photo: a cinematic strip, never taller than 460px */
 .feat-grid .feat-item--wide{ grid-column:1/-1; aspect-ratio:21/9; max-height:460px; width:100%; }
 .feat-item--wide img{ object-position:center 62%; }
-.feat-grid figure img{
+.feat-grid .feat-item img{
   position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
   transition:transform .8s var(--e-out);
 }
-.feat-grid figure:hover img{ transform:scale(1.045); }
-.feat-grid figcaption{
-  position:absolute; inset-block-end:0; inset-inline:0; z-index:2;
+.feat-grid .feat-item:hover img{ transform:scale(1.045); }
+.feat-grid .feat-cap{
+  position:absolute; inset-block-end:0; inset-inline:0; z-index:2; display:block; text-align:start;
   padding:40px 20px 16px; color:#fff; font-weight:700; font-size:var(--fs-sm); line-height:1.4;
   background:linear-gradient(to top, rgba(20,22,26,.72), transparent);
 }
+/* gallery thumbnails follow the featured photos inside the same section */
+.gal-intro{ margin:clamp(30px,4vw,44px) 0 16px; color:var(--text-2); font-size:var(--fs-sm); text-align:start; }
+.anchor-alias{ display:block; height:0; scroll-margin-top:calc(var(--header-h) + 12px); }
 @media (max-width:900px){
   .feat-grid{ grid-template-columns:1fr 1fr; gap:12px; }
-  .feat-grid figure{ aspect-ratio:4/3; }
+  .feat-grid .feat-item{ aspect-ratio:4/3; }
   .feat-grid .feat-item--main{ grid-row:auto; grid-column:1/-1; aspect-ratio:16/9; height:auto; }
   .feat-grid .feat-item--wide{ aspect-ratio:16/9; max-height:none; }
 }
@@ -917,7 +923,7 @@ html.lang-fade body{ animation:langFade .5s var(--e); }
 .xl-toggle .ico{ width:20px; height:20px; }
 
 /* dark-section contrast fixes */
-.section--dark .eyebrow{ color:#FF8A7A; }
+.section--dark .eyebrow{ color:#A9AFB8; }
 .section--dark .step{ background:rgba(255,255,255,.045); border-color:#2C3037; }
 .section--dark .step p{ color:#B9BFC7; }
 

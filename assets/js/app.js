@@ -1,6 +1,6 @@
 /* =========================================================
    Al Mazboura — app logic
-   i18n (AR rtl / EN ltr), menu, reveals, counters, lightbox,
+   i18n (AR rtl / EN ltr), menu, reveals, lightbox,
    FAQ, form → mailto/WhatsApp, back-to-top. No dependencies.
    ========================================================= */
 (function () {
@@ -141,7 +141,7 @@
   panel.addEventListener('click', function (e) { if (e.target === panel) closeMenu(); });
   $$('.mobile-link').forEach(function (a) { a.addEventListener('click', closeMenu); });
 
-  /* ---------------- 4. Scroll reveals + counters ---------------- */
+  /* ---------------- 4. Scroll reveals ---------------- */
 
   var reducedIO = !('IntersectionObserver' in window) || RM;
 
@@ -157,28 +157,7 @@
       });
     }, { threshold: 0.12, rootMargin: '0px 0px -8% 0px' });
     $$('.rv').forEach(function (el) { io.observe(el); });
-
-    var fmt = function (n) { return n.toLocaleString('en-US'); };
-    var runCount = function (el) {
-      var end = parseInt(el.getAttribute('data-count'), 10) || 0;
-      var suf = el.getAttribute('data-suffix') || '';
-      var t0 = window.performance.now();
-      var dur = 1500;
-      (function tick(t) {
-        var p = Math.min(1, (t - t0) / dur);
-        var eased = 1 - Math.pow(1 - p, 3);
-        el.textContent = fmt(Math.round(end * eased)) + suf;
-        if (p < 1) window.requestAnimationFrame(tick);
-      })(t0);
-    };
-    var cio = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) {
-        if (!en.isIntersecting) return;
-        runCount(en.target);
-        cio.unobserve(en.target);
-      });
-    }, { threshold: 0.5 });
-    $$('[data-count]').forEach(function (el) { cio.observe(el); });
+    // stats show their final values as written in the HTML (no count-up animation)
   }
 
   /* ---------------- 5. Active section in nav ---------------- */
@@ -207,7 +186,8 @@
 
   /* ---------------- 6. Gallery lightbox ---------------- */
 
-  var galItems = $$('#galGrid .gal-item');
+  // every photo in the "our work" section: featured photos first, then the gallery (document order)
+  var galItems = $$('#work .feat-item, #galGrid .gal-item');
   var lb = $('#lightbox');
   var lbImg = $('#lbImg');
   var lbCap = $('#lbCap');
@@ -220,7 +200,7 @@
     var im = $('img', it);
     lbImg.src = im.currentSrc || im.src;
     lbImg.alt = it.getAttribute('aria-label') || im.alt;
-    lbCap.textContent = $('.gal-cap', it).textContent;
+    lbCap.textContent = $('.gal-cap, .feat-cap', it).textContent;
     lbCount.textContent = (idx + 1) + ' / ' + galItems.length;
   }
   function lbOpen(i) {
