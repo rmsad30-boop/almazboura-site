@@ -128,7 +128,7 @@ html[lang="ar"] .btn{ font-size:16px; }
 .btn .ico{ width:18px; height:18px; flex:none; }
 .btn:hover{ background:var(--brand-ink); color:#fff; transform:translateY(-2px); box-shadow:var(--shadow-red); }
 .btn:active{ transform:translateY(0) scale(.985); }
-.btn--ghost{ background:transparent; color:var(--ink); border-color:#3A3E46; }
+.btn--ghost{ background:rgba(255,255,255,.06); color:#fff; border-color:rgba(255,255,255,.55); }
 .btn--ghost:hover{ background:rgba(255,255,255,.08); border-color:#5A6069; color:#fff; box-shadow:none; }
 .btn--outline{ --btn-bg:transparent; color:var(--brand-deep); border-color:#C6282894; background:transparent; box-shadow:none; }
 .btn--outline:hover{ color:#fff; background:var(--brand-deep); transform:translateY(-2px); }
