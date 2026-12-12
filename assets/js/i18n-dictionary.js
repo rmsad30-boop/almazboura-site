@@ -254,7 +254,12 @@
       'footer.li.aria': 'Al Mazboura Logistics on LinkedIn',
       'footer.wa.aria': 'Contact us on WhatsApp',
       'footer.rights': 'All rights reserved.',
-      'btn.top': 'Back to top'
+      'btn.top': 'Back to top',
+
+      'abar.label': 'Quick contact',
+      'abar.call': 'Call',
+      'abar.wa': 'WhatsApp',
+      'abar.quote': 'Quote'
     },
 
     ar: {
@@ -501,7 +506,12 @@
       'footer.li.aria': 'شركة المزبورة للخدمات اللوجستية على لينكدإن',
       'footer.wa.aria': 'تواصل معنا عبر واتساب',
       'footer.rights': 'جميع الحقوق محفوظة.',
-      'btn.top': 'العودة إلى الأعلى'
+      'btn.top': 'العودة إلى الأعلى',
+
+      'abar.label': 'تواصل سريع',
+      'abar.call': 'اتصل',
+      'abar.wa': 'واتساب',
+      'abar.quote': 'عرض سعر'
     }
   };
 
