@@ -223,17 +223,17 @@ deck = "Flatbed trailer, 12–13 m"
 cap = "On our 12 to 13 m flatbeds a truck usually carries two large-diameter pipes; smaller pipes travel in bundles. Diagram, not to scale."
 
 [schematics.steel.ar]
-title = "رسم توضيحي: لفائف حديد في مهودها مربوطة بالسلاسل، وألواح حديد مرصوصة مسطحة على تريلا سطحة"
-side = "منظر جانبي: لفائف في مهودها وألواح مسطحة"
-end = "تفصيل: لفيفة في مهدها"
+title = "رسم توضيحي: لفائف حديد مسنودة من الجانبين ومربوطة بالسلاسل، وألواح حديد مرصوصة مسطحة على تريلا سطحة"
+side = "منظر جانبي: لفائف مسنودة وألواح مسطحة"
+end = "تفصيل: لفيفة مسنودة"
 deck = "تريلا سطحة 12–13 م"
-cap = "في الرسم: كل لفيفة مستقرة في مهد يمنع تدحرجها ومربوطة بالسلاسل، والألواح مرصوصة مسطحة ومثبتة بالأحزمة. رسم توضيحي بغير مقياس."
+cap = "في الرسم: كل لفيفة مسنودة من الجانبين حتى لا تتدحرج ومربوطة بالسلاسل، والألواح مرصوصة مسطحة ومثبتة بالأحزمة. رسم توضيحي بغير مقياس."
 [schematics.steel.en]
-title = "Diagram: steel coils chained in their cradles and steel plates stacked flat on a flatbed trailer"
-side = "Side view: coils in cradles, plates flat"
-end = "Detail: coil in its cradle"
+title = "Diagram: steel coils chocked and chained down and steel plates stacked flat on a flatbed trailer"
+side = "Side view: coils chocked, plates flat"
+end = "Detail: coil chocked"
 deck = "Flatbed trailer, 12–13 m"
-cap = "In the drawing, each coil rests in a cradle that stops it rolling and is chained down; the plates lie flat and are strapped. Diagram, not to scale."
+cap = "In the drawing, each coil is chocked on both sides so it cannot roll and is chained down; the plates lie flat and are strapped. Diagram, not to scale."
 
 [schematics.containers.ar]
 title = "رسم توضيحي: حاويتان 20 قدمًا على مقطورة مسطحة"

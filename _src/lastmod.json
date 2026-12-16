@@ -1,7 +1,7 @@
 {
  "/": {
   "date": "2026-12-17",
-  "hash": "49b03d34ed0752d976d33d034cf9f60c2ee31f2948acfc979767a459f64b026e"
+  "hash": "904894fe84c73f82c5a58fdde47e95d6d2016cd47a04ddbe0046dd16e1dee1ff"
  },
  "/about/": {
   "date": "2026-12-17",
@@ -9,7 +9,7 @@
  },
  "/en/": {
   "date": "2026-12-17",
-  "hash": "9571d268bd8675105db5f148479d358ad24be048e3c2b5065a07cbe5af1f6623"
+  "hash": "283a4798ed28986d9863a2c317461cbad0f7c44c6788483cb4615069bcf363f2"
  },
  "/en/about/": {
   "date": "2026-12-17",
@@ -37,7 +37,7 @@
  },
  "/en/services/": {
   "date": "2026-12-17",
-  "hash": "47e9c455dbcfbd11ec06bc72e63d5036a44dd972bbf9dee9708ec311bebaed6a"
+  "hash": "bb417e6ef9a6661da358a26f6bd9889787c8a12d9e80ba5b9765bab3fa6a8964"
  },
  "/en/services/container-transport/": {
   "date": "2026-12-17",
@@ -53,7 +53,7 @@
  },
  "/en/services/steel-coil-flatbed/": {
   "date": "2026-12-17",
-  "hash": "859c313fbf848d9addfcb5731065231cc97f7b9e7602c32fd3907f2063fe2c29"
+  "hash": "0999457f7909017b2475ad083555f6323fda6c7528f273e644de7c6bb68cd2d6"
  },
  "/faq/": {
   "date": "2026-12-17",
@@ -77,7 +77,7 @@
  },
  "/services/": {
   "date": "2026-12-17",
-  "hash": "aeefe40f2d80ac6e68f8e91e55c99c6159dd2a97756f92562ea5e2de7f44084a"
+  "hash": "1fae8156fcd916739c4a96f821d06fa0419b80bea0f1a0435649df18f587a34b"
  },
  "/services/container-transport/": {
   "date": "2026-12-17",
@@ -93,6 +93,6 @@
  },
  "/services/steel-coil-flatbed/": {
   "date": "2026-12-17",
-  "hash": "816760a763de2d629a2337aed90e9ad9cae18402513e78e585469085b4d45bde"
+  "hash": "4895ca3b75f544e6e200c019ce4b0b46e773d986a6ac8b86e67a2100f1e7670e"
  }
 }
