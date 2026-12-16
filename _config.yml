@@ -1,0 +1,15 @@
+# GitHub Pages builds this site with Jekyll (there is no .nojekyll file).
+# This file only keeps old, unused files out of the published site. Nothing is deleted from the repo.
+# Every page and asset the site uses stays published; folders starting with "_" (like _src) are skipped by Jekyll itself.
+# Before adding a line here, check that no built page, CSS or JS file links to it.
+exclude:
+  - README.md
+  - assets/css/styles.css
+  - assets/js/app.js
+  - assets/js/i18n-dictionary.js
+  - assets/img/og.jpg
+  - assets/img/vol.png
+  - assets/img/Gallery_TRK.jpg
+  - assets/img/Gallery_TRK.png
+  - assets/img/logo_logo1.png
+  - assets/media/xl-loads.mov
