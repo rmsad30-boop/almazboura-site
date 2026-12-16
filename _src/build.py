@@ -120,7 +120,44 @@ def photo_text(pid, lang, field="alt"):
 SX_IDS = itertools.count(1)
 
 
-def schematic(kind, lang):
+def schematic_tile(kind, L, uid):
+    """4:3 end view of the trailer and its load, sized for service tiles (no text labels)."""
+    rig = ('<g class="sx-line"><path d="M20 284 H380" class="sx-thin"/>'
+           '<rect x="56" y="218" width="288" height="14"/>'
+           '<path d="M130 232 V246 M270 232 V246 M130 258 H270" class="sx-thin"/></g>'
+           '<g class="sx-tyre">'
+           + "".join(f'<rect x="{x}" y="236" width="30" height="46" rx="6"/>' for x in (64, 98, 272, 306))
+           + '</g>')
+    if kind == "containers":
+        load = ('<g class="sx-box"><rect x="90" y="22" width="220" height="196"/></g>'
+                '<g class="sx-ribs"><path d="M200 26 V214"/>'
+                + "".join(f'<path d="M{x} 30 V210"/>' for x in (124, 166, 234, 276)) + '</g>'
+                '<g class="sx-line">'
+                + "".join(f'<rect x="{x - 4}" y="{y}" width="8" height="14"/>' for x in (124, 166, 234, 276) for y in (96, 132))
+                + "".join(f'<rect x="{x}" y="{y}" width="14" height="12"/>' for x in (90, 296) for y in (22, 206))
+                + '</g>')
+    elif kind == "pipes":
+        load = ('<g class="sx-end"><circle cx="135" cy="155" r="62"/><circle cx="135" cy="155" r="50" class="sx-thin"/>'
+                '<circle cx="265" cy="155" r="62"/><circle cx="265" cy="155" r="50" class="sx-thin"/></g>'
+                '<g class="sx-strap"><path d="M64 218 V155 A71 71 0 0 1 135 84 H265 A71 71 0 0 1 336 155 V218"/></g>')
+    else:  # steel: rebar bundles, two layers on timber dunnage
+        def bundle(cx, cy):
+            dots = "".join(f'<circle cx="{cx + dx}" cy="{cy + dy}" r="5"/>'
+                           for dx, dy in ((0, 0), (-11, 0), (11, 0), (-22, 0), (22, 0), (-5.5, -9.5), (5.5, -9.5), (-16.5, -9.5),
+                                          (16.5, -9.5), (-5.5, 9.5), (5.5, 9.5), (-16.5, 9.5), (16.5, 9.5), (0, -19), (-11, -19),
+                                          (11, -19), (0, 19), (-11, 19), (11, 19)))
+            return dots
+        bundles = [(110, 176), (200, 176), (290, 176), (155, 102), (245, 102)]
+        load = ('<g class="sx-dunnage">'
+                + "".join(f'<rect x="{x}" y="208" width="44" height="10"/>' for x in (88, 178, 268))
+                + '<rect x="96" y="134" width="208" height="10"/></g>'
+                '<g class="sx-bar">' + "".join(bundle(cx, cy) for cx, cy in bundles) + '</g>'
+                '<g class="sx-strap">' + "".join(f'<circle cx="{cx}" cy="{cy}" r="31"/>' for cx, cy in bundles) + '</g>')
+    return (f'<svg class="sx sx--tile sx--{kind}" viewBox="0 0 400 300" role="img" aria-labelledby="{uid}" xmlns="http://www.w3.org/2000/svg">'
+            f'<title id="{uid}">{esc(L["title"])}</title>{rig}{load}</svg>')
+
+
+def schematic(kind, lang, tile=False):
     L = SITE["schematics"][kind][lang]
     def lbl(x, y, s, cls="sx-t", anchor="middle"):
         return f'<text x="{x}" y="{y}" class="{cls}" text-anchor="{anchor}">{esc(s)}</text>'
@@ -159,6 +196,8 @@ def schematic(kind, lang):
                 + lbl(790, 178, L["end"]) + lbl(400, 72, L["side"]))
     uid = f"sx-{kind}-{lang}-{next(SX_IDS)}"
     vbw = 680 if kind == "containers" else 900
+    if tile:
+        return schematic_tile(kind, L, uid)
     return (f'<svg class="sx sx--{kind}" viewBox="0 0 {vbw} 240" role="img" aria-labelledby="{uid}" xmlns="http://www.w3.org/2000/svg">'
             f'<title id="{uid}">{esc(L["title"])}</title>{truck}{body}{dim_deck}</svg>')
 
@@ -180,7 +219,8 @@ def head_block(b, lang, ctx):
         facts = '<dl class="ph-facts">' + "".join(
             f'<div><dt>{esc(f["k"])}</dt><dd>{esc(f["v"])}</dd></div>' for f in b["facts"]) + "</dl>"
     acts = actions(lang, b.get("cargo", "")) if b.get("cta", True) else ""
-    return (f'<section class="ph{" ph--media" if media else ""}" aria-labelledby="h1">'
+    cls = " ph--media ph--sx" if b.get("schematic") and not b.get("photo") else (" ph--media" if media else "")
+    return (f'<section class="ph{cls}" aria-labelledby="h1">'
             f'<div class="wrap ph-in"><div class="ph-text">{ctx["crumbs"]}'
             f'<h1 id="h1">{esc(ctx["h1"])}</h1><p class="ph-lead">{esc(b["lead"])}</p>{acts}</div>{media}</div>'
             f'{'<div class="wrap">' + facts + "</div>" if facts else ""}</section>')
@@ -235,7 +275,7 @@ def render_tiles(b, lang, ctx):
         if it.get("photo"):
             media = picture(it["photo"], photo_text(it["photo"], lang), "(min-width: 1080px) 25vw, (min-width: 700px) 50vw, 100vw")
         elif it.get("schematic"):
-            media = f'<div class="tile-sx">{schematic(it["schematic"], lang)}</div>'
+            media = f'<div class="tile-sx">{schematic(it["schematic"], lang, tile=True)}</div>'
         items.append(f'<li class="tile"><a href="{path_of(pid, lang)}"><div class="tile-media">{media}</div>'
                      f'<h3>{esc(it.get("title", p["crumb"]))}</h3><p>{esc(it["text"])}</p></a></li>')
     more = ""
@@ -268,7 +308,8 @@ def render_text(b, lang, ctx):
                 f'<figcaption>{esc(SITE["schematics"][k][lang]["cap"])}</figcaption></figure>')
     body = f'<div class="prose">{b["html"]}</div>'
     if side:
-        return section(b, f'<div class="split">{body}{side}</div>')
+        split = "split split--sx" if b.get("schematic") and not b.get("photo") else "split"
+        return section(b, f'<div class="{split}">{body}{side}</div>')
     return section(b, body)
 
 
@@ -306,7 +347,7 @@ def render_gallery(b, lang, ctx):
     for pid in b["items"]:
         big = IMAGES[pid]["sizes"][-1][0]
         figs.append(f'<li><a class="gal-a" href="/assets/img/v3/{pid}-{big}.webp" data-cap="{esc(photo_text(pid, lang, "cap"))}">'
-                    f'{picture(pid, photo_text(pid, lang), "(min-width: 1080px) 33vw, (min-width: 700px) 50vw, 100vw")}</a>'
+                    f'{picture(pid, photo_text(pid, lang), "(min-width: 900px) 33vw, 50vw")}</a>'
                     f'<p>{esc(photo_text(pid, lang, "cap"))}</p></li>')
     dlg = (f'<dialog class="lb" id="lb" aria-label="{esc(t(lang, "lb_label"))}"><div class="lb-in">'
            f'<img alt="" id="lbImg"><p id="lbCap"></p><span id="lbCount"></span>'
@@ -379,7 +420,7 @@ def render_quote_form(b, lang, ctx):
         h = f'<p class="hint" id="{fid}-hint">{esc(hint)}</p>' if hint else ""
         desc = f"{fid}-err" + (f" {fid}-hint" if hint else "")
         inp = inp.replace("{desc}", desc)
-        return (f'<div class="f" data-f="{fid}"><label for="{fid}">{esc(label)}{star}</label>{h}{inp}'
+        return (f'<div class="f" data-f="{fid}"><label for="{fid}">{esc(label)}{star}</label>{inp}{h}'
                 f'<p class="err" id="{fid}-err" hidden></p></div>')
 
     rows = [

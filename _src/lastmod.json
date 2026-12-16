@@ -1,7 +1,7 @@
 {
  "/": {
   "date": "2026-12-16",
-  "hash": "db42475537ccea04bfe81d8c04816bb4206247a9ef9e67628ccd62c8e1ee3e49"
+  "hash": "ee96a947f3ca6119e1690347d2a3015003690fff4625553f07e016bcf17243d8"
  },
  "/about/": {
   "date": "2026-12-16",
@@ -9,7 +9,7 @@
  },
  "/en/": {
   "date": "2026-12-16",
-  "hash": "3986b9004c12ff7c1dcd2d0c751fafcfbb52335e325cdc7ebba1c202153025b0"
+  "hash": "cb6506c689f038a10e7b853c5d5bfeb8863fddd1665bb566da5b2201b2a91045"
  },
  "/en/about/": {
   "date": "2026-12-16",
@@ -29,19 +29,19 @@
  },
  "/en/projects/": {
   "date": "2026-12-16",
-  "hash": "8782b84004d8549faad0f40ce811e45e2b2326748eeea250dde0d42c5a41b003"
+  "hash": "a4353cfa2f9906ca3e9add80af44b183f87296d4c27095b91780106767e509d6"
  },
  "/en/request-quote/": {
   "date": "2026-12-16",
-  "hash": "9e18407c12a8d699a07ef7da7ea804a529c424c615e3ad41e5694442e0e73785"
+  "hash": "c7a3dcab56e04f1c96404cf99dedc978a859eedd1525b8bff28aa6fae6a61621"
  },
  "/en/services/": {
   "date": "2026-12-16",
-  "hash": "574cfe915f1e036e6bd8c6910243effa3303369e155e4aa4e3f7b77597fa0b70"
+  "hash": "bd861f014d525792803f5d57bfaf86acf62c04f02b7b1c8379a84b27f4f81c49"
  },
  "/en/services/container-transport/": {
   "date": "2026-12-16",
-  "hash": "7b57950cce3fa5f67996d1518b4e899af7cfd5fdfe898c82e566cb4e22a71284"
+  "hash": "41e02ccd840a6af9ae8b2a1699dfc4e9259cc38b608fc0eac4aa140d22b45fc9"
  },
  "/en/services/heavy-equipment-lowbed/": {
   "date": "2026-12-16",
@@ -49,11 +49,11 @@
  },
  "/en/services/pipe-transport/": {
   "date": "2026-12-16",
-  "hash": "df24430b9765173eba97ea05ed9d9eef7cb397c37d33cea032c087e5f3d760f3"
+  "hash": "425a624d2f0b1f809b960c3f61b3acc81c78d59d82a7225d54c97b7e098347d3"
  },
  "/en/services/steel-coil-flatbed/": {
   "date": "2026-12-16",
-  "hash": "15c8f42077d5543aaa5a274b69dee44feaba96270071b53b04b2ff8163dba18d"
+  "hash": "380b309e6dc81a501fb94d2cba2659685325850da736d3a22db46e61a25e2714"
  },
  "/faq/": {
   "date": "2026-12-16",
@@ -69,19 +69,19 @@
  },
  "/projects/": {
   "date": "2026-12-16",
-  "hash": "7c8093451d7152acf793e16319b02c267dfac0ec8a5e80c90f18ab87fa08c551"
+  "hash": "2a346de638211b80ca8fe135cbcda8b61c62a431a795b5858bdcd2fe31768dfa"
  },
  "/request-quote/": {
   "date": "2026-12-16",
-  "hash": "b632e192418482380dabe5d04b7222f98e78469e33a8608eccbbfd6bdc8ecf9f"
+  "hash": "0f63c68f2674fd9ea143a8af1b3c49e1c9d69ce471c8b9b4867f55afad1be1a7"
  },
  "/services/": {
   "date": "2026-12-16",
-  "hash": "046d713dcb0ef73a32a2d5c0b4a8a1b06cb8c290763dab3d1027cc0e30f57d0a"
+  "hash": "c6cdd432f4c6b4701183349d42ebdfaf925fd5024d8d650de45d5c54f3c69102"
  },
  "/services/container-transport/": {
   "date": "2026-12-16",
-  "hash": "ed735dc8e314e47475cdcef4ed86e160a5d0e88d303eec050e145466297fffc7"
+  "hash": "d47d39100b260104a5d3144db72d47bdfe913b952a6a4e063db4273432d33b68"
  },
  "/services/heavy-equipment-lowbed/": {
   "date": "2026-12-16",
@@ -89,10 +89,10 @@
  },
  "/services/pipe-transport/": {
   "date": "2026-12-16",
-  "hash": "4c437a96cc9440f57cf2715052de4a454dfc940cec7980972c8dc5e0fdb0e70d"
+  "hash": "c4f4f2fc74ebd40d480dbf3108ef9537616a68f96079232e834035ae7daa278e"
  },
  "/services/steel-coil-flatbed/": {
   "date": "2026-12-16",
-  "hash": "0551d0e7d1d5ce3f22f35781ab5806651edfb48e3d7a04a7df3b2afb95cdb17c"
+  "hash": "565920a79398ac757dcab45329abfeedbbe8a5080907307421d33ba56be973b5"
  }
 }
