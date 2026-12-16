@@ -299,9 +299,14 @@ def render_stats(b, lang, ctx):
 
 
 def render_clients(b, lang, ctx):
-    items = "".join(
-        f'<li><img src="/assets/img/{c["img"]}" alt="{esc(c["name"])}" width="{c["w"]}" height="{c["h"]}" loading="lazy" decoding="async">'
-        f'<span>{esc(c["name"])}</span></li>' for c in b["items"])
+    def logo(c):
+        img = (f'<img src="/assets/img/{c["img"]}" alt="{esc(c["name"])}" width="{c["w"]}" height="{c["h"]}" '
+               f'loading="lazy" decoding="async">')
+        webp = os.path.join(ROOT, "assets", "img", "v3", os.path.splitext(c["img"])[0] + ".webp")
+        if c["img"].endswith(".png") and os.path.exists(webp):  # made by images.py --small
+            img = f'<picture><source type="image/webp" srcset="/assets/img/v3/{os.path.basename(webp)}">{img}</picture>'
+        return img
+    items = "".join(f'<li>{logo(c)}<span>{esc(c["name"])}</span></li>' for c in b["items"])
     return section(b, f'<ul class="clients">{items}</ul>')
 
 
@@ -574,7 +579,7 @@ def header(pid, lang):
               f'{esc(t(other, "lang_name"))}</a>')
     quote_btn = f'<a class="btn btn--red btn--sm" href="{path_of("quote", lang)}#quote">{esc(t(lang, "cta_quote_short"))}</a>'
     return (f'<header class="hdr"><div class="wrap hdr-in">'
-            f'<a class="brand" href="{path_of("home", lang)}"><img src="/assets/img/logo-sm.png" alt="" width="32" height="48">'
+            f'<a class="brand" href="{path_of("home", lang)}"><img src="/assets/img/v3/logo-96.png" alt="" width="32" height="48">'
             f'<span><b>{esc(t(lang, "brand"))}</b><small>{esc(t(lang, "brand_sub"))}</small></span></a>'
             f'<nav class="nav" aria-label="{esc(t(lang, "nav_label"))}"><ul>{nav}</ul></nav>'
             f'<div class="hdr-tools"><a class="hdr-tel" href="tel:{SITE["phone1"]}">{icon("phone")}<span dir="ltr">{SITE["phone1_display"]}</span></a>'
@@ -591,7 +596,7 @@ def footer(lang):
     co = "".join(f'<li><a href="{path_of(s, lang)}">{esc(PAGES[s][lang]["crumb"])}</a></li>' for s in SITE["footer_company"])
     year = datetime.date.today().year
     return (f'<footer class="ftr"><div class="wrap ftr-in">'
-            f'<div class="ftr-brand"><img src="/assets/img/logo-sm.png" alt="" width="32" height="48" loading="lazy">'
+            f'<div class="ftr-brand"><img src="/assets/img/v3/logo-96.png" alt="" width="32" height="48" loading="lazy">'
             f'<p><b>{esc(t(lang, "name_full"))}</b></p><p>{esc(t(lang, "footer_desc"))}</p></div>'
             f'<div><h2>{esc(t(lang, "footer_services"))}</h2><ul>{svc}</ul></div>'
             f'<div><h2>{esc(t(lang, "footer_company"))}</h2><ul>{co}</ul></div>'
@@ -661,7 +666,7 @@ def render_404():
             f'<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
             f'<link rel="stylesheet" href="{fonts("ar")}">\n<link rel="stylesheet" href="{fonts("en")}">\n'
             f'<link rel="stylesheet" href="/assets/css/site.css?v={CSS_VERSION}">\n</head>\n<body class="pg-404">\n'
-            f'<header class="hdr"><div class="wrap hdr-in"><a class="brand" href="/"><img src="/assets/img/logo-sm.png" alt="" width="32" height="48">'
+            f'<header class="hdr"><div class="wrap hdr-in"><a class="brand" href="/"><img src="/assets/img/v3/logo-96.png" alt="" width="32" height="48">'
             f'<span><b>{esc(a["brand"])}</b><small>{esc(a["brand_sub"])}</small></span></a></div></header>\n'
             f'<main id="main" class="nf"><div class="wrap nf-in">'
             f'<section aria-labelledby="h1"><h1 id="h1">{esc(a["nf_title"])}</h1><p>{esc(a["nf_text"])}</p><ul class="links">{links_ar}</ul></section>'

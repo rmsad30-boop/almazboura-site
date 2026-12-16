@@ -3,7 +3,7 @@
 Needs Pillow with WebP and AVIF support (Pillow 11.3+). build.py itself needs nothing
 outside the standard library: it only reads the manifest this script writes.
 
-Usage:  python _src/images.py            (from the repo root)
+Usage:  python _src/images.py            (from the repo root; --small = only logo + client logos)
 Output: assets/img/v3/<id>-<width>.avif|.webp, assets/img/v3/og-<id>.jpg,
         _src/images.json (sizes for width/height attributes).
 Originals are never changed or deleted.
@@ -97,5 +97,19 @@ def main():
         f.write("\n")
 
 
+def small():
+    """Header/footer logo at 3x its 32x48 display size, and WebP copies of the two PNG client logos."""
+    os.makedirs(OUT, exist_ok=True)
+    logo = Image.open(os.path.join(ROOT, "assets", "img", "logo-sm.png")).convert("RGBA").resize((96, 144), Image.LANCZOS)
+    logo.quantize(colors=128, method=Image.Quantize.FASTOCTREE).save(os.path.join(OUT, "logo-96.png"), "PNG", optimize=True)
+    for name in ("clients_ar", "clients_gr"):
+        im = Image.open(os.path.join(ROOT, "assets", "img", name + ".png")).convert("RGBA")
+        im.save(os.path.join(OUT, name + ".webp"), "WEBP", quality=85, method=6)
+    print("small images done")
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    if "--small" in sys.argv:
+        sys.exit(small())
+    main()
+    sys.exit(small())

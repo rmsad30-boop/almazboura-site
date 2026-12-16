@@ -11,12 +11,12 @@ images = ["pipes-loading", "pipes-site"]
 nav = "من نحن"
 crumb = "من نحن"
 title = "من نحن: شركة المزبورة للخدمات اللوجستية في الرياض | المزبورة"
-description = "شركة المزبورة للخدمات اللوجستية، شركة نقل ثقيل مقرها الرياض، متخصصة في نقل أنابيب المياه والمعدات الثقيلة داخل المملكة. رؤيتنا ورسالتنا وقيمنا وطريقة عملنا."
+description = "شركة المزبورة للخدمات اللوجستية، شركة نقل معدات ثقيلة مقرها الرياض، متخصصة في نقل أنابيب المياه والمعدات الثقيلة داخل المملكة. رؤيتنا ورسالتنا وقيمنا وطريقة عملنا."
 h1 = "من نحن"
 
 [[ar.blocks]]
 type = "page_head"
-lead = "شركة المزبورة للخدمات اللوجستية شركة نقل ثقيل مقرها الرياض، متخصصة في نقل أنابيب المياه والمعدات الثقيلة والحمولات الكبيرة داخل المملكة."
+lead = "شركة المزبورة للخدمات اللوجستية شركة نقل معدات ثقيلة مقرها الرياض، متخصصة في نقل أنابيب المياه والمعدات الثقيلة والحمولات الكبيرة داخل المملكة."
 photo = "pipes-loading"
 
 [[ar.blocks]]
@@ -69,7 +69,7 @@ button = "اطلب عرض سعر"
 nav = "About"
 crumb = "About us"
 title = "About Al Mazboura Logistics, a Riyadh Heavy Transport Company"
-description = "Al Mazboura Logistics Company is a Riyadh-based heavy transport company specialised in water pipes and heavy equipment across Saudi Arabia. Our vision, mission, values and way of working."
+description = "Al Mazboura Logistics: a Riyadh-based heavy transport company moving water pipes and heavy equipment across Saudi Arabia. Our vision, values and way of working."
 h1 = "About us"
 
 [[en.blocks]]
