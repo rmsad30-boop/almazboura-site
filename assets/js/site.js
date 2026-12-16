@@ -191,6 +191,7 @@
       var v = el.value.trim();
       if (!v) return;
       if (el.tagName === "SELECT") v = el.options[el.selectedIndex].text.trim();
+      if (n === "phone") v = digitsOnly(v);  /* Arabic-Indic digits -> 0-9, easier to dial and copy */
       lines.push((T["l_" + n] || n) + ": " + v.replace(/\s*\n\s*/g, " / "));
     });
     var url;

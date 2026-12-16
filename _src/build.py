@@ -30,7 +30,16 @@ CONTENT = os.path.join(HERE, "content")
 LANGS = ("ar", "en")
 OTHER = {"ar": "en", "en": "ar"}
 LOCALE = {"ar": "ar_SA", "en": "en_US"}
-CSS_VERSION = "3"
+def _asset_version():
+    """Short hash of site.css + site.js, so browsers fetch new copies after every change."""
+    h = hashlib.md5()
+    for rel in ("assets/css/site.css", "assets/js/site.js"):
+        with open(os.path.join(ROOT, rel), "rb") as f:
+            h.update(f.read().replace(b"\r\n", b"\n"))
+    return h.hexdigest()[:8]
+
+
+CSS_VERSION = _asset_version()
 
 
 def esc(s):
@@ -681,8 +690,8 @@ def main():
             rel = path_of(pid, lang).lstrip("/")
             out = os.path.join(ROOT, rel, "index.html")
             write(out, html_text)
-            # lastmod only moves when the page text changes (year in footer ignored)
-            digest = hashlib.sha256(re.sub(r"© \d{4}", "", html_text).encode()).hexdigest()
+            # lastmod only moves when the page text changes (footer year and asset version ignored)
+            digest = hashlib.sha256(re.sub(r"© \d{4}|\?v=[0-9a-f]+", "", html_text).encode()).hexdigest()
             key = path_of(pid, lang)
             if stamps.get(key, {}).get("hash") != digest:
                 stamps[key] = {"hash": digest, "date": today}
