@@ -1,0 +1,26 @@
+# CONTENT SLOT, NOT BUILT (draft = true). Do not publish until the owner supplies every fact below.
+# Facts the owner must supply:
+#   - Each lowbed type in the fleet: deck length, deck width, deck height, number of axles, rated payload
+#   - Whether any lowbed is extendable or hydraulic (C_seo.md lists "لوبد هيدروليك" as a search phrase)
+#   - Ramp type and loading method; gooseneck detachable or not
+#   - Real photos of each type with a scale reference
+draft = true
+id = "guide-lowbed-dimensions"
+slug = "guides/lowbed-dimensions/"
+parent = "services"
+
+[ar]
+nav = "مقاسات اللوبد وحمولته"
+crumb = "مقاسات اللوبد وحمولته"
+title = "مقاسات اللوبد وحمولته | المزبورة"
+description = ""
+h1 = "مقاسات اللوبد وحمولته"
+blocks = []
+
+[en]
+nav = "Lowbed dimensions and capacity"
+crumb = "Lowbed dimensions and capacity"
+title = "Lowbed dimensions and capacity | Al Mazboura"
+description = ""
+h1 = "Lowbed dimensions and capacity"
+blocks = []

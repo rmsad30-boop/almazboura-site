@@ -1,0 +1,326 @@
+# Service page: heavy equipment by lowbed. Primary phrases (C_seo.md): AR "نقل معدات ثقيلة", EN "heavy equipment transport saudi arabia".
+# No lowbed capacities or permit rules here on purpose: the owner has not supplied them.
+id = "lowbed"
+slug = "services/heavy-equipment-lowbed/"
+parent = "services"
+service = true
+og = "lowbed"
+images = ["lowbed-sany", "lowbed-drill", "lowbed-crane", "pipes-ramps"]
+
+[ar]
+nav = "المعدات الثقيلة"
+crumb = "نقل المعدات الثقيلة"
+title = "نقل معدات ثقيلة باللوبد في السعودية | المزبورة"
+description = "نقل معدات ثقيلة على لوبد متعدد المحاور: حفارات ورافعات ومعدات إنشاء. دراسة المسار والارتفاعات وتنسيق التصاريح وسيارات مرافقة للحمولات العريضة. اطلب عرض سعر."
+h1 = "نقل المعدات الثقيلة باللوبد"
+service_type = "نقل معدات ثقيلة"
+
+[[ar.blocks]]
+type = "page_head"
+lead = "ننقل المعدات الثقيلة على لوبد متعدد المحاور بين المواقع والمدن: حفارات ورافعات ومعدات إنشاء. ندرس المسار والارتفاعات قبل التحرك، ونوزع الوزن بأمان على المحاور."
+photo = "lowbed-sany"
+cargo = "lowbed"
+[[ar.blocks.facts]]
+k = "المقطورة"
+v = "لوبد متعدد المحاور"
+[[ar.blocks.facts]]
+k = "قبل التحرك"
+v = "دراسة المسار والارتفاعات والعوائق"
+[[ar.blocks.facts]]
+k = "التصاريح"
+v = "ننسق التصاريح التي يحتاجها المسار"
+[[ar.blocks.facts]]
+k = "الحمولات العريضة"
+v = "سيارات مرافقة وفق اشتراطات المرور"
+
+[[ar.blocks]]
+type = "text"
+heading = "ما الذي يُنقل على اللوبد"
+photo = "lowbed-drill"
+html = """
+<p>من أعمالنا المصورة: حفّارة مجنزرة، ورافعة متنقلة، ورافعة شاحنة من نوع ساني، وأنابيب كبيرة القطر حُمّلت على اللوبد.</p>
+<p>هل تناسب معدتك اللوبد؟ يحدد ذلك أربعة أرقام: الوزن التشغيلي، والطول، والعرض، والارتفاع وهي فوق المقطورة. والارتفاع هو ما يحدد المسار في الغالب، لأن الجسور واللوحات والأسلاك على الطريق تحدد ما يمكن أن يمر تحتها.</p>
+<p>أرسل كتيّب مواصفات المعدة أو صورة لوحة بياناتها، ونؤكد لك نوع المقطورة والمسار قبل عرض السعر.</p>
+"""
+
+[[ar.blocks]]
+type = "list"
+heading = "المسار والتصاريح والسلامة"
+cols = 3
+[[ar.blocks.items]]
+t = "دراسة المسار والارتفاعات"
+p = "نراجع المسار قبل الرحلة، ونتجنب الجسور والعوائق التي لا يمر تحتها ارتفاع الحمولة أو عرضها."
+[[ar.blocks.items]]
+t = "تنسيق التصاريح"
+p = "ننسق التصاريح التي يحتاجها المسار، ونخطط له لتجاوز العوائق وضمان وصول آمن."
+[[ar.blocks.items]]
+t = "سيارات مرافقة وسلامة"
+p = "ترافق الحمولات العريضة وتؤمّن المسار وفق اشتراطات المرور."
+[[ar.blocks.items]]
+t = "توزيع الوزن"
+p = "توضع المعدة على اللوبد بحيث يتوزع وزنها بأمان على المحاور."
+[[ar.blocks.items]]
+t = "التثبيت"
+p = "سلاسل وأحزمة شد تثبت المعدة على المقطورة طوال الرحلة."
+[[ar.blocks.items]]
+t = "التحميل في المواقع الصعبة"
+p = "ونش سحب وتجهيزات تحميل تقلل الحاجة إلى رافعات من خارج الموقع."
+
+[[ar.blocks]]
+type = "list"
+heading = "ما الذي يحدد سعر نقل المعدة"
+intro = "يتغير سعر النقل بحسب هذه العوامل، لذلك نحتاج بيانات المعدة والمسار قبل عرض السعر:"
+cols = 2
+[[ar.blocks.items]]
+t = "المسافة والمسار"
+p = "طول الرحلة، وهل يحتاج المسار إلى تحويلات بسبب ارتفاع الحمولة أو عرضها."
+[[ar.blocks.items]]
+t = "وزن المعدة وأبعادها"
+p = "تحدد نوع اللوبد، وهل تحتاج الحمولة إلى تصريح أو سيارة مرافقة."
+[[ar.blocks.items]]
+t = "طريقة التحميل والتنزيل"
+p = "هل تصعد المعدة بنفسها على المنحدرات، أم تحتاج إلى رافعة أو ونش."
+[[ar.blocks.items]]
+t = "الموعد والانتظار"
+p = "تاريخ النقل المطلوب، وأي انتظار متوقع في موقع التحميل أو التسليم."
+
+[[ar.blocks]]
+type = "photos"
+heading = "معدات وحمولات نقلناها على اللوبد"
+items = ["lowbed-crane", "pipes-ramps"]
+more = "شاهد صورًا أكثر من أعمالنا"
+more_page = "projects"
+
+[[ar.blocks]]
+type = "video"
+heading = "حمولة استثنائية على الطريق"
+text = "مقطع قصير من إحدى رحلاتنا: وعاء أسطواني ضخم على مقطورة طويلة. يعمل الفيديو عند الضغط فقط، فلا يستهلك بياناتك قبل ذلك."
+play = "شغّل الفيديو"
+poster_alt = "مقطورة طويلة تنقل وعاءً أسطوانيًا ضخمًا مكسوًّا بالمعدن وقت الغروب"
+
+[[ar.blocks]]
+type = "checklist"
+heading = "لعرض سعر دقيق، أرسل لنا"
+cta = "اطلب عرض سعر لنقل معدة"
+cargo = "lowbed"
+items = [
+  "نوع المعدة وموديلها",
+  "الوزن التشغيلي",
+  "الطول والعرض والارتفاع",
+  "هل تتحرك المعدة بنفسها (جنزير أو عجلات) أم تحتاج رافعة للتحميل",
+  "موقع التحميل وموقع التسليم، وسهولة الوصول إليهما",
+  "تاريخ النقل المطلوب",
+]
+
+[[ar.blocks]]
+type = "steps"
+heading = "كيف ننفذ نقل المعدة"
+[[ar.blocks.items]]
+t = "استلام المتطلبات ومسار المشروع"
+p = "نستلم مواصفات المعدة وموقعي التحميل والتسليم والموعد."
+[[ar.blocks.items]]
+t = "معاينة المعدة والمعدات المطلوبة"
+p = "نحدد اللوبد المناسب وطريقة التحميل وأدوات التثبيت."
+[[ar.blocks.items]]
+t = "إصدار التصاريح وتخطيط المسار"
+p = "ندرس الارتفاعات والعوائق وننسق التصاريح والمرافقة."
+[[ar.blocks.items]]
+t = "التحميل بمنهجية السلامة"
+p = "نحمّل المعدة ونوزع وزنها ونثبتها قبل التحرك."
+[[ar.blocks.items]]
+t = "النقل والتسليم وإصدار التقارير"
+p = "نتابع الرحلة ونشاركك حالة التسليم."
+
+[[ar.blocks]]
+type = "faq"
+heading = "أسئلة عن نقل المعدات الثقيلة"
+[[ar.blocks.items]]
+q = "كم وزن المعدة التي يحملها اللوبد؟"
+a = "يعتمد على نوع اللوبد وعدد محاوره وعلى أبعاد المعدة. أرسل الوزن والأبعاد، ونؤكد لك المقطورة المناسبة قبل عرض السعر."
+[[ar.blocks.items]]
+q = "هل تنسقون تصاريح الحمولات الكبيرة؟"
+a = "نعم. ننسق التصاريح التي يحتاجها المسار ونخطط له، ونوفر سيارات مرافقة للحمولات العريضة وفق اشتراطات المرور."
+[[ar.blocks.items]]
+q = "هل تنقلون المعدات بين المدن؟"
+a = "نعم. ننقل المعدات الثقيلة بين المواقع والمدن داخل المملكة، مع دراسة المسار قبل كل رحلة."
+
+[[ar.blocks]]
+type = "links"
+heading = "خدمات أخرى"
+[[ar.blocks.items]]
+page = "pipes"
+text = "نقل المواسير وأنابيب المياه"
+[[ar.blocks.items]]
+page = "steel"
+text = "نقل حديد التسليح بالتريلات السطحة"
+[[ar.blocks.items]]
+page = "containers"
+text = "نقل الحاويات من الميناء"
+[[ar.blocks.items]]
+page = "fleet"
+text = "أسطولنا ومعداتنا"
+
+[[ar.blocks]]
+type = "cta"
+heading = "عندك معدة تحتاج نقلًا؟"
+text = "أرسل نوعها ووزنها وأبعادها والمسار، ونعود إليك بعرض سعر."
+cargo = "lowbed"
+
+[en]
+nav = "Heavy equipment"
+crumb = "Heavy equipment transport"
+title = "Heavy Equipment Transport by Lowbed, Saudi Arabia | Al Mazboura"
+description = "Heavy equipment transport on multi-axle lowbeds: drill rigs, cranes and construction machines. Route and height checks, permit coordination and escorts for wide loads."
+h1 = "Heavy equipment transport by lowbed"
+service_type = "Heavy equipment transport"
+
+[[en.blocks]]
+type = "page_head"
+lead = "We move heavy equipment on multi-axle lowbeds between sites and cities: drill rigs, cranes and construction machines. We check the route and its height limits before departure and spread the weight safely over the axles."
+photo = "lowbed-sany"
+cargo = "lowbed"
+[[en.blocks.facts]]
+k = "Trailer"
+v = "Multi-axle lowbed"
+[[en.blocks.facts]]
+k = "Before departure"
+v = "Route, height and obstacle check"
+[[en.blocks.facts]]
+k = "Permits"
+v = "We coordinate the permits the route needs"
+[[en.blocks.facts]]
+k = "Wide loads"
+v = "Escort vehicles as traffic rules require"
+
+[[en.blocks]]
+type = "text"
+heading = "What goes on a lowbed"
+photo = "lowbed-drill"
+html = """
+<p>From our photographed jobs: a crawler drill rig, a mobile crane, a SANY truck crane, and large-diameter pipes loaded on lowbeds.</p>
+<p>Will your machine fit? Four numbers decide it: operating weight, length, width, and height once on the trailer. Height usually decides the route, because bridges, signs and overhead lines set what can pass underneath.</p>
+<p>Send the machine's spec sheet or a photo of its data plate, and we confirm the trailer and the route before quoting.</p>
+"""
+
+[[en.blocks]]
+type = "list"
+heading = "Route, permits and safety"
+cols = 3
+[[en.blocks.items]]
+t = "Route and height study"
+p = "We check the route before the trip and avoid bridges and obstacles the load cannot pass under or between."
+[[en.blocks.items]]
+t = "Permit coordination"
+p = "We coordinate the permits the route needs and plan around obstacles for a safe arrival."
+[[en.blocks.items]]
+t = "Escort and safety vehicles"
+p = "They accompany wide loads and secure the route as traffic rules require."
+[[en.blocks.items]]
+t = "Weight distribution"
+p = "The machine is placed so its weight is spread safely over the axles."
+[[en.blocks.items]]
+t = "Securing"
+p = "Chains and ratchet straps hold the machine on the trailer for the whole trip."
+[[en.blocks.items]]
+t = "Loading on difficult sites"
+p = "A winch and loading gear reduce the need for outside cranes."
+
+[[en.blocks]]
+type = "list"
+heading = "What sets the price of moving a machine"
+intro = "The price changes with these factors, so we need the machine details and the route before quoting:"
+cols = 2
+[[en.blocks.items]]
+t = "Distance and route"
+p = "Trip length, and whether the route needs detours because of the load's height or width."
+[[en.blocks.items]]
+t = "Weight and dimensions"
+p = "They decide the lowbed type, and whether the load needs a permit or an escort."
+[[en.blocks.items]]
+t = "Loading and unloading method"
+p = "Whether the machine drives up the ramps itself or needs a crane or winch."
+[[en.blocks.items]]
+t = "Timing and waiting"
+p = "The required date, and any expected waiting time at loading or delivery."
+
+[[en.blocks]]
+type = "photos"
+heading = "Machines and loads we have moved on lowbeds"
+items = ["lowbed-crane", "pipes-ramps"]
+more = "See more photos of our work"
+more_page = "projects"
+
+[[en.blocks]]
+type = "video"
+heading = "An oversized load on the road"
+text = "A short clip from one of our trips: a huge cylindrical vessel on a long trailer. The video loads only when you press play, so it uses no data before that."
+play = "Play video"
+poster_alt = "A long trailer carrying a huge metal-clad cylindrical vessel at dusk"
+
+[[en.blocks]]
+type = "checklist"
+heading = "For an accurate quote, send us"
+cta = "Request an equipment transport quote"
+cargo = "lowbed"
+items = [
+  "Machine type and model",
+  "Operating weight",
+  "Length, width and height",
+  "Whether it drives itself (tracks or wheels) or needs a crane to load",
+  "Loading and delivery sites, and how easy they are to reach",
+  "Required transport date",
+]
+
+[[en.blocks]]
+type = "steps"
+heading = "How an equipment move runs"
+[[en.blocks.items]]
+t = "Receiving requirements and project route"
+p = "We take the machine specs, the two sites and the date."
+[[en.blocks.items]]
+t = "Inspecting the machine and the equipment needed"
+p = "We choose the lowbed, the loading method and the securing gear."
+[[en.blocks.items]]
+t = "Permits and route planning"
+p = "We check heights and obstacles and coordinate permits and escorts."
+[[en.blocks.items]]
+t = "Loading with safety methodology"
+p = "We load the machine, spread its weight and secure it before departure."
+[[en.blocks.items]]
+t = "Transport, delivery and reports"
+p = "We follow the trip and share the delivery status with you."
+
+[[en.blocks]]
+type = "faq"
+heading = "Questions about heavy equipment transport"
+[[en.blocks.items]]
+q = "How heavy a machine can the lowbed carry?"
+a = "It depends on the lowbed type, its number of axles and the machine's dimensions. Send the weight and dimensions and we confirm the right trailer before quoting."
+[[en.blocks.items]]
+q = "Do you coordinate permits for large loads?"
+a = "Yes. We coordinate the permits the route needs and plan it, and we provide escort vehicles for wide loads as traffic rules require."
+[[en.blocks.items]]
+q = "Do you move equipment between cities?"
+a = "Yes. We move heavy equipment between sites and cities inside Saudi Arabia, with a route check before every trip."
+
+[[en.blocks]]
+type = "links"
+heading = "Other services"
+[[en.blocks.items]]
+page = "pipes"
+text = "Pipe transport"
+[[en.blocks.items]]
+page = "steel"
+text = "Rebar and steel on flatbed trailers"
+[[en.blocks.items]]
+page = "containers"
+text = "Container transport from the port"
+[[en.blocks.items]]
+page = "fleet"
+text = "Our fleet and equipment"
+
+[[en.blocks]]
+type = "cta"
+heading = "Have a machine to move?"
+text = "Send its type, weight, dimensions and the route, and we will come back with a quote."
+cargo = "lowbed"

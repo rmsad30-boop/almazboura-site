@@ -1,0 +1,382 @@
+# Shared data for every page. Change contact details here once.
+# Facts only: everything below comes from the current site (index.html at tag before-site-v3).
+
+domain = "https://almazboura.com"
+name_ar = "شركة المزبورة للخدمات اللوجستية"
+name_en = "Al Mazboura Logistics Company"
+email = "malmossaelec@gmail.com"
+phone1 = "+966548874072"
+phone1_display = "054 887 4072"
+phone2 = "+966500437751"
+phone2_display = "050 043 7751"
+whatsapp = "966548874072"
+linkedin = "https://www.linkedin.com/company/almazbura-logistics"
+map_url = "https://www.google.com/maps/search/?api=1&amp;query=24.61856677817916,46.83701625938186"
+
+# Header navigation (page ids). The quote page is the red button.
+nav = ["services", "fleet", "projects", "about", "faq"]
+footer_services = ["pipes", "lowbed", "steel", "containers", "services"]
+footer_company = ["about", "fleet", "projects", "faq", "quote", "privacy"]
+
+[fonts]
+ar = "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Noto+Kufi+Arabic:wght@700&display=swap"
+en = "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=Barlow+Condensed:wght@600&display=swap"
+
+[ar]
+lang_name = "العربية"
+brand = "المزبورة"
+brand_sub = "للخدمات اللوجستية"
+name_full = "شركة المزبورة للخدمات اللوجستية"
+skip = "تخطَّ إلى المحتوى"
+nav_label = "القائمة الرئيسية"
+menu = "القائمة"
+crumbs_label = "مسار التنقل"
+cta_quote = "اطلب عرض سعر"
+cta_quote_short = "عرض سعر"
+cta_wa = "راسلنا على واتساب"
+wa_hello = "السلام عليكم، أرغب في عرض سعر لنقل حمولة."
+phone = "الجوال"
+whatsapp = "واتساب"
+email = "البريد الإلكتروني"
+hours_label = "ساعات العمل"
+hours = "السبت إلى الخميس، 7 صباحًا – 5 مساءً"
+location_label = "الموقع"
+location = "الرياض، المملكة العربية السعودية"
+city = "الرياض"
+country = "المملكة العربية السعودية"
+map_open = "افتح الموقع في خرائط Google"
+footer_desc = "نقل أنابيب المياه والمعدات الثقيلة والحمولات الكبيرة داخل المملكة، مع تخطيط المسار وتنسيق التصاريح."
+footer_services = "الخدمات"
+footer_company = "الشركة"
+footer_contact = "تواصل معنا"
+rights = "جميع الحقوق محفوظة."
+abar_label = "تواصل سريع"
+abar_call = "اتصال"
+abar_wa = "واتساب"
+abar_quote = "عرض سعر"
+lb_label = "عرض الصورة"
+lb_prev = "السابقة"
+lb_next = "التالية"
+lb_close = "إغلاق"
+nf_title = "الصفحة غير موجودة"
+nf_text = "ربما تغيّر عنوان الصفحة. اختر إحدى الصفحات التالية."
+
+[en]
+lang_name = "English"
+brand = "Al Mazboura"
+brand_sub = "Logistics Company"
+name_full = "Al Mazboura Logistics Company"
+skip = "Skip to content"
+nav_label = "Main menu"
+menu = "Menu"
+crumbs_label = "Breadcrumb"
+cta_quote = "Request a quote"
+cta_quote_short = "Get a quote"
+cta_wa = "Message us on WhatsApp"
+wa_hello = "Hello, I would like a quote for a transport job."
+phone = "Phone"
+whatsapp = "WhatsApp"
+email = "Email"
+hours_label = "Working hours"
+hours = "Saturday to Thursday, 7:00 am – 5:00 pm"
+location_label = "Location"
+location = "Riyadh, Saudi Arabia"
+city = "Riyadh"
+country = "Saudi Arabia"
+map_open = "Open in Google Maps"
+footer_desc = "Transport of water pipes, heavy equipment and large loads across Saudi Arabia, with route planning and permit coordination."
+footer_services = "Services"
+footer_company = "Company"
+footer_contact = "Contact"
+rights = "All rights reserved."
+abar_label = "Quick contact"
+abar_call = "Call"
+abar_wa = "WhatsApp"
+abar_quote = "Quote"
+lb_label = "Photo viewer"
+lb_prev = "Previous"
+lb_next = "Next"
+lb_close = "Close"
+nf_title = "Page not found"
+nf_text = "The address may have changed. Pick one of these pages."
+
+# ------------------------------------------------------------------ photos
+# Real company photos. alt = what is in the picture; cap = short caption.
+[photos.hero-wide.ar]
+alt = "شاحنة فولفو من أسطول المزبورة تقل أنبوبًا فولاذيًا ضخمًا على مقطورة وقت الغروب"
+cap = "أنبوب فولاذي كبير القطر على مقطورة من أسطولنا"
+[photos.hero-wide.en]
+alt = "An Al Mazboura Volvo truck hauling a huge steel pipe on a trailer at sunset"
+cap = "A large-diameter steel pipe on one of our trailers"
+
+[photos.hero-tall.ar]
+alt = "شاحنة فولفو من أسطول المزبورة تقل أنبوبًا فولاذيًا ضخمًا على مقطورة وقت الغروب"
+cap = "أنبوب فولاذي كبير القطر على مقطورة من أسطولنا"
+[photos.hero-tall.en]
+alt = "An Al Mazboura Volvo truck hauling a huge steel pipe on a trailer at sunset"
+cap = "A large-diameter steel pipe on one of our trailers"
+
+[photos.pipes-flanged.ar]
+alt = "أنابيب مياه كبيرة ذات فلنجات محمّلة ومربوطة على مقطورة مسطحة"
+cap = "شحن أنابيب مياه ضخمة ذات فلنجات"
+[photos.pipes-flanged.en]
+alt = "Large flanged water pipes loaded and strapped on a flatbed trailer"
+cap = "Hauling large flanged water pipes"
+
+[photos.pipes-crane-yard.ar]
+alt = "رافعة تحمّل أنبوبًا على شاحنة في ساحة أنابيب، وعامل يوجّه الأنبوب بحبل"
+cap = "تحميل أنبوب بالرافعة مع توجيهه بالحبل"
+[photos.pipes-crane-yard.en]
+alt = "A crane loading a pipe onto a truck in a pipe yard while a worker guides it with a tag line"
+cap = "Crane loading, with a tag line to guide the pipe"
+
+[photos.pipes-single.ar]
+alt = "أنبوب واحد كبير القطر على مقطورة طويلة في طريق صحراوي"
+cap = "أنبوب واحد كبير القطر على مقطورة طويلة"
+[photos.pipes-single.en]
+alt = "A single large-diameter pipe on a long trailer on a desert road"
+cap = "One large-diameter pipe on a long trailer"
+
+[photos.pipes-wrapped.ar]
+alt = "رافعة ترفع حزمة أنابيب مغلّفة إلى مقطورة مسطحة"
+cap = "حزمة أنابيب مغلّفة أثناء تحميلها"
+[photos.pipes-wrapped.en]
+alt = "A crane lifting a wrapped bundle of pipes onto a flatbed trailer"
+cap = "A wrapped pipe bundle going onto the trailer"
+
+[photos.lowbed-drill.ar]
+alt = "شاحنة فولفو تسحب لوبد عليه حفّارة مجنزرة صفراء"
+cap = "حفّارة مجنزرة على لوبد"
+[photos.lowbed-drill.en]
+alt = "A Volvo truck pulling a lowbed that carries a yellow crawler drill rig"
+cap = "A crawler drill rig on a lowbed"
+
+[photos.pipes-loading.ar]
+alt = "رافعة تحمّل أنبوبًا على شاحنة فولفو"
+cap = "تجهيز الحمولة للنقل"
+[photos.pipes-loading.en]
+alt = "A crane loading a pipe onto a Volvo truck"
+cap = "Preparing a load for transport"
+
+[photos.pipes-ramps.ar]
+alt = "أنابيب كبيرة القطر على مقطورات لوبد ومنحدراتها مرفوعة"
+cap = "أنابيب كبيرة على مقطورات لوبد"
+[photos.pipes-ramps.en]
+alt = "Large-diameter pipes on lowbed trailers with their ramps raised"
+cap = "Large pipes on lowbed trailers"
+
+[photos.pipes-two-trucks.ar]
+alt = "شاحنتا فولفو تحملان أنابيب كبيرة القطر"
+cap = "أسطولنا في الميدان"
+[photos.pipes-two-trucks.en]
+alt = "Two Volvo trucks carrying large-diameter pipes"
+cap = "Our fleet in the field"
+
+[photos.pipes-blue-truck.ar]
+alt = "شاحنة فولفو زرقاء تحمل أنبوبًا وبجانبها رافعة"
+cap = "لقطة من عملياتنا"
+[photos.pipes-blue-truck.en]
+alt = "A blue Volvo truck carrying a pipe, with a crane beside it"
+cap = "From our operations"
+
+[photos.pipes-site.ar]
+alt = "شاحنة فولفو بيضاء تحمل أنبوبًا كبيرًا في موقع مشروع"
+cap = "أنبوب كبير في موقع المشروع"
+[photos.pipes-site.en]
+alt = "A white Volvo truck carrying a large pipe at a project site"
+cap = "A large pipe at the project site"
+
+[photos.lowbed-crane.ar]
+alt = "لوبد يحمل رافعة متنقلة صفراء"
+cap = "رافعة متنقلة على لوبد"
+[photos.lowbed-crane.en]
+alt = "A lowbed carrying a yellow mobile crane"
+cap = "A mobile crane on a lowbed"
+
+[photos.lowbed-sany.ar]
+alt = "لوبد يحمل رافعة شاحنة من نوع ساني"
+cap = "رافعة ساني على لوبد"
+[photos.lowbed-sany.en]
+alt = "A lowbed carrying a SANY truck crane"
+cap = "A SANY truck crane on a lowbed"
+
+[photos.video-poster.ar]
+alt = "مقطورة طويلة تنقل وعاءً أسطوانيًا ضخمًا مكسوًّا بالمعدن وقت الغروب"
+cap = "حمولة استثنائية على مقطورة طويلة"
+[photos.video-poster.en]
+alt = "A long trailer carrying a huge metal-clad cylindrical vessel at dusk"
+cap = "An oversized load on a long trailer"
+
+# ------------------------------------------------------------------ drawings
+# Drawn diagrams for loads we have no photos of yet. Not to scale; say so.
+[schematics.pipes.ar]
+title = "رسم توضيحي: أنابيب مربوطة على مقطورة مسطحة بطول 12 إلى 13 مترًا"
+side = "منظر جانبي: الأنبوب مربوط بالأحزمة"
+end = "مقطع: أنبوبان حسب القطر"
+deck = "مقطورة مسطحة 12–13 م"
+cap = "على مقطوراتنا المسطحة بطول 12 إلى 13 مترًا تحمل الشاحنة غالبًا أنبوبين، والعدد يعتمد على قطر الأنبوب. رسم توضيحي بغير مقياس."
+[schematics.pipes.en]
+title = "Diagram: pipes strapped on a 12 to 13 m flatbed trailer"
+side = "Side view: pipe secured with straps"
+end = "End view: two pipes, by diameter"
+deck = "Flatbed trailer, 12–13 m"
+cap = "On our 12 to 13 m flatbeds a truck usually carries two pipes; the number depends on pipe diameter. Diagram, not to scale."
+
+[schematics.steel.ar]
+title = "رسم توضيحي: حزم حديد مرصوصة ومربوطة على تريلا سطحة"
+side = "منظر جانبي: حزم مرصوصة ومربوطة"
+end = "مقطع: حزم حديد التسليح"
+deck = "تريلا سطحة 12–13 م"
+cap = "تُرص حزم الحديد على طول التريلا السطحة وتُثبّت بالأحزمة والسلاسل قبل التحرك. رسم توضيحي بغير مقياس."
+[schematics.steel.en]
+title = "Diagram: steel bundles stacked and strapped on a flatbed trailer"
+side = "Side view: stacked, strapped bundles"
+end = "End view: rebar bundles"
+deck = "Flatbed trailer, 12–13 m"
+cap = "Steel bundles are stacked along the flatbed and secured with straps and chains before departure. Diagram, not to scale."
+
+[schematics.containers.ar]
+title = "رسم توضيحي: حاويتان 20 قدمًا على مقطورة مسطحة"
+box = "حاوية 20 قدمًا (6.06 م)"
+deck = "مقطورة مسطحة"
+cap = "الطول القياسي للحاوية 20 قدمًا هو 6.06 م، وللحاوية 40 قدمًا 12.19 م. رسم توضيحي بغير مقياس."
+[schematics.containers.en]
+title = "Diagram: two 20 ft containers on a flatbed trailer"
+box = "20 ft container (6.06 m)"
+deck = "Flatbed trailer"
+cap = "A standard 20 ft container is 6.06 m long and a 40 ft container 12.19 m. Diagram, not to scale."
+
+# ------------------------------------------------------------------ fleet and equipment (from the current site)
+[[equipment]]
+ar = { t = "مقطورات مسطحة (فلاتبد) للأنابيب", spec = "12–13 م", p = "منصات مسطحة بطول 12 إلى 13 مترًا، مع حواجز وتربيط لحزم الأنابيب." }
+en = { t = "Flatbed pipe trailers", spec = "12–13 m", p = "Flat decks 12 to 13 m long, with side barriers and strapping for pipe bundles." }
+[[equipment]]
+ar = { t = "لوبد متعدد المحاور", spec = "", p = "للمعدات الثقيلة والحمولات الكبيرة، مع توزيع آمن للوزن ومسارات معتمدة." }
+en = { t = "Multi-axle lowbeds", spec = "", p = "For heavy equipment and large loads, with safe weight distribution and approved routes." }
+[[equipment]]
+ar = { t = "تريلات حاملة للأنابيب", spec = "", p = "دعامات جانبية تمنع تدحرج الأنابيب طوال الرحلة." }
+en = { t = "Pipe-carrier trailers", spec = "", p = "Side supports that stop pipes from rolling for the whole trip." }
+[[equipment]]
+ar = { t = "رافعات شوكية", spec = "3–10 طن", p = "تحميل وتفريغ داخل الساحات بطواقم مدربة على إجراءات السلامة." }
+en = { t = "Forklifts", spec = "3–10 t", p = "Loading and unloading inside yards, by crews trained in safety procedures." }
+[[equipment]]
+ar = { t = "شاحنات بذراع هيدروليكي", spec = "", p = "تحميل ونقل المعدات والأنابيب في المواقع الضيقة." }
+en = { t = "Hydraulic-arm trucks", spec = "", p = "Lifting and moving equipment and pipes on tight sites." }
+[[equipment]]
+ar = { t = "ونش سحب وتجهيزات تحميل", spec = "", p = "للمواقع الصعبة، ويقلل الحاجة إلى رافعات من خارج الموقع." }
+en = { t = "Winch and loading gear", spec = "", p = "For difficult sites, so fewer outside cranes are needed." }
+[[equipment]]
+ar = { t = "سيارات مرافقة وسلامة", spec = "", p = "ترافق الحمولات العريضة وتؤمّن المسار وفق اشتراطات المرور." }
+en = { t = "Escort and safety vehicles", spec = "", p = "Escort wide loads and secure the route as traffic rules require." }
+[[equipment]]
+ar = { t = "أحزمة وسلاسل تثبيت", spec = "", p = "أحزمة شد (Ratchet Straps) وسلاسل وسدادات تمنع حركة الحمولة." }
+en = { t = "Straps and chains", spec = "", p = "Ratchet straps, chains and plugs that keep the load from shifting." }
+
+# ------------------------------------------------------------------ quote form
+[form.ar]
+group_load = "الحمولة"
+group_route = "المسار والموعد"
+group_contact = "بيانات التواصل"
+required_mark = "(مطلوب)"
+optional_mark = "(اختياري)"
+choose = "اختر نوع الحمولة"
+cargo = "نوع الحمولة"
+cargo_options = [["pipes", "أنابيب ومواسير"], ["lowbed", "معدات ثقيلة (لوبد)"], ["steel", "حديد التسليح وحديد إنشائي"], ["containers", "حاويات"], ["materials", "مواد ثقيلة (صبيّات)"], ["other", "حمولة أخرى"]]
+desc = "وصف الحمولة"
+desc_hint = "مثال: أنابيب حديد مغلّفة، أو حفّارة مجنزرة مع موديلها."
+dims = "الأبعاد"
+dims_hint = "الطول × العرض × الارتفاع، أو القطر والطول للأنابيب."
+weight = "الوزن التقريبي بالطن"
+weight_hint = "وزن القطعة أو الحمولة كاملة."
+qty = "العدد"
+from = "مدينة التحميل"
+from_hint = "المدينة أو الميناء أو اسم الموقع."
+to = "مدينة التسليم"
+to_hint = "المدينة أو اسم الموقع."
+date = "تاريخ التحميل المطلوب"
+name = "الاسم"
+company = "الشركة"
+phone = "رقم الجوال"
+phone_hint = "مثال: 05XXXXXXXX"
+email = "البريد الإلكتروني"
+notes = "ملاحظات"
+send_wa = "أرسل الطلب عبر واتساب"
+send_email = "أرسل الطلب بالبريد"
+note = "يُجهّز الطلب في واتساب أو في تطبيق البريد لديك، ولا يُرسل شيء قبل أن تضغط إرسال هناك. لا يحفظ الموقع بياناتك."
+cities = ["الرياض", "جدة", "مكة المكرمة", "المدينة المنورة", "الدمام", "الخبر", "الجبيل", "الأحساء", "القطيف", "ينبع", "رابغ", "الطائف", "تبوك", "بريدة", "حائل", "أبها", "خميس مشيط", "جازان", "نجران"]
+[form.ar.js]
+summary = "أكمل الحقول التالية قبل الإرسال:"
+required = "هذا الحقل مطلوب."
+phone_bad = "اكتب رقم جوال صحيحًا، مثل 0548874072."
+email_bad = "اكتب بريدًا إلكترونيًا صحيحًا، مثل name@company.com."
+opened_wa = "فتحنا واتساب ومعه الطلب جاهزًا. اضغط إرسال هناك."
+opened_email = "فتحنا تطبيق البريد ومعه الطلب جاهزًا. اضغط إرسال هناك."
+subject = "طلب عرض سعر"
+greeting = "السلام عليكم، أرغب في عرض سعر لنقل حمولة:"
+l_cargo = "نوع الحمولة"
+l_desc = "الوصف"
+l_dims = "الأبعاد"
+l_weight = "الوزن التقريبي (طن)"
+l_qty = "العدد"
+l_from = "من"
+l_to = "إلى"
+l_date = "تاريخ التحميل"
+l_name = "الاسم"
+l_company = "الشركة"
+l_phone = "الجوال"
+l_email = "البريد"
+l_notes = "ملاحظات"
+
+[form.en]
+group_load = "The load"
+group_route = "Route and date"
+group_contact = "Your details"
+required_mark = "(required)"
+optional_mark = "(optional)"
+choose = "Choose the load type"
+cargo = "Load type"
+cargo_options = [["pipes", "Pipes"], ["lowbed", "Heavy equipment (lowbed)"], ["steel", "Rebar and structural steel"], ["containers", "Containers"], ["materials", "Heavy materials"], ["other", "Other load"]]
+desc = "Describe the load"
+desc_hint = "For example: coated steel pipes, or a crawler drill rig and its model."
+dims = "Dimensions"
+dims_hint = "Length × width × height, or diameter and length for pipes."
+weight = "Approximate weight in tonnes"
+weight_hint = "Per piece or for the whole load."
+qty = "Quantity"
+from = "Loading city"
+from_hint = "City, port or site name."
+to = "Delivery city"
+to_hint = "City or site name."
+date = "Loading date"
+name = "Name"
+company = "Company"
+phone = "Mobile number"
+phone_hint = "For example: +966 5X XXX XXXX"
+email = "Email"
+notes = "Notes"
+send_wa = "Send request on WhatsApp"
+send_email = "Send request by email"
+note = "Your request opens ready in WhatsApp or your email app; nothing is sent until you press send there. This site does not store your details."
+cities = ["Riyadh", "Jeddah", "Makkah", "Madinah", "Dammam", "Al Khobar", "Jubail", "Al Ahsa", "Qatif", "Yanbu", "Rabigh", "Taif", "Tabuk", "Buraidah", "Hail", "Abha", "Khamis Mushait", "Jazan", "Najran"]
+[form.en.js]
+summary = "Complete these fields before sending:"
+required = "This field is required."
+phone_bad = "Enter a valid mobile number, such as +966 54 887 4072."
+email_bad = "Enter a valid email address, such as name@company.com."
+opened_wa = "WhatsApp is open with your request ready. Press send there."
+opened_email = "Your email app is open with your request ready. Press send there."
+subject = "Quote request"
+greeting = "Hello, I would like a quote for this load:"
+l_cargo = "Load type"
+l_desc = "Description"
+l_dims = "Dimensions"
+l_weight = "Approx. weight (t)"
+l_qty = "Quantity"
+l_from = "From"
+l_to = "To"
+l_date = "Loading date"
+l_name = "Name"
+l_company = "Company"
+l_phone = "Mobile"
+l_email = "Email"
+l_notes = "Notes"

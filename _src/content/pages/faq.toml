@@ -1,0 +1,134 @@
+# FAQ. The only page with FAQPage structured data (every answer is visible on the page).
+# Every answer restates a fact already on the current site.
+id = "faq"
+slug = "faq/"
+parent = "home"
+og = "home"
+
+[ar]
+nav = "الأسئلة الشائعة"
+crumb = "الأسئلة الشائعة"
+title = "أسئلة شائعة عن نقل الأنابيب والمعدات الثقيلة | المزبورة"
+description = "إجابات عن نقل الأنابيب الطويلة، وعدد الأنابيب على الشاحنة، والتغليف، وتتبع الرحلات، والتصاريح، والمرافقة، وطول المقطورات، وطلب عرض السعر من المزبورة."
+h1 = "الأسئلة الشائعة"
+
+[[ar.blocks]]
+type = "page_head"
+lead = "إجابات مختصرة عن أكثر ما يسألنا عنه العملاء قبل طلب عرض السعر. لم تجد سؤالك؟ اتصل بنا أو راسلنا على واتساب."
+
+[[ar.blocks]]
+type = "faq"
+heading = "عن الأنابيب والحمولة"
+schema = true
+[[ar.blocks.items]]
+q = "هل تنقلون أنابيب بطول يتجاوز 12 مترًا؟"
+a = "نعم. نوفر حلول تحميل وتثبيت للأنابيب الطويلة، مع دراسة مسار خاصة وتنسيق مع الجهات المعنية."
+[[ar.blocks.items]]
+q = "كم أنبوبًا تحمل الشاحنة الواحدة؟"
+a = "يعتمد ذلك على قطر الأنبوب، وغالبًا تحمل الشاحنة الواحدة لدينا أنبوبين."
+[[ar.blocks.items]]
+q = "هل تشرفون على تغليف الأنابيب وحمايتها؟"
+a = "نعم. لدينا مواد تغليف وأركان حماية وأحزمة ربط معتمدة لتجنب الخدوش أثناء التحميل والنقل."
+[[ar.blocks.items]]
+q = "ما طول المقطورات المسطحة لديكم؟"
+a = "مقطوراتنا المسطحة بطول 12 إلى 13 مترًا، مع حواجز وتربيط لحزم الأنابيب."
+
+[[ar.blocks]]
+type = "faq"
+heading = "عن المسار والسلامة"
+schema = true
+[[ar.blocks.items]]
+q = "هل تنسقون التصاريح وتخططون المسار؟"
+a = "نعم. ننسق التصاريح ونخطط المسار لتجاوز العوائق، وندرس الارتفاعات قبل نقل المعدات الثقيلة."
+[[ar.blocks.items]]
+q = "هل لديكم سيارات مرافقة للحمولات العريضة؟"
+a = "نعم. لدينا سيارات مرافقة وسلامة تؤمّن المسار وتشرف على الحمولات العريضة وفق اشتراطات المرور."
+[[ar.blocks.items]]
+q = "هل تقدمون خدمة تتبّع الشاحنات؟"
+a = "نوفر تقارير حالة وتتبّعًا للرحلات، ويمكن مشاركة مستجدات حالة التسليم مع العميل."
+[[ar.blocks.items]]
+q = "هل توفرون التحميل والتنزيل؟"
+a = "لدينا رافعات شوكية من 3 إلى 10 أطنان للساحات، وشاحنات بذراع هيدروليكي للمواقع الضيقة، وونش سحب وتجهيزات تحميل للمواقع الصعبة."
+
+[[ar.blocks]]
+type = "faq"
+heading = "عن الطلب والتواصل"
+schema = true
+[[ar.blocks.items]]
+q = "كيف أطلب عرض سعر؟"
+a = "املأ نموذج طلب عرض السعر في الموقع وأرسله عبر واتساب أو البريد، أو اتصل بنا على 0548874072."
+[[ar.blocks.items]]
+q = "ما المعلومات التي تحتاجونها لعرض السعر؟"
+a = "نوع الحمولة، وأبعادها ووزنها، وعددها، وموقع التحميل وموقع التسليم، وتاريخ التحميل المطلوب."
+[[ar.blocks.items]]
+q = "أين مقر الشركة وما ساعات العمل؟"
+a = "مقرنا في الرياض، وساعات العمل من السبت إلى الخميس، من 7 صباحًا إلى 5 مساءً."
+
+[[ar.blocks]]
+type = "cta"
+heading = "سؤالك عن حمولة محددة؟"
+text = "أرسل تفاصيلها، ونجيبك مع عرض السعر."
+
+[en]
+nav = "FAQ"
+crumb = "FAQ"
+title = "Pipe and Heavy Equipment Transport FAQ | Al Mazboura"
+description = "Answers on long pipes, pipes per truck, wrapping, trip tracking, permits, escorts, trailer length and how to request a quote from Al Mazboura Logistics."
+h1 = "Frequently asked questions"
+
+[[en.blocks]]
+type = "page_head"
+lead = "Short answers to what clients ask us most before requesting a quote. Question not here? Call us or message us on WhatsApp."
+
+[[en.blocks]]
+type = "faq"
+heading = "Pipes and loads"
+schema = true
+[[en.blocks.items]]
+q = "Do you transport pipes longer than 12 m?"
+a = "Yes. We provide loading and securing for long pipes, with a special route study and coordination with the relevant authorities."
+[[en.blocks.items]]
+q = "How many pipes does one truck carry?"
+a = "It depends on the pipe diameter; one of our trucks usually carries two pipes."
+[[en.blocks.items]]
+q = "Do you handle pipe wrapping and protection?"
+a = "Yes. We have wrapping materials, corner protectors and approved straps to prevent scratches during loading and transport."
+[[en.blocks.items]]
+q = "How long are your flatbed trailers?"
+a = "Our flatbed trailers are 12 to 13 m long, with side barriers and strapping for pipe bundles."
+
+[[en.blocks]]
+type = "faq"
+heading = "Route and safety"
+schema = true
+[[en.blocks.items]]
+q = "Do you coordinate permits and plan the route?"
+a = "Yes. We coordinate permits and plan the route around obstacles, and we study heights before moving heavy equipment."
+[[en.blocks.items]]
+q = "Do you have escort vehicles for wide loads?"
+a = "Yes. Our escort and safety vehicles secure the route and supervise wide loads as traffic rules require."
+[[en.blocks.items]]
+q = "Do you offer truck tracking?"
+a = "We provide trip status reports and tracking, and delivery status updates can be shared with the client."
+[[en.blocks.items]]
+q = "Do you provide loading and unloading?"
+a = "We have forklifts from 3 to 10 tonnes for yards, hydraulic-arm trucks for tight sites, and a winch and loading gear for difficult sites."
+
+[[en.blocks]]
+type = "faq"
+heading = "Requests and contact"
+schema = true
+[[en.blocks.items]]
+q = "How do I request a quote?"
+a = "Fill in the quote request form on this site and send it by WhatsApp or email, or call us on +966 54 887 4072."
+[[en.blocks.items]]
+q = "What information do you need for a quote?"
+a = "Load type, dimensions and weight, quantity, loading and delivery sites, and the required loading date."
+[[en.blocks.items]]
+q = "Where are you based and what are your hours?"
+a = "We are based in Riyadh. Working hours are Saturday to Thursday, 7:00 am to 5:00 pm."
+
+[[en.blocks]]
+type = "cta"
+heading = "Asking about a specific load?"
+text = "Send its details and we will answer with the quote."

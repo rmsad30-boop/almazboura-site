@@ -1,0 +1,285 @@
+# Service page: pipe transport. Primary phrases (C_seo.md): AR "نقل مواسير", EN "pipe transport saudi arabia".
+id = "pipes"
+slug = "services/pipe-transport/"
+parent = "services"
+service = true
+og = "pipes"
+images = ["pipes-flanged", "pipes-crane-yard", "pipes-wrapped", "pipes-single"]
+
+[ar]
+nav = "نقل المواسير"
+crumb = "نقل المواسير والأنابيب"
+title = "نقل مواسير وأنابيب المياه في السعودية | المزبورة"
+description = "نقل مواسير وأنابيب المياه على مقطورات مسطحة بطول 12–13 م وتريلات حاملة للأنابيب، مع تربيط يمنع الحركة وحماية للطلاء وتنسيق للأنابيب الطويلة. اطلب عرض سعر."
+h1 = "نقل المواسير وأنابيب المياه"
+service_type = "نقل مواسير وأنابيب"
+
+[[ar.blocks]]
+type = "page_head"
+lead = "ننقل مواسير وأنابيب المياه بأقطار وأطوال مختلفة من المصنع أو الساحة إلى موقع المشروع، على مقطورات مسطحة وتريلات حاملة للأنابيب، مع تربيط يمنع الحركة وحماية تحفظ الطلاء."
+photo = "pipes-flanged"
+cargo = "pipes"
+[[ar.blocks.facts]]
+k = "طول المقطورة المسطحة"
+v = "12–13 م"
+[[ar.blocks.facts]]
+k = "الحمولة المعتادة"
+v = "أنبوبان على الشاحنة غالبًا، حسب القطر"
+[[ar.blocks.facts]]
+k = "الأنابيب الأطول من 12 م"
+v = "بدراسة مسار خاصة وتنسيق مع الجهات المعنية"
+[[ar.blocks.facts]]
+k = "الحماية"
+v = "مواد تغليف وأركان حماية وأحزمة معتمدة"
+
+[[ar.blocks]]
+type = "text"
+heading = "ما الذي ننقله، وعلى أي مقطورة"
+schematic = "pipes"
+html = """
+<p>ننقل أنابيب المياه الفولاذية الكبيرة القطر، والأنابيب ذات الفلنجات، وحزم الأنابيب الأصغر. نختار المقطورة حسب قطر الأنبوب وطوله ووزنه:</p>
+<ul>
+<li><strong>مقطورات مسطحة بطول 12 إلى 13 مترًا</strong> لحزم الأنابيب وللأنابيب التي لا يتجاوز طولها المقطورة، مع حواجز جانبية وتربيط.</li>
+<li><strong>تريلات حاملة للأنابيب</strong> بدعامات جانبية تمنع تدحرج الأنابيب الكبيرة القطر.</li>
+<li><strong>الأنابيب الأطول من 12 مترًا</strong> نخطط لها مسارًا خاصًا وننسق مع الجهات المعنية قبل التحرك.</li>
+</ul>
+<p>عدد الأنابيب على الشاحنة الواحدة يحدده قطر الأنبوب، وغالبًا تحمل شاحناتنا أنبوبين.</p>
+"""
+
+[[ar.blocks]]
+type = "list"
+heading = "كيف نحمي الأنبوب وطلاءه"
+intro = "الطلاء الخارجي للأنبوب يُخدش بسهولة عند الربط والتحميل، لذلك تبدأ الحماية قبل أن يرتفع الأنبوب عن الأرض."
+cols = 2
+[[ar.blocks.items]]
+t = "خطة تحميل قبل الرفع"
+p = "نحدد ترتيب الأنابيب على المقطورة ونقاط الربط، ونحمّل وفق إجراءات تحميل وتنزيل معتمدة."
+[[ar.blocks.items]]
+t = "دعامات جانبية"
+p = "تمنع تدحرج الأنابيب الكبيرة وتبقيها في مكانها طوال الرحلة."
+[[ar.blocks.items]]
+t = "مواد تغليف وأركان حماية"
+p = "توضع بين الحزام والأنبوب وعند الحواف، لتجنب الخدوش على الطلاء أثناء التحميل والنقل."
+[[ar.blocks.items]]
+t = "أحزمة شد وسلاسل وسدادات"
+p = "أحزمة Ratchet وسلاسل وسدادات تُثبّت الأنابيب حتى لا تتحرك عند الفرملة أو في المنعطفات."
+[[ar.blocks.items]]
+t = "تحميل وتنزيل في الساحات"
+p = "رافعات شوكية من 3 إلى 10 أطنان، وشاحنات بذراع هيدروليكي للمواقع الضيقة."
+[[ar.blocks.items]]
+t = "متابعة حتى التسليم"
+p = "نتابع الرحلة ونشاركك حالة التسليم حتى تصل الأنابيب إلى الموقع."
+
+[[ar.blocks]]
+type = "photos"
+heading = "من أعمالنا في نقل الأنابيب"
+items = ["pipes-crane-yard", "pipes-wrapped", "pipes-single"]
+more = "شاهد صورًا أكثر من أعمالنا"
+more_page = "projects"
+
+[[ar.blocks]]
+type = "checklist"
+heading = "لعرض سعر دقيق، أرسل لنا"
+cta = "اطلب عرض سعر لنقل أنابيب"
+cargo = "pipes"
+items = [
+  "نوع الأنبوب ومادته، وهل هو مطلي أو مغلّف",
+  "القطر الخارجي والطول ووزن الأنبوب الواحد",
+  "عدد الأنابيب",
+  "موقع التحميل وموقع التسليم",
+  "من يوفّر الرافعة في موقعي التحميل والتنزيل",
+  "تاريخ التحميل المطلوب",
+]
+
+[[ar.blocks]]
+type = "steps"
+heading = "كيف ننفذ نقل الأنابيب"
+[[ar.blocks.items]]
+t = "استلام المتطلبات ومسار المشروع"
+p = "نستلم مواصفات الأنابيب ومواقع التحميل والتسليم والموعد."
+[[ar.blocks.items]]
+t = "معاينة الأنابيب والمعدات المطلوبة"
+p = "نحدد نوع المقطورة وعدد الشاحنات وأدوات التثبيت."
+[[ar.blocks.items]]
+t = "إصدار التصاريح وتخطيط المسار"
+p = "للأنابيب الطويلة ننسق مع الجهات المعنية ونختار المسار."
+[[ar.blocks.items]]
+t = "التغليف والتحميل بمنهجية السلامة"
+p = "نحمي الطلاء ونربط الحمولة قبل التحرك."
+[[ar.blocks.items]]
+t = "النقل والتسليم وإصدار التقارير"
+p = "نتابع الرحلة ونشاركك حالة التسليم."
+
+[[ar.blocks]]
+type = "faq"
+heading = "أسئلة عن نقل الأنابيب"
+[[ar.blocks.items]]
+q = "هل تنقلون أنابيب بطول يتجاوز 12 مترًا؟"
+a = "نعم. نوفر حلول تحميل وتثبيت للأنابيب الطويلة، مع دراسة مسار خاصة وتنسيق مع الجهات المعنية."
+[[ar.blocks.items]]
+q = "كم أنبوبًا تحمل الشاحنة الواحدة؟"
+a = "يعتمد ذلك على قطر الأنبوب، وغالبًا تحمل الشاحنة الواحدة لدينا أنبوبين."
+[[ar.blocks.items]]
+q = "هل تشرفون على تغليف الأنابيب وحمايتها؟"
+a = "نعم. لدينا مواد تغليف وأركان حماية وأحزمة ربط معتمدة لتجنب الخدوش أثناء التحميل والنقل."
+
+[[ar.blocks]]
+type = "links"
+heading = "خدمات أخرى"
+[[ar.blocks.items]]
+page = "lowbed"
+text = "نقل المعدات الثقيلة باللوبد"
+[[ar.blocks.items]]
+page = "steel"
+text = "نقل حديد التسليح بالتريلات السطحة"
+[[ar.blocks.items]]
+page = "containers"
+text = "نقل الحاويات من الميناء"
+[[ar.blocks.items]]
+page = "fleet"
+text = "أسطولنا ومعداتنا"
+
+[[ar.blocks]]
+type = "cta"
+heading = "عندك أنابيب تحتاج نقلًا؟"
+text = "أرسل القطر والطول والعدد والمسار، ونعود إليك بعرض سعر."
+cargo = "pipes"
+
+[en]
+nav = "Pipe transport"
+crumb = "Pipe transport"
+title = "Pipe Transport in Saudi Arabia | Al Mazboura Logistics"
+description = "Water pipe transport on 12–13 m flatbeds and pipe-carrier trailers, with strapping that stops movement, coating protection and planning for long pipes. Request a quote."
+h1 = "Pipe transport in Saudi Arabia"
+service_type = "Pipe transport"
+
+[[en.blocks]]
+type = "page_head"
+lead = "We move water pipes of many diameters and lengths from the factory or yard to the project site, on flatbeds and pipe-carrier trailers, strapped so they cannot shift and protected so the coating arrives intact."
+photo = "pipes-flanged"
+cargo = "pipes"
+[[en.blocks.facts]]
+k = "Flatbed length"
+v = "12–13 m"
+[[en.blocks.facts]]
+k = "Usual load"
+v = "Two pipes per truck, depending on diameter"
+[[en.blocks.facts]]
+k = "Pipes longer than 12 m"
+v = "Special route study and coordination with the authorities"
+[[en.blocks.facts]]
+k = "Protection"
+v = "Wrapping, corner protectors and approved straps"
+
+[[en.blocks]]
+type = "text"
+heading = "What we carry, and on which trailer"
+schematic = "pipes"
+html = """
+<p>We carry large-diameter steel water pipes, flanged pipes and bundles of smaller pipes. The trailer is chosen by pipe diameter, length and weight:</p>
+<ul>
+<li><strong>Flatbed trailers, 12 to 13 m long</strong>, for pipe bundles and for pipes no longer than the deck, with side barriers and strapping.</li>
+<li><strong>Pipe-carrier trailers</strong> with side supports that stop large-diameter pipes from rolling.</li>
+<li><strong>Pipes longer than 12 m</strong> get a planned route and coordination with the authorities before departure.</li>
+</ul>
+<p>How many pipes fit on one truck depends on the diameter; our trucks usually carry two.</p>
+"""
+
+[[en.blocks]]
+type = "list"
+heading = "How we protect the pipe and its coating"
+intro = "Pipe coating scratches easily during strapping and loading, so protection starts before the pipe leaves the ground."
+cols = 2
+[[en.blocks.items]]
+t = "A loading plan before the lift"
+p = "We set the order of the pipes on the trailer and the tie-down points, and load to approved loading and unloading procedures."
+[[en.blocks.items]]
+t = "Side supports"
+p = "They stop large pipes from rolling and keep them in place for the whole trip."
+[[en.blocks.items]]
+t = "Wrapping and corner protectors"
+p = "Placed between strap and pipe and at the edges, so the coating is not scratched while loading and on the road."
+[[en.blocks.items]]
+t = "Ratchet straps, chains and plugs"
+p = "They hold the pipes so they do not shift under braking or in bends."
+[[en.blocks.items]]
+t = "Loading and unloading in yards"
+p = "Forklifts from 3 to 10 tonnes, and hydraulic-arm trucks for tight sites."
+[[en.blocks.items]]
+t = "Followed to delivery"
+p = "We follow the trip and share the delivery status with you until the pipes reach site."
+
+[[en.blocks]]
+type = "photos"
+heading = "From our pipe jobs"
+items = ["pipes-crane-yard", "pipes-wrapped", "pipes-single"]
+more = "See more photos of our work"
+more_page = "projects"
+
+[[en.blocks]]
+type = "checklist"
+heading = "For an accurate quote, send us"
+cta = "Request a pipe transport quote"
+cargo = "pipes"
+items = [
+  "Pipe type and material, and whether it is coated or wrapped",
+  "Outside diameter, length and weight of one pipe",
+  "Number of pipes",
+  "Loading site and delivery site",
+  "Who provides the crane at loading and at unloading",
+  "Required loading date",
+]
+
+[[en.blocks]]
+type = "steps"
+heading = "How a pipe job runs"
+[[en.blocks.items]]
+t = "Receiving requirements and project route"
+p = "We take the pipe specs, the loading and delivery sites and the date."
+[[en.blocks.items]]
+t = "Inspecting the pipes and the equipment needed"
+p = "We choose the trailer type, number of trucks and securing gear."
+[[en.blocks.items]]
+t = "Permits and route planning"
+p = "For long pipes we coordinate with the authorities and choose the route."
+[[en.blocks.items]]
+t = "Packaging and loading with safety methodology"
+p = "We protect the coating and secure the load before departure."
+[[en.blocks.items]]
+t = "Transport, delivery and reports"
+p = "We follow the trip and share the delivery status with you."
+
+[[en.blocks]]
+type = "faq"
+heading = "Questions about pipe transport"
+[[en.blocks.items]]
+q = "Do you transport pipes longer than 12 m?"
+a = "Yes. We provide loading and securing for long pipes, with a special route study and coordination with the relevant authorities."
+[[en.blocks.items]]
+q = "How many pipes does one truck carry?"
+a = "It depends on the pipe diameter; one of our trucks usually carries two pipes."
+[[en.blocks.items]]
+q = "Do you handle pipe wrapping and protection?"
+a = "Yes. We have wrapping materials, corner protectors and approved straps to prevent scratches during loading and transport."
+
+[[en.blocks]]
+type = "links"
+heading = "Other services"
+[[en.blocks.items]]
+page = "lowbed"
+text = "Heavy equipment transport by lowbed"
+[[en.blocks.items]]
+page = "steel"
+text = "Rebar and steel on flatbed trailers"
+[[en.blocks.items]]
+page = "containers"
+text = "Container transport from the port"
+[[en.blocks.items]]
+page = "fleet"
+text = "Our fleet and equipment"
+
+[[en.blocks]]
+type = "cta"
+heading = "Have pipes to move?"
+text = "Send the diameter, length, quantity and route, and we will come back with a quote."
+cargo = "pipes"

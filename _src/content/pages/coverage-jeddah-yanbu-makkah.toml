@@ -1,0 +1,28 @@
+# CONTENT SLOT, NOT BUILT (draft = true). Do not publish until the owner supplies every fact below.
+# A city page that only swaps the city name is doorway content (C_seo.md): each one needs facts unique to the region.
+# Facts the owner must supply:
+#   - Is there a yard, depot or permanent crew in this region? (address if yes)
+#   - Which routes and sites are served regularly from here (e.g. port, industrial city), in words the owner approves
+#   - 2 or 3 real jobs in the region the owner allows us to describe (no client name without written permission)
+#   - Real photos taken in the region
+#   - Any region-specific permit or timing constraint the owner actually deals with
+draft = true
+id = "coverage-jeddah-yanbu-makkah"
+slug = "coverage/jeddah-yanbu-makkah/"
+parent = "services"
+
+[ar]
+nav = "نقل معدات ثقيلة في جدة وينبع ومكة"
+crumb = "نقل معدات ثقيلة في جدة وينبع ومكة"
+title = "نقل معدات ثقيلة في جدة وينبع ومكة | المزبورة"
+description = ""
+h1 = "نقل معدات ثقيلة في جدة وينبع ومكة"
+blocks = []
+
+[en]
+nav = "Heavy transport in Jeddah, Yanbu and Makkah"
+crumb = "Heavy transport in Jeddah, Yanbu and Makkah"
+title = "Heavy transport in Jeddah, Yanbu and Makkah | Al Mazboura"
+description = ""
+h1 = "Heavy transport in Jeddah, Yanbu and Makkah"
+blocks = []

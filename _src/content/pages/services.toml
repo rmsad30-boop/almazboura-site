@@ -1,0 +1,174 @@
+# Services hub. Links to the four service pages and lists the supporting services from the current site.
+id = "services"
+slug = "services/"
+parent = "home"
+og = "pipes"
+images = ["pipes-wrapped"]
+
+[ar]
+nav = "الخدمات"
+crumb = "الخدمات"
+title = "خدمات النقل الثقيل: أنابيب ومعدات وحديد وحاويات | المزبورة"
+description = "خدمات المزبورة للنقل الثقيل داخل المملكة: نقل المواسير، ونقل المعدات الثقيلة باللوبد، ونقل حديد التسليح بالتريلات السطحة، ونقل الحاويات من الميناء، مع التصاريح والتغليف."
+h1 = "خدمات النقل الثقيل"
+
+[[ar.blocks]]
+type = "page_head"
+lead = "ننقل الحمولات الطويلة والثقيلة التي لا تحملها الشاحنات العادية: الأنابيب والمعدات وحديد التسليح والحاويات. ولكل حمولة مقطورة مناسبة وطريقة تثبيت تناسبها."
+photo = "pipes-wrapped"
+
+[[ar.blocks]]
+type = "tiles"
+heading = "اختر نوع الحمولة"
+[[ar.blocks.items]]
+page = "pipes"
+photo = "pipes-flanged"
+title = "نقل المواسير وأنابيب المياه"
+text = "أنابيب كبيرة القطر وذات فلنجات وحزم أنابيب، على مقطورات مسطحة 12–13 م وتريلات حاملة للأنابيب."
+[[ar.blocks.items]]
+page = "lowbed"
+photo = "lowbed-sany"
+title = "نقل المعدات الثقيلة باللوبد"
+text = "حفارات ورافعات ومعدات إنشاء على لوبد متعدد المحاور، مع دراسة المسار والارتفاعات."
+[[ar.blocks.items]]
+page = "steel"
+schematic = "steel"
+title = "نقل حديد التسليح بالتريلات السطحة"
+text = "حديد التسليح والحديد الإنشائي، بحزم مرصوصة ومثبتة بالأحزمة والسلاسل."
+[[ar.blocks.items]]
+page = "containers"
+schematic = "containers"
+title = "نقل الحاويات من الميناء"
+text = "حاويات 20 و40 قدمًا من الميناء إلى المستودع أو موقع المشروع."
+
+[[ar.blocks]]
+type = "list"
+heading = "خدمات مساندة مع كل نقلة"
+tone = "steel"
+cols = 3
+[[ar.blocks.items]]
+t = "التراخيص والمسارات"
+p = "تنسيق التصاريح وتخطيط المسارات لتجاوز العوائق وضمان وصول آمن."
+[[ar.blocks.items]]
+t = "التغليف والحماية"
+p = "وسائل حماية للأنابيب والحواف، وأحزمة ربط معتمدة لتجنب الخدوش والضرر."
+[[ar.blocks.items]]
+t = "التخزين المؤقت"
+p = "حلول تخزين مؤقت قرب مواقع المشاريع، مع تنظيم الدخول والخروج."
+[[ar.blocks.items]]
+t = "التتبّع والتقارير"
+p = "تقارير حالة وتتبّع للرحلات، ومشاركة مستجدات التسليم مع العميل."
+[[ar.blocks.items]]
+t = "نقل المواد الثقيلة (صبيّات)"
+p = "نقل المواد الثقيلة بأمان داخل المملكة."
+[[ar.blocks.items]]
+t = "التحميل والتنزيل"
+p = "رافعات شوكية من 3 إلى 10 أطنان، وشاحنات بذراع هيدروليكي، وونش سحب للمواقع الصعبة."
+
+[[ar.blocks]]
+type = "steps"
+heading = "كيف ننفذ طلبك"
+[[ar.blocks.items]]
+t = "استلام المتطلبات ومسار المشروع"
+p = "نوع الحمولة وأبعادها ووزنها، وموقعا التحميل والتسليم، والموعد."
+[[ar.blocks.items]]
+t = "معاينة الحمولة والمعدات المطلوبة"
+p = "نحدد المقطورة وعدد الشاحنات وأدوات التثبيت."
+[[ar.blocks.items]]
+t = "إصدار التصاريح وتخطيط المسار"
+p = "للحمولات الطويلة والعريضة ننسق التصاريح ونختار المسار."
+[[ar.blocks.items]]
+t = "التغليف والتحميل بمنهجية السلامة"
+p = "نحمي الحمولة ونربطها قبل التحرك."
+[[ar.blocks.items]]
+t = "النقل والتسليم وإصدار التقارير"
+p = "نتابع الرحلة ونشاركك حالة التسليم."
+
+[[ar.blocks]]
+type = "cta"
+heading = "لا تجد حمولتك هنا؟"
+text = "صف لنا الحمولة وأبعادها ووزنها والمسار، ونخبرك كيف ننقلها."
+
+[en]
+nav = "Services"
+crumb = "Services"
+title = "Heavy Transport Services: Pipes, Equipment, Steel, Containers | Al Mazboura"
+description = "Al Mazboura heavy transport services in Saudi Arabia: pipe transport, heavy equipment by lowbed, rebar on flatbed trailers and container transport from the port, with permits and packaging."
+h1 = "Heavy transport services"
+
+[[en.blocks]]
+type = "page_head"
+lead = "We move the long and heavy loads that ordinary trucks cannot carry: pipes, machinery, rebar and containers. Each load gets the trailer and the securing method that suit it."
+photo = "pipes-wrapped"
+
+[[en.blocks]]
+type = "tiles"
+heading = "Choose your load"
+[[en.blocks.items]]
+page = "pipes"
+photo = "pipes-flanged"
+title = "Pipe transport"
+text = "Large-diameter and flanged pipes and pipe bundles, on 12–13 m flatbeds and pipe-carrier trailers."
+[[en.blocks.items]]
+page = "lowbed"
+photo = "lowbed-sany"
+title = "Heavy equipment by lowbed"
+text = "Drill rigs, cranes and construction machines on multi-axle lowbeds, with a route and height study."
+[[en.blocks.items]]
+page = "steel"
+schematic = "steel"
+title = "Rebar and steel on flatbeds"
+text = "Rebar and structural steel, in bundles stacked and secured with straps and chains."
+[[en.blocks.items]]
+page = "containers"
+schematic = "containers"
+title = "Containers from the port"
+text = "20 ft and 40 ft containers from the port to your warehouse or project site."
+
+[[en.blocks]]
+type = "list"
+heading = "Support services with every move"
+tone = "steel"
+cols = 3
+[[en.blocks.items]]
+t = "Permits and routes"
+p = "Permit coordination and route planning to get around obstacles and arrive safely."
+[[en.blocks.items]]
+t = "Packaging and protection"
+p = "Protection for pipes and edges, and approved straps to prevent scratches and damage."
+[[en.blocks.items]]
+t = "Temporary storage"
+p = "Temporary storage near project sites, with organised entry and exit."
+[[en.blocks.items]]
+t = "Tracking and reports"
+p = "Trip status reports and tracking, with delivery updates shared with the client."
+[[en.blocks.items]]
+t = "Heavy materials"
+p = "Heavy materials moved safely within the Kingdom."
+[[en.blocks.items]]
+t = "Loading and unloading"
+p = "Forklifts from 3 to 10 tonnes, hydraulic-arm trucks, and a winch for difficult sites."
+
+[[en.blocks]]
+type = "steps"
+heading = "How we carry out your request"
+[[en.blocks.items]]
+t = "Receiving requirements and project route"
+p = "Load type, dimensions and weight, the two sites, and the date."
+[[en.blocks.items]]
+t = "Inspecting the load and the equipment needed"
+p = "We choose the trailer, number of trucks and securing gear."
+[[en.blocks.items]]
+t = "Permits and route planning"
+p = "For long and wide loads we coordinate permits and choose the route."
+[[en.blocks.items]]
+t = "Packaging and loading with safety methodology"
+p = "We protect the load and secure it before departure."
+[[en.blocks.items]]
+t = "Transport, delivery and reports"
+p = "We follow the trip and share the delivery status with you."
+
+[[en.blocks]]
+type = "cta"
+heading = "Your load is not listed?"
+text = "Describe the load, its dimensions, weight and route, and we will tell you how we would move it."

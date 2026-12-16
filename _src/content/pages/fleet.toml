@@ -1,0 +1,92 @@
+# Fleet and equipment. Types only: no truck counts (the 130+ figure is unverified).
+id = "fleet"
+slug = "fleet/"
+parent = "home"
+og = "fleet"
+images = ["pipes-two-trucks", "lowbed-crane", "lowbed-drill", "pipes-ramps"]
+
+[ar]
+nav = "الأسطول"
+crumb = "الأسطول والمعدات"
+title = "أسطول المزبورة: لوبد وتريلات سطحة ومعدات تحميل | المزبورة"
+description = "أسطول المزبورة للنقل الثقيل: لوبد متعدد المحاور، تريلات سطحة 12–13 م، تريلات حاملة للأنابيب، رافعات شوكية 3–10 طن، شاحنات بذراع هيدروليكي وسيارات مرافقة."
+h1 = "أسطولنا ومعداتنا"
+
+[[ar.blocks]]
+type = "page_head"
+lead = "شاحنات ومقطورات ومعدات تحميل مخصصة للحمولات الطويلة والثقيلة، وأدوات تثبيت تبقي الحمولة في مكانها من الساحة حتى الموقع."
+photo = "pipes-two-trucks"
+
+[[ar.blocks]]
+type = "equipment"
+heading = "المقطورات والمعدات"
+
+[[ar.blocks]]
+type = "photos"
+heading = "الأسطول في العمل"
+items = ["lowbed-crane", "lowbed-drill", "pipes-ramps"]
+more = "كل صور أعمالنا"
+more_page = "projects"
+
+[[ar.blocks]]
+type = "list"
+heading = "نحن نضع السلامة أولًا"
+tone = "steel"
+cols = 3
+[[ar.blocks.items]]
+t = "إجراءات معتمدة"
+p = "إجراءات تحميل وتنزيل معتمدة، وتدريب مستمر للطاقم."
+[[ar.blocks.items]]
+t = "تثبيت قبل التحرك"
+p = "لا تتحرك الشاحنة قبل ربط الحمولة بالأحزمة والسلاسل وحماية الحواف."
+[[ar.blocks.items]]
+t = "مسار مدروس"
+p = "دراسة المسار والارتفاعات، وسيارات مرافقة للحمولات العريضة وفق اشتراطات المرور."
+
+[[ar.blocks]]
+type = "cta"
+heading = "تحتاج مقطورة لحمولة محددة؟"
+text = "أرسل نوع الحمولة وأبعادها ووزنها، ونحدد لك المقطورة المناسبة."
+
+[en]
+nav = "Fleet"
+crumb = "Fleet and equipment"
+title = "Our Fleet: Lowbeds, Flatbed Trailers and Loading Equipment | Al Mazboura"
+description = "Al Mazboura heavy transport fleet: multi-axle lowbeds, 12–13 m flatbed trailers, pipe-carrier trailers, 3–10 t forklifts, hydraulic-arm trucks and escort vehicles."
+h1 = "Our fleet and equipment"
+
+[[en.blocks]]
+type = "page_head"
+lead = "Trucks, trailers and loading equipment built for long and heavy loads, and securing gear that keeps the load in place from the yard to the site."
+photo = "pipes-two-trucks"
+
+[[en.blocks]]
+type = "equipment"
+heading = "Trailers and equipment"
+
+[[en.blocks]]
+type = "photos"
+heading = "The fleet at work"
+items = ["lowbed-crane", "lowbed-drill", "pipes-ramps"]
+more = "All photos of our work"
+more_page = "projects"
+
+[[en.blocks]]
+type = "list"
+heading = "Safety comes first"
+tone = "steel"
+cols = 3
+[[en.blocks.items]]
+t = "Approved procedures"
+p = "Approved loading and unloading procedures, and continuous crew training."
+[[en.blocks.items]]
+t = "Secured before moving"
+p = "The truck does not move until the load is strapped, chained and edge-protected."
+[[en.blocks.items]]
+t = "A studied route"
+p = "Route and height study, and escort vehicles for wide loads as traffic rules require."
+
+[[en.blocks]]
+type = "cta"
+heading = "Need a trailer for a specific load?"
+text = "Send the load type, dimensions and weight, and we will match the right trailer."

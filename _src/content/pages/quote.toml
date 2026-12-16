@@ -1,0 +1,51 @@
+# Quote request and contact. The form builds a WhatsApp or email message in the visitor's browser; no server.
+id = "quote"
+slug = "request-quote/"
+parent = "home"
+og = "home"
+
+[ar]
+nav = "طلب عرض سعر"
+crumb = "طلب عرض سعر"
+title = "اطلب عرض سعر لنقل أنابيب أو معدات ثقيلة | المزبورة"
+description = "اطلب عرض سعر من المزبورة لنقل الأنابيب والمعدات الثقيلة وحديد التسليح والحاويات: اكتب الحمولة والمسار والموعد وأرسل الطلب عبر واتساب أو البريد."
+h1 = "اطلب عرض سعر"
+
+[[ar.blocks]]
+type = "page_head"
+lead = "اكتب تفاصيل الحمولة والمسار، ثم أرسل الطلب عبر واتساب أو البريد. كلما كانت التفاصيل أدق كان عرض السعر أدق."
+cta = false
+
+[[ar.blocks]]
+type = "quote_form"
+anchor = "quote"
+heading = "تفاصيل الطلب"
+
+[[ar.blocks]]
+type = "contact"
+anchor = "contact"
+tone = "steel"
+heading = "أو تواصل معنا مباشرة"
+
+[en]
+nav = "Request a quote"
+crumb = "Request a quote"
+title = "Request a Quote for Pipe or Heavy Equipment Transport | Al Mazboura"
+description = "Request a quote from Al Mazboura for pipes, heavy equipment, rebar or containers: describe the load, route and date, then send it by WhatsApp or email."
+h1 = "Request a quote"
+
+[[en.blocks]]
+type = "page_head"
+lead = "Describe the load and the route, then send your request by WhatsApp or email. The more precise the details, the more precise the quote."
+cta = false
+
+[[en.blocks]]
+type = "quote_form"
+anchor = "quote"
+heading = "Request details"
+
+[[en.blocks]]
+type = "contact"
+anchor = "contact"
+tone = "steel"
+heading = "Or contact us directly"

@@ -1,0 +1,66 @@
+# Projects / work gallery. Real company photos only; no client names or project details until the owner supplies them.
+id = "projects"
+slug = "projects/"
+parent = "home"
+og = "projects"
+images = ["pipes-flanged", "pipes-crane-yard", "pipes-single", "pipes-wrapped", "lowbed-drill", "pipes-loading", "pipes-ramps", "pipes-two-trucks", "pipes-blue-truck", "pipes-site", "lowbed-crane", "lowbed-sany"]
+
+[ar]
+nav = "مشاريعنا"
+crumb = "مشاريعنا"
+title = "مشاريعنا: صور من نقل الأنابيب والمعدات الثقيلة | المزبورة"
+description = "صور حقيقية من أعمال المزبورة: أنابيب كبيرة القطر على المقطورات، تحميل بالرافعات في الساحات، ومعدات ثقيلة على اللوبد، وفيديو لحمولة استثنائية."
+h1 = "مشاريعنا وأعمالنا"
+
+[[ar.blocks]]
+type = "page_head"
+lead = "صور من عمليات أسطولنا: أنابيب كبيرة القطر على المقطورات، وتحميل بالرافعات في الساحات، ومعدات ثقيلة على اللوبد. اضغط أي صورة لعرضها بحجم أكبر."
+cta = false
+
+[[ar.blocks]]
+type = "gallery"
+heading = "معرض الصور"
+items = ["pipes-flanged", "pipes-crane-yard", "pipes-single", "pipes-wrapped", "lowbed-drill", "pipes-loading", "pipes-ramps", "pipes-two-trucks", "pipes-blue-truck", "pipes-site", "lowbed-crane", "lowbed-sany"]
+
+[[ar.blocks]]
+type = "video"
+heading = "حمولة استثنائية على الطريق"
+tone = "steel"
+text = "مقطع قصير من إحدى رحلاتنا: وعاء أسطواني ضخم على مقطورة طويلة. يعمل الفيديو عند الضغط فقط، فلا يستهلك بياناتك قبل ذلك."
+play = "شغّل الفيديو"
+poster_alt = "مقطورة طويلة تنقل وعاءً أسطوانيًا ضخمًا مكسوًّا بالمعدن وقت الغروب"
+
+[[ar.blocks]]
+type = "cta"
+heading = "مشروعك القادم يحتاج نقلًا ثقيلًا؟"
+text = "أرسل تفاصيل الحمولة والمسار، ونعود إليك بعرض سعر."
+
+[en]
+nav = "Projects"
+crumb = "Projects"
+title = "Our Projects: Pipe and Heavy Equipment Transport Photos | Al Mazboura"
+description = "Real photos from Al Mazboura jobs: large-diameter pipes on trailers, crane loading in pipe yards, heavy equipment on lowbeds, and a video of an oversized load."
+h1 = "Our projects and work"
+
+[[en.blocks]]
+type = "page_head"
+lead = "Photos from our fleet's operations: large-diameter pipes on trailers, crane loading in yards, and heavy equipment on lowbeds. Select any photo to view it larger."
+cta = false
+
+[[en.blocks]]
+type = "gallery"
+heading = "Photo gallery"
+items = ["pipes-flanged", "pipes-crane-yard", "pipes-single", "pipes-wrapped", "lowbed-drill", "pipes-loading", "pipes-ramps", "pipes-two-trucks", "pipes-blue-truck", "pipes-site", "lowbed-crane", "lowbed-sany"]
+
+[[en.blocks]]
+type = "video"
+heading = "An oversized load on the road"
+tone = "steel"
+text = "A short clip from one of our trips: a huge cylindrical vessel on a long trailer. The video loads only when you press play, so it uses no data before that."
+play = "Play video"
+poster_alt = "A long trailer carrying a huge metal-clad cylindrical vessel at dusk"
+
+[[en.blocks]]
+type = "cta"
+heading = "Does your next project need heavy transport?"
+text = "Send the load details and the route, and we will come back with a quote."

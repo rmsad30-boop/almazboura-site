@@ -1,0 +1,124 @@
+# About. No founding year, timeline, counts or percentages: none of them is verified by the owner yet.
+# Missing facts the owner should supply for this page: commercial registration and VAT numbers, transport licence,
+# office address, company profile PDF, safety certificates (only if real).
+id = "about"
+slug = "about/"
+parent = "home"
+og = "about"
+images = ["pipes-loading", "pipes-site"]
+
+[ar]
+nav = "من نحن"
+crumb = "من نحن"
+title = "من نحن: شركة المزبورة للخدمات اللوجستية في الرياض | المزبورة"
+description = "شركة المزبورة للخدمات اللوجستية، شركة نقل ثقيل مقرها الرياض، متخصصة في نقل أنابيب المياه والمعدات الثقيلة داخل المملكة. رؤيتنا ورسالتنا وقيمنا وطريقة عملنا."
+h1 = "من نحن"
+
+[[ar.blocks]]
+type = "page_head"
+lead = "شركة المزبورة للخدمات اللوجستية شركة نقل ثقيل مقرها الرياض، متخصصة في نقل أنابيب المياه والمعدات الثقيلة والحمولات الكبيرة داخل المملكة."
+photo = "pipes-loading"
+
+[[ar.blocks]]
+type = "text"
+heading = "لسنا مجرد شاحنات"
+photo = "pipes-site"
+html = """
+<p>نرى كل أنبوب ننقله جزءًا من حياة مدينة كاملة. كل رحلة بالنسبة لنا وعد نلتزم به، فاللوجستيات ليست مجرد نقل، بل ثقة وأمان ومساهمة في مشاريع تنموية ترسم مستقبل المملكة.</p>
+<p>نعمل بأسطول لوبد ومقطورات مسطحة وتريلات حاملة للأنابيب، ومعدات تحميل وتثبيت، وندرس المسار وننسق التصاريح قبل كل نقلة كبيرة.</p>
+"""
+
+[[ar.blocks]]
+type = "list"
+heading = "رؤيتنا ورسالتنا وقيمنا"
+tone = "steel"
+cols = 3
+[[ar.blocks.items]]
+t = "رؤيتنا"
+p = "أن نكون الخيار الأول في قطاع الخدمات اللوجستية ونقل الأنابيب على مستوى المملكة."
+[[ar.blocks.items]]
+t = "رسالتنا"
+p = "تقديم خدمات نقل آمنة وفعالة تساهم في إنجاز المشاريع الوطنية بكفاءة عالية."
+[[ar.blocks.items]]
+t = "قيمنا"
+p = "الجودة، والأمان، والالتزام، والشفافية، وخدمة العملاء."
+
+[[ar.blocks]]
+type = "list"
+heading = "كيف نعمل"
+cols = 2
+[[ar.blocks.items]]
+t = "أسطول لوبد للحمولات الثقيلة"
+p = "لوبد متعدد المحاور ومقطورات مسطحة 12–13 م وتريلات حاملة للأنابيب."
+[[ar.blocks.items]]
+t = "السلامة والتدريب"
+p = "إجراءات تحميل وتنزيل معتمدة، وتدريب مستمر للطاقم."
+[[ar.blocks.items]]
+t = "الالتزام بالمواعيد"
+p = "تخطيط المسار وتنسيق التصاريح مسبقًا."
+[[ar.blocks.items]]
+t = "شفافية مع العميل"
+p = "تقارير حالة للرحلات، ومشاركة مستجدات التسليم."
+
+[[ar.blocks]]
+type = "contact"
+heading = "بيانات التواصل"
+button = "اطلب عرض سعر"
+
+[en]
+nav = "About"
+crumb = "About us"
+title = "About Al Mazboura Logistics, a Riyadh Heavy Transport Company"
+description = "Al Mazboura Logistics Company is a Riyadh-based heavy transport company specialised in water pipes and heavy equipment across Saudi Arabia. Our vision, mission, values and way of working."
+h1 = "About us"
+
+[[en.blocks]]
+type = "page_head"
+lead = "Al Mazboura Logistics Company is a Riyadh-based heavy transport company specialised in moving water pipes, heavy equipment and large loads within Saudi Arabia."
+photo = "pipes-loading"
+
+[[en.blocks]]
+type = "text"
+heading = "Not just trucks"
+photo = "pipes-site"
+html = """
+<p>We see every pipe we move as part of a whole city's life. Every trip is a promise we keep: logistics is not only transport, it is trust, safety and a share in the development projects shaping the Kingdom's future.</p>
+<p>We work with lowbeds, flatbed trailers, pipe-carrier trailers and loading and securing equipment, and we study the route and coordinate permits before every large move.</p>
+"""
+
+[[en.blocks]]
+type = "list"
+heading = "Vision, mission and values"
+tone = "steel"
+cols = 3
+[[en.blocks.items]]
+t = "Our vision"
+p = "To be the first choice in logistics and pipe transport across the Kingdom."
+[[en.blocks.items]]
+t = "Our mission"
+p = "To deliver safe, efficient transport services that help complete national projects with high efficiency."
+[[en.blocks.items]]
+t = "Our values"
+p = "Quality, safety, commitment, transparency and customer service."
+
+[[en.blocks]]
+type = "list"
+heading = "How we work"
+cols = 2
+[[en.blocks.items]]
+t = "A lowbed fleet for heavy loads"
+p = "Multi-axle lowbeds, 12–13 m flatbeds and pipe-carrier trailers."
+[[en.blocks.items]]
+t = "Safety and training"
+p = "Approved loading and unloading procedures, and continuous crew training."
+[[en.blocks.items]]
+t = "On-time commitment"
+p = "Route planning and permit coordination done in advance."
+[[en.blocks.items]]
+t = "Open with the client"
+p = "Trip status reports and shared delivery updates."
+
+[[en.blocks]]
+type = "contact"
+heading = "Contact details"
+button = "Request a quote"

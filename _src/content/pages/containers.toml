@@ -1,0 +1,228 @@
+# Service page: containers. Primary phrases (C_seo.md): AR "نقل حاويات من الميناء", EN "container transport from port saudi".
+# Port names are not stated on purpose: the owner must confirm which ports and terminals are served.
+# 20/40 ft comes from the company's own trip records (NOTES.md); the owner should confirm before launch.
+id = "containers"
+slug = "services/container-transport/"
+parent = "services"
+service = true
+og = "home"
+
+[ar]
+nav = "الحاويات"
+crumb = "نقل الحاويات"
+title = "نقل حاويات من الميناء إلى موقعك | المزبورة"
+description = "نقل حاويات 20 و40 قدمًا من الميناء إلى المستودع أو موقع المشروع وبين المدن، على مقطورات مسطحة. أرسل بيانات الحاوية ومهلتها قبل رسوم التأخير لنرتب الاستلام."
+h1 = "نقل الحاويات من الميناء"
+service_type = "نقل حاويات من الميناء"
+
+[[ar.blocks]]
+type = "page_head"
+lead = "ننقل حاويات 20 و40 قدمًا من الميناء إلى المستودع أو موقع المشروع، وبين المدن داخل المملكة، على مقطورات مسطحة. نرتب موعد الاستلام حسب المهلة المتبقية للحاوية."
+schematic = "containers"
+cargo = "containers"
+[[ar.blocks.facts]]
+k = "مقاسات الحاويات"
+v = "20 قدمًا و40 قدمًا"
+[[ar.blocks.facts]]
+k = "المقطورة"
+v = "مقطورة مسطحة"
+[[ar.blocks.facts]]
+k = "الوجهة"
+v = "المستودع أو موقع المشروع أو مدينة أخرى"
+
+[[ar.blocks]]
+type = "list"
+heading = "قبل أن نرسل الشاحنة إلى الميناء"
+intro = "أغلب تكلفة الحاوية المتأخرة تأتي من الانتظار لا من الطريق. لذلك نسأل عن هذه الأمور قبل الحجز:"
+cols = 2
+[[ar.blocks.items]]
+t = "مهلة الحاوية"
+p = "كم يومًا بقي قبل أن تبدأ رسوم التأخير (الديمرج)؟ نرتب الاستلام على هذا الأساس."
+[[ar.blocks.items]]
+t = "جاهزية الاستلام"
+p = "هل أُفرج عن الحاوية وأصبحت جاهزة للاستلام من الميناء؟ أرسل لنا حالتها وموعد جاهزيتها."
+[[ar.blocks.items]]
+t = "إرجاع الحاوية الفارغة"
+p = "حدد مكان إرجاع الفارغة، الميناء أو ساحة الحاويات، ليشمل عرض السعر رحلة الإرجاع إن احتجتها."
+[[ar.blocks.items]]
+t = "الوزن الإجمالي"
+p = "وزن الحاوية مع حمولتها يحدد المقطورة المناسبة والمسار."
+
+[[ar.blocks]]
+type = "checklist"
+heading = "لعرض سعر دقيق، أرسل لنا"
+cta = "اطلب عرض سعر لنقل حاوية"
+cargo = "containers"
+items = [
+  "الميناء أو الساحة التي تُستلم منها الحاوية",
+  "مقاس الحاوية ونوعها (20 أو 40 قدمًا، عادية أو مرتفعة)",
+  "الوزن الإجمالي للحاوية",
+  "عنوان التسليم وأوقات استقبال الشاحنات فيه",
+  "المهلة المتبقية قبل رسوم التأخير",
+  "مكان إرجاع الحاوية الفارغة",
+  "تاريخ الاستلام المطلوب",
+]
+
+[[ar.blocks]]
+type = "steps"
+heading = "كيف ننفذ نقل الحاوية"
+[[ar.blocks.items]]
+t = "استلام بيانات الحاوية"
+p = "نستلم المقاس والوزن والميناء وعنوان التسليم والمهلة."
+[[ar.blocks.items]]
+t = "تحديد الموعد"
+p = "نرتب الاستلام حسب جاهزية الحاوية ومهلتها."
+[[ar.blocks.items]]
+t = "الاستلام من الميناء"
+p = "تُحمّل الحاوية على المقطورة وتُثبّت قبل الخروج."
+[[ar.blocks.items]]
+t = "النقل والتسليم"
+p = "نتابع الرحلة ونشاركك حالة التسليم."
+[[ar.blocks.items]]
+t = "إرجاع الفارغة"
+p = "عند الطلب، تعود الحاوية الفارغة إلى المكان المحدد."
+
+[[ar.blocks]]
+type = "faq"
+heading = "أسئلة عن نقل الحاويات"
+[[ar.blocks.items]]
+q = "هل تنقلون حاويات 40 قدمًا؟"
+a = "نعم. ننقل حاويات 20 قدمًا و40 قدمًا على مقطورات مسطحة."
+[[ar.blocks.items]]
+q = "هل تعيدون الحاوية الفارغة؟"
+a = "حدد مكان الإرجاع في طلبك، ونضمّن رحلة الإرجاع في عرض السعر إن احتجتها."
+[[ar.blocks.items]]
+q = "من أي ميناء تنقلون؟"
+a = "اذكر الميناء أو ساحة الحاويات في طلبك، ونؤكد لك الموعد والسعر."
+
+[[ar.blocks]]
+type = "links"
+heading = "خدمات أخرى"
+[[ar.blocks.items]]
+page = "pipes"
+text = "نقل المواسير وأنابيب المياه"
+[[ar.blocks.items]]
+page = "lowbed"
+text = "نقل المعدات الثقيلة باللوبد"
+[[ar.blocks.items]]
+page = "steel"
+text = "نقل حديد التسليح بالتريلات السطحة"
+[[ar.blocks.items]]
+page = "fleet"
+text = "أسطولنا ومعداتنا"
+
+[[ar.blocks]]
+type = "cta"
+heading = "عندك حاوية في الميناء؟"
+text = "أرسل المقاس والوزن والميناء وعنوان التسليم والمهلة، ونعود إليك بعرض سعر."
+cargo = "containers"
+
+[en]
+nav = "Containers"
+crumb = "Container transport"
+title = "Container Transport from Port, Saudi Arabia | Al Mazboura"
+description = "20 ft and 40 ft container transport from the port to your warehouse or project site, and between cities, on flatbed trailers. Send the container details and free time left."
+h1 = "Container transport from the port"
+service_type = "Container transport from port"
+
+[[en.blocks]]
+type = "page_head"
+lead = "We move 20 ft and 40 ft containers from the port to your warehouse or project site, and between cities in Saudi Arabia, on flatbed trailers. Pickup is scheduled around the free time the container has left."
+schematic = "containers"
+cargo = "containers"
+[[en.blocks.facts]]
+k = "Container sizes"
+v = "20 ft and 40 ft"
+[[en.blocks.facts]]
+k = "Trailer"
+v = "Flatbed trailer"
+[[en.blocks.facts]]
+k = "Destination"
+v = "Warehouse, project site or another city"
+
+[[en.blocks]]
+type = "list"
+heading = "Before we send a truck to the port"
+intro = "Most of the cost of a late container comes from waiting, not from the road. So we ask about these before booking:"
+cols = 2
+[[en.blocks.items]]
+t = "Free time"
+p = "How many days are left before demurrage starts? We schedule the pickup around it."
+[[en.blocks.items]]
+t = "Ready for pickup"
+p = "Has the container been released and is it ready to collect at the port? Send us its status and ready date."
+[[en.blocks.items]]
+t = "Empty return"
+p = "Tell us where the empty goes back, port or container yard, so the quote can include the return leg if you need it."
+[[en.blocks.items]]
+t = "Gross weight"
+p = "The weight of the container and its cargo decides the right trailer and the route."
+
+[[en.blocks]]
+type = "checklist"
+heading = "For an accurate quote, send us"
+cta = "Request a container transport quote"
+cargo = "containers"
+items = [
+  "Port or yard where the container is collected",
+  "Container size and type (20 or 40 ft, standard or high cube)",
+  "Gross weight of the container",
+  "Delivery address and the hours it receives trucks",
+  "Free time left before demurrage",
+  "Where the empty container must be returned",
+  "Required pickup date",
+]
+
+[[en.blocks]]
+type = "steps"
+heading = "How a container move runs"
+[[en.blocks.items]]
+t = "Receiving the container details"
+p = "We take the size, weight, port, delivery address and free time."
+[[en.blocks.items]]
+t = "Scheduling"
+p = "We book the pickup around the container's release and free time."
+[[en.blocks.items]]
+t = "Port pickup"
+p = "The container is loaded on the trailer and secured before leaving."
+[[en.blocks.items]]
+t = "Transport and delivery"
+p = "We follow the trip and share the delivery status with you."
+[[en.blocks.items]]
+t = "Empty return"
+p = "On request, the empty container goes back to the agreed place."
+
+[[en.blocks]]
+type = "faq"
+heading = "Questions about container transport"
+[[en.blocks.items]]
+q = "Do you move 40 ft containers?"
+a = "Yes. We move 20 ft and 40 ft containers on flatbed trailers."
+[[en.blocks.items]]
+q = "Do you return the empty container?"
+a = "State the return location in your request, and we include the return leg in the quote if you need it."
+[[en.blocks.items]]
+q = "Which ports do you collect from?"
+a = "Name the port or container yard in your request, and we confirm the timing and the price."
+
+[[en.blocks]]
+type = "links"
+heading = "Other services"
+[[en.blocks.items]]
+page = "pipes"
+text = "Pipe transport"
+[[en.blocks.items]]
+page = "lowbed"
+text = "Heavy equipment transport by lowbed"
+[[en.blocks.items]]
+page = "steel"
+text = "Rebar and steel on flatbed trailers"
+[[en.blocks.items]]
+page = "fleet"
+text = "Our fleet and equipment"
+
+[[en.blocks]]
+type = "cta"
+heading = "Have a container at the port?"
+text = "Send the size, weight, port, delivery address and free time, and we will come back with a quote."
+cargo = "containers"

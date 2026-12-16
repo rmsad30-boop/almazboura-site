@@ -1,0 +1,26 @@
+# CONTENT SLOT, NOT BUILT (draft = true). Do not publish until the owner supplies every fact below.
+# Facts the owner must supply:
+#   - Which authority issues the permits the company actually applies for, and for which load sizes
+#   - Who applies (the company or the client), typical lead time, documents needed
+#   - Escort rules the company follows in practice
+#   - A primary source (official page or document) for every rule, checked by the owner; never invent permit rules
+draft = true
+id = "guide-exceptional-load-permit"
+slug = "guides/exceptional-load-permit/"
+parent = "services"
+
+[ar]
+nav = "تصريح الحمولات الاستثنائية"
+crumb = "تصريح الحمولات الاستثنائية"
+title = "تصريح الحمولات الاستثنائية | المزبورة"
+description = ""
+h1 = "تصريح الحمولات الاستثنائية"
+blocks = []
+
+[en]
+nav = "Exceptional load permits"
+crumb = "Exceptional load permits"
+title = "Exceptional load permits | Al Mazboura"
+description = ""
+h1 = "Exceptional load permits"
+blocks = []

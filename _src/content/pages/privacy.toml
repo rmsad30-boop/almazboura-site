@@ -1,0 +1,55 @@
+# Privacy notice. Describes what this static site actually does; no legal claims. The owner may want a lawyer's review.
+id = "privacy"
+slug = "privacy/"
+parent = "home"
+og = "home"
+
+[ar]
+nav = "الخصوصية"
+crumb = "سياسة الخصوصية"
+title = "سياسة الخصوصية | المزبورة للخدمات اللوجستية"
+description = "كيف يتعامل موقع شركة المزبورة للخدمات اللوجستية مع بياناتك: لا حسابات ولا ملفات تعريف ارتباط، ولا يحفظ الموقع ما تكتبه في نموذج عرض السعر."
+h1 = "سياسة الخصوصية"
+
+[[ar.blocks]]
+type = "page_head"
+lead = "هذا الموقع صفحات ثابتة تعرّف بخدماتنا. لا يطلب إنشاء حساب، ولا يحفظ ما تكتبه فيه."
+cta = false
+
+[[ar.blocks]]
+type = "prose"
+html = """
+<h2>نموذج طلب عرض السعر</h2>
+<p>ما تكتبه في النموذج يبقى في متصفحك. عند الضغط على زر الإرسال يفتح الموقع واتساب أو تطبيق البريد لديك ومعه رسالة جاهزة، ولا يُرسل شيء حتى تضغط إرسال هناك بنفسك. لا يرسل الموقع بياناتك إلى أي خادم.</p>
+<h2>كيف نستخدم بيانات التواصل</h2>
+<p>إذا راسلتنا، نستخدم اسمك ورقمك وبريدك وتفاصيل الحمولة للرد على طلبك وتنفيذ النقل فقط.</p>
+<h2>ملفات تعريف الارتباط والإحصاءات</h2>
+<p>لا يستخدم الموقع ملفات تعريف ارتباط ولا أدوات إحصاء أو إعلانات. تُحمَّل الخطوط من خدمة Google Fonts، وعندها يصل عنوان IP لجهازك إلى Google كما في أي طلب على الإنترنت. وإذا فتحت موقعنا على خرائط Google أو واتساب أو LinkedIn، تنطبق سياسات تلك الخدمات.</p>
+<h2>للتواصل بشأن بياناتك</h2>
+<p>لأي سؤال عن بياناتك أو لطلب حذف مراسلاتك معنا، راسلنا على <a href="mailto:malmossaelec@gmail.com">malmossaelec@gmail.com</a>.</p>
+"""
+
+[en]
+nav = "Privacy"
+crumb = "Privacy policy"
+title = "Privacy Policy | Al Mazboura Logistics Company"
+description = "How the Al Mazboura Logistics website handles your data: no accounts, no cookies, and nothing you type in the quote form is stored by the site."
+h1 = "Privacy policy"
+
+[[en.blocks]]
+type = "page_head"
+lead = "This website is a set of static pages about our services. It asks for no account and stores nothing you type in it."
+cta = false
+
+[[en.blocks]]
+type = "prose"
+html = """
+<h2>The quote request form</h2>
+<p>What you type in the form stays in your browser. When you press a send button, the site opens WhatsApp or your email app with a ready message, and nothing is sent until you press send there yourself. The site does not send your data to any server.</p>
+<h2>How we use contact details</h2>
+<p>If you contact us, we use your name, number, email and load details only to answer your request and carry out the transport.</p>
+<h2>Cookies and analytics</h2>
+<p>The site uses no cookies and no analytics or advertising tools. Fonts load from Google Fonts, so your device's IP address reaches Google as with any web request. If you open our location in Google Maps, WhatsApp or LinkedIn, those services' own policies apply.</p>
+<h2>Questions about your data</h2>
+<p>For any question about your data, or to ask us to delete our correspondence with you, email <a href="mailto:malmossaelec@gmail.com">malmossaelec@gmail.com</a>.</p>
+"""
