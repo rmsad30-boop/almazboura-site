@@ -30,7 +30,7 @@ more_page = "projects"
 
 [[ar.blocks]]
 type = "list"
-heading = "نحن نضع السلامة أولًا"
+heading = "السلامة أولًا"
 tone = "steel"
 cols = 3
 [[ar.blocks.items]]

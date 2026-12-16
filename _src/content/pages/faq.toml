@@ -9,7 +9,7 @@ og = "home"
 nav = "الأسئلة الشائعة"
 crumb = "الأسئلة الشائعة"
 title = "أسئلة شائعة عن نقل الأنابيب والمعدات الثقيلة | المزبورة"
-description = "إجابات عن نقل الأنابيب الطويلة، وعدد الأنابيب على الشاحنة، والتغليف، وتتبع الرحلات، والتصاريح، والمرافقة، وطول المقطورات، وطلب عرض السعر من المزبورة."
+description = "إجابات عن نقل الأنابيب الطويلة، وعدد الأنابيب على الشاحنة، والتغليف، {?live_tracking:وتتبع الرحلات، |}والتصاريح، والمرافقة، وطول المقطورات، وطلب عرض السعر من المزبورة."
 h1 = "الأسئلة الشائعة"
 
 [[ar.blocks]]
@@ -22,10 +22,10 @@ heading = "عن الأنابيب والحمولة"
 schema = true
 [[ar.blocks.items]]
 q = "هل تنقلون أنابيب بطول يتجاوز 12 مترًا؟"
-a = "نعم. نوفر حلول تحميل وتثبيت للأنابيب الطويلة، مع دراسة مسار خاصة وتنسيق مع الجهات المعنية."
+a = "نعم. نحمّل الأنابيب الطويلة ونثبتها، مع دراسة مسار خاصة وتنسيق مع الجهات المعنية."
 [[ar.blocks.items]]
 q = "كم أنبوبًا تحمل الشاحنة الواحدة؟"
-a = "يعتمد ذلك على قطر الأنبوب، وغالبًا تحمل الشاحنة الواحدة لدينا أنبوبين."
+a = "يعتمد على القطر: في الأقطار الكبيرة تحمل الشاحنة الواحدة غالبًا أنبوبين، أما الأنابيب الأصغر فتُنقل في حزم."
 [[ar.blocks.items]]
 q = "هل تشرفون على تغليف الأنابيب وحمايتها؟"
 a = "نعم. لدينا مواد تغليف وأركان حماية وأحزمة ربط معتمدة لتجنب الخدوش أثناء التحميل والنقل."
@@ -44,6 +44,7 @@ a = "نعم. ننسق التصاريح ونخطط المسار لتجاوز ال
 q = "هل لديكم سيارات مرافقة للحمولات العريضة؟"
 a = "نعم. لدينا سيارات مرافقة وسلامة تؤمّن المسار وتشرف على الحمولات العريضة وفق اشتراطات المرور."
 [[ar.blocks.items]]
+when = "live_tracking"
 q = "هل تقدمون خدمة تتبّع الشاحنات؟"
 a = "نوفر تقارير حالة وتتبّعًا للرحلات، ويمكن مشاركة مستجدات حالة التسليم مع العميل."
 [[ar.blocks.items]]
@@ -73,7 +74,7 @@ text = "أرسل تفاصيلها، ونجيبك مع عرض السعر."
 nav = "FAQ"
 crumb = "FAQ"
 title = "Pipe and Heavy Equipment Transport FAQ | Al Mazboura"
-description = "Answers on long pipes, pipes per truck, wrapping, trip tracking, permits, escorts, trailer length and how to request a quote from Al Mazboura Logistics."
+description = "Answers on long pipes, pipes per truck, wrapping, {?live_tracking:trip tracking, |}permits, escorts, trailer length and how to request a quote from Al Mazboura Logistics."
 h1 = "Frequently asked questions"
 
 [[en.blocks]]
@@ -86,10 +87,10 @@ heading = "Pipes and loads"
 schema = true
 [[en.blocks.items]]
 q = "Do you transport pipes longer than 12 m?"
-a = "Yes. We provide loading and securing for long pipes, with a special route study and coordination with the relevant authorities."
+a = "Yes. We load and secure long pipes, with a special route study and coordination with the relevant authorities."
 [[en.blocks.items]]
 q = "How many pipes does one truck carry?"
-a = "It depends on the pipe diameter; one of our trucks usually carries two pipes."
+a = "It depends on the diameter: large-diameter pipes usually go two per truck; smaller pipes travel in bundles."
 [[en.blocks.items]]
 q = "Do you handle pipe wrapping and protection?"
 a = "Yes. We have wrapping materials, corner protectors and approved straps to prevent scratches during loading and transport."
@@ -108,6 +109,7 @@ a = "Yes. We coordinate permits and plan the route around obstacles, and we stud
 q = "Do you have escort vehicles for wide loads?"
 a = "Yes. Our escort and safety vehicles secure the route and supervise wide loads as traffic rules require."
 [[en.blocks.items]]
+when = "live_tracking"
 q = "Do you offer truck tracking?"
 a = "We provide trip status reports and tracking, and delivery status updates can be shared with the client."
 [[en.blocks.items]]

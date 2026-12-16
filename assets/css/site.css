@@ -199,6 +199,7 @@ html[lang="en"] .sec-head h2 { font-size: clamp(2rem, 1.5rem + 1.6vw, 2.75rem); 
 .stats > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; padding-top: 14px; border-top: 2px solid var(--ink); }
 .stats dd { font-family: var(--f-head); font-size: clamp(2rem, 1.5rem + 1.8vw, 2.75rem); font-weight: 700; line-height: 1.1; direction: ltr; text-align: start; unicode-bidi: plaintext; }
 html[lang="en"] .stats dd { font-weight: 600; }
+html[dir="rtl"] .stats dd { text-align: right; }
 .stats dt { margin-top: 6px; color: var(--graphite); font-size: 0.9375rem; }
 
 /* clients */
@@ -294,13 +295,18 @@ html[lang="en"] .prose--doc h2 { font-size: 1.75rem; }
 .sx-strap path, .sx-strap circle { stroke: var(--red); stroke-width: 3; fill: none; }
 .sx-tyre rect { fill: var(--ink); }
 .sx-dunnage rect { fill: var(--graphite); }
-.sx-bar circle { fill: #8a929c; stroke: var(--ink); stroke-width: 1.5; }
 .sx--tile .sx-ribs path { stroke-width: 2; }
 .sx-end circle { fill: #c3c9d0; stroke: var(--ink); stroke-width: 2; }
 .sx-end .sx-thin { fill: var(--paper); stroke-width: 1.5; }
-.sx--steel .sx-end circle { fill: #8a929c; stroke-width: 1.5; }
 .sx-end rect { fill: var(--ink); }
 .sx-end path.sx-thin { fill: none; stroke: var(--red); stroke-width: 3; }
+.sx-coil circle { fill: #8a929c; stroke: var(--ink); stroke-width: 2; }
+.sx-coil .sx-thin { fill: none; stroke-width: 1; stroke-opacity: .5; }
+.sx-coil .sx-eye { fill: var(--paper); }
+.sx-cradle path { fill: var(--graphite); }
+.sx-chain path { fill: none; stroke: var(--red); stroke-width: 3; stroke-dasharray: 7 4; }
+.sx--tile .sx-chain path { stroke-width: 4; stroke-dasharray: 9 5; }
+.sx-plate rect { fill: #c3c9d0; stroke: var(--ink); stroke-width: 1.5; }
 .sx-dim path { stroke: var(--graphite); stroke-width: 1.5; fill: none; }
 .sx-t { font-family: var(--f-body); font-size: 17px; font-weight: 600; fill: var(--ink); }
 @media (max-width: 699px) { .sx-t { display: none; } }
@@ -348,11 +354,12 @@ html[lang="en"] .cta h2 { font-size: clamp(2rem, 1.5rem + 1.6vw, 2.75rem); }
 
 /* contact channels */
 .channels { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 28px 32px; list-style: none; }
-.channels li { display: flex; gap: 14px; align-items: flex-start; }
+.channels li { display: flex; gap: 14px; align-items: flex-start; min-width: 0; }
+.channels li > div { min-width: 0; }
 .channels .ic { width: 24px; height: 24px; margin-top: 4px; color: var(--red); }
 .channels b { display: block; margin-bottom: 2px; }
 .channels a, .channels span { display: block; width: fit-content; }
-.channels a { font-weight: 600; text-decoration-color: var(--red); }
+.channels a { font-weight: 600; text-decoration-color: var(--red); max-width: 100%; overflow-wrap: anywhere; }
 .channels span { color: #3a4048; }
 
 /* gallery and photo viewer */

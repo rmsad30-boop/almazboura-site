@@ -24,7 +24,7 @@ k = "طول المقطورة المسطحة"
 v = "12–13 م"
 [[ar.blocks.facts]]
 k = "الحمولة المعتادة"
-v = "أنبوبان على الشاحنة غالبًا، حسب القطر"
+v = "أنبوبان في الأقطار الكبيرة، والأصغر في حزم"
 [[ar.blocks.facts]]
 k = "الأنابيب الأطول من 12 م"
 v = "بدراسة مسار خاصة وتنسيق مع الجهات المعنية"
@@ -43,7 +43,6 @@ html = """
 <li><strong>تريلات حاملة للأنابيب</strong> بدعامات جانبية تمنع تدحرج الأنابيب الكبيرة القطر.</li>
 <li><strong>الأنابيب الأطول من 12 مترًا</strong> نخطط لها مسارًا خاصًا وننسق مع الجهات المعنية قبل التحرك.</li>
 </ul>
-<p>عدد الأنابيب على الشاحنة الواحدة يحدده قطر الأنبوب، وغالبًا تحمل شاحناتنا أنبوبين.</p>
 """
 
 [[ar.blocks]]
@@ -62,7 +61,7 @@ t = "مواد تغليف وأركان حماية"
 p = "توضع بين الحزام والأنبوب وعند الحواف، لتجنب الخدوش على الطلاء أثناء التحميل والنقل."
 [[ar.blocks.items]]
 t = "أحزمة شد وسلاسل وسدادات"
-p = "أحزمة Ratchet وسلاسل وسدادات تُثبّت الأنابيب حتى لا تتحرك عند الفرملة أو في المنعطفات."
+p = "تُثبّت الأنابيب حتى لا تتحرك عند الفرملة أو في المنعطفات."
 [[ar.blocks.items]]
 t = "تحميل وتنزيل في الساحات"
 p = "رافعات شوكية من 3 إلى 10 أطنان، وشاحنات بذراع هيدروليكي للمواقع الضيقة."
@@ -95,16 +94,16 @@ items = [
 type = "steps"
 heading = "كيف ننفذ نقل الأنابيب"
 [[ar.blocks.items]]
-t = "استلام المتطلبات ومسار المشروع"
+t = "استلام المتطلبات والمسار"
 p = "نستلم مواصفات الأنابيب ومواقع التحميل والتسليم والموعد."
 [[ar.blocks.items]]
-t = "معاينة الأنابيب والمعدات المطلوبة"
+t = "معاينة الأنابيب وتحديد المعدات"
 p = "نحدد نوع المقطورة وعدد الشاحنات وأدوات التثبيت."
 [[ar.blocks.items]]
-t = "إصدار التصاريح وتخطيط المسار"
+t = "تنسيق التصاريح وتخطيط المسار"
 p = "للأنابيب الطويلة ننسق مع الجهات المعنية ونختار المسار."
 [[ar.blocks.items]]
-t = "التغليف والتحميل بمنهجية السلامة"
+t = "التغليف والتحميل الآمن"
 p = "نحمي الطلاء ونربط الحمولة قبل التحرك."
 [[ar.blocks.items]]
 t = "النقل والتسليم وإصدار التقارير"
@@ -115,10 +114,10 @@ type = "faq"
 heading = "أسئلة عن نقل الأنابيب"
 [[ar.blocks.items]]
 q = "هل تنقلون أنابيب بطول يتجاوز 12 مترًا؟"
-a = "نعم. نوفر حلول تحميل وتثبيت للأنابيب الطويلة، مع دراسة مسار خاصة وتنسيق مع الجهات المعنية."
+a = "نعم. نحمّل الأنابيب الطويلة ونثبتها، مع دراسة مسار خاصة وتنسيق مع الجهات المعنية."
 [[ar.blocks.items]]
 q = "كم أنبوبًا تحمل الشاحنة الواحدة؟"
-a = "يعتمد ذلك على قطر الأنبوب، وغالبًا تحمل الشاحنة الواحدة لدينا أنبوبين."
+a = "يعتمد على القطر: في الأقطار الكبيرة تحمل الشاحنة الواحدة غالبًا أنبوبين، أما الأنابيب الأصغر فتُنقل في حزم."
 [[ar.blocks.items]]
 q = "هل تشرفون على تغليف الأنابيب وحمايتها؟"
 a = "نعم. لدينا مواد تغليف وأركان حماية وأحزمة ربط معتمدة لتجنب الخدوش أثناء التحميل والنقل."
@@ -131,7 +130,7 @@ page = "lowbed"
 text = "نقل المعدات الثقيلة باللوبد"
 [[ar.blocks.items]]
 page = "steel"
-text = "نقل حديد التسليح بالتريلات السطحة"
+text = "نقل لفائف وألواح الحديد بالتريلات السطحة"
 [[ar.blocks.items]]
 page = "containers"
 text = "نقل الحاويات من الميناء"
@@ -163,7 +162,7 @@ k = "Flatbed length"
 v = "12–13 m"
 [[en.blocks.facts]]
 k = "Usual load"
-v = "Two pipes per truck, depending on diameter"
+v = "Two per truck for large diameters; smaller pipes in bundles"
 [[en.blocks.facts]]
 k = "Pipes longer than 12 m"
 v = "Special route study and coordination with the authorities"
@@ -182,7 +181,6 @@ html = """
 <li><strong>Pipe-carrier trailers</strong> with side supports that stop large-diameter pipes from rolling.</li>
 <li><strong>Pipes longer than 12 m</strong> get a planned route and coordination with the authorities before departure.</li>
 </ul>
-<p>How many pipes fit on one truck depends on the diameter; our trucks usually carry two.</p>
 """
 
 [[en.blocks]]
@@ -234,19 +232,19 @@ items = [
 type = "steps"
 heading = "How a pipe job runs"
 [[en.blocks.items]]
-t = "Receiving requirements and project route"
+t = "Your requirements and route"
 p = "We take the pipe specs, the loading and delivery sites and the date."
 [[en.blocks.items]]
-t = "Inspecting the pipes and the equipment needed"
+t = "Pipe survey and equipment choice"
 p = "We choose the trailer type, number of trucks and securing gear."
 [[en.blocks.items]]
 t = "Permits and route planning"
 p = "For long pipes we coordinate with the authorities and choose the route."
 [[en.blocks.items]]
-t = "Packaging and loading with safety methodology"
+t = "Packing and safe loading"
 p = "We protect the coating and secure the load before departure."
 [[en.blocks.items]]
-t = "Transport, delivery and reports"
+t = "Transport, delivery and reporting"
 p = "We follow the trip and share the delivery status with you."
 
 [[en.blocks]]
@@ -254,10 +252,10 @@ type = "faq"
 heading = "Questions about pipe transport"
 [[en.blocks.items]]
 q = "Do you transport pipes longer than 12 m?"
-a = "Yes. We provide loading and securing for long pipes, with a special route study and coordination with the relevant authorities."
+a = "Yes. We load and secure long pipes, with a special route study and coordination with the relevant authorities."
 [[en.blocks.items]]
 q = "How many pipes does one truck carry?"
-a = "It depends on the pipe diameter; one of our trucks usually carries two pipes."
+a = "It depends on the diameter: large-diameter pipes usually go two per truck; smaller pipes travel in bundles."
 [[en.blocks.items]]
 q = "Do you handle pipe wrapping and protection?"
 a = "Yes. We have wrapping materials, corner protectors and approved straps to prevent scratches during loading and transport."
@@ -270,7 +268,7 @@ page = "lowbed"
 text = "Heavy equipment transport by lowbed"
 [[en.blocks.items]]
 page = "steel"
-text = "Rebar and steel on flatbed trailers"
+text = "Steel coils and plates on flatbed trailers"
 [[en.blocks.items]]
 page = "containers"
 text = "Container transport from the port"

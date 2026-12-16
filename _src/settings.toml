@@ -1,0 +1,14 @@
+# Owner switches for claims that still wait for the owner's confirmation.
+# true  = show (the current site)
+# false = remove the claim everywhere it appears: both languages, FAQ, structured data, footer.
+# After a change, rebuild from the repo folder:  python _src/build.py
+# Each switch is used in the content files as  when = "name"  or  {?name:shown|hidden}.
+
+figures = true        # home page figures strip (130+ trucks, 30,000+ loads, 12+ cities, 99% on time)
+quote_24h = true      # home hero badge "detailed quote within 24 business hours"
+support_24_7 = true   # hero label "24/7 customer service"
+live_tracking = true  # hero label "live tracking" and the trip-tracking lines (home FAQ, FAQ page, services page)
+client_logos = true   # home page "Our clients" logos
+
+# Contact email shown in the footer, contact blocks, quote form, privacy page and structured data.
+email = "malmossaelec@gmail.com"

@@ -52,7 +52,7 @@ t = "دراسة المسار والارتفاعات"
 p = "نراجع المسار قبل الرحلة، ونتجنب الجسور والعوائق التي لا يمر تحتها ارتفاع الحمولة أو عرضها."
 [[ar.blocks.items]]
 t = "تنسيق التصاريح"
-p = "ننسق التصاريح التي يحتاجها المسار، ونخطط له لتجاوز العوائق وضمان وصول آمن."
+p = "ننسق التصاريح التي يحتاجها المسار، ونخطط له لتجاوز العوائق والوصول بأمان."
 [[ar.blocks.items]]
 t = "سيارات مرافقة وسلامة"
 p = "ترافق الحمولات العريضة وتؤمّن المسار وفق اشتراطات المرور."
@@ -116,16 +116,16 @@ items = [
 type = "steps"
 heading = "كيف ننفذ نقل المعدة"
 [[ar.blocks.items]]
-t = "استلام المتطلبات ومسار المشروع"
+t = "استلام المتطلبات والمسار"
 p = "نستلم مواصفات المعدة وموقعي التحميل والتسليم والموعد."
 [[ar.blocks.items]]
-t = "معاينة المعدة والمعدات المطلوبة"
+t = "معاينة المعدة وتحديد اللوبد"
 p = "نحدد اللوبد المناسب وطريقة التحميل وأدوات التثبيت."
 [[ar.blocks.items]]
-t = "إصدار التصاريح وتخطيط المسار"
+t = "تنسيق التصاريح وتخطيط المسار"
 p = "ندرس الارتفاعات والعوائق وننسق التصاريح والمرافقة."
 [[ar.blocks.items]]
-t = "التحميل بمنهجية السلامة"
+t = "التحميل الآمن"
 p = "نحمّل المعدة ونوزع وزنها ونثبتها قبل التحرك."
 [[ar.blocks.items]]
 t = "النقل والتسليم وإصدار التقارير"
@@ -152,7 +152,7 @@ page = "pipes"
 text = "نقل المواسير وأنابيب المياه"
 [[ar.blocks.items]]
 page = "steel"
-text = "نقل حديد التسليح بالتريلات السطحة"
+text = "نقل لفائف وألواح الحديد بالتريلات السطحة"
 [[ar.blocks.items]]
 page = "containers"
 text = "نقل الحاويات من الميناء"
@@ -275,19 +275,19 @@ items = [
 type = "steps"
 heading = "How an equipment move runs"
 [[en.blocks.items]]
-t = "Receiving requirements and project route"
+t = "Your requirements and route"
 p = "We take the machine specs, the two sites and the date."
 [[en.blocks.items]]
-t = "Inspecting the machine and the equipment needed"
+t = "Machine survey and lowbed choice"
 p = "We choose the lowbed, the loading method and the securing gear."
 [[en.blocks.items]]
 t = "Permits and route planning"
 p = "We check heights and obstacles and coordinate permits and escorts."
 [[en.blocks.items]]
-t = "Loading with safety methodology"
+t = "Safe loading"
 p = "We load the machine, spread its weight and secure it before departure."
 [[en.blocks.items]]
-t = "Transport, delivery and reports"
+t = "Transport, delivery and reporting"
 p = "We follow the trip and share the delivery status with you."
 
 [[en.blocks]]
@@ -311,7 +311,7 @@ page = "pipes"
 text = "Pipe transport"
 [[en.blocks.items]]
 page = "steel"
-text = "Rebar and steel on flatbed trailers"
+text = "Steel coils and plates on flatbed trailers"
 [[en.blocks.items]]
 page = "containers"
 text = "Container transport from the port"

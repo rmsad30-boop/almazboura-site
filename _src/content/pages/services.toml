@@ -9,12 +9,12 @@ images = ["pipes-wrapped"]
 nav = "الخدمات"
 crumb = "الخدمات"
 title = "خدمات النقل الثقيل: أنابيب ومعدات وحديد وحاويات | المزبورة"
-description = "خدمات المزبورة للنقل الثقيل داخل المملكة: نقل المواسير، ونقل المعدات الثقيلة باللوبد، ونقل حديد التسليح بالتريلات السطحة، ونقل الحاويات من الميناء، مع التصاريح والتغليف."
+description = "خدمات المزبورة للنقل الثقيل داخل المملكة: المواسير، والمعدات الثقيلة باللوبد، ولفائف وألواح الحديد بالتريلات السطحة، والحاويات من الميناء، مع التصاريح والتغليف."
 h1 = "خدمات النقل الثقيل"
 
 [[ar.blocks]]
 type = "page_head"
-lead = "ننقل الحمولات الطويلة والثقيلة التي لا تحملها الشاحنات العادية: الأنابيب والمعدات وحديد التسليح والحاويات. ولكل حمولة مقطورة مناسبة وطريقة تثبيت تناسبها."
+lead = "ننقل الحمولات الطويلة والثقيلة التي لا تحملها الشاحنات العادية: الأنابيب والمعدات ولفائف وألواح الحديد والحاويات. ولكل حمولة مقطورة مناسبة وطريقة تثبيت تناسبها."
 photo = "pipes-wrapped"
 
 [[ar.blocks]]
@@ -33,8 +33,8 @@ text = "حفارات ورافعات ومعدات إنشاء على لوبد مت
 [[ar.blocks.items]]
 page = "steel"
 schematic = "steel"
-title = "نقل حديد التسليح بالتريلات السطحة"
-text = "حديد التسليح والحديد الإنشائي، بحزم مرصوصة ومثبتة بالأحزمة والسلاسل."
+title = "نقل لفائف وألواح الحديد بالتريلات السطحة"
+text = "لفائف مسنودة ومربوطة بالسلاسل، وألواح مرصوصة مسطحة ومثبتة."
 [[ar.blocks.items]]
 page = "containers"
 schematic = "containers"
@@ -47,20 +47,20 @@ heading = "خدمات مساندة مع كل نقلة"
 tone = "steel"
 cols = 3
 [[ar.blocks.items]]
-t = "التراخيص والمسارات"
-p = "تنسيق التصاريح وتخطيط المسارات لتجاوز العوائق وضمان وصول آمن."
+t = "التصاريح والمسارات"
+p = "تنسيق التصاريح وتخطيط المسارات لتجاوز العوائق والوصول بأمان."
 [[ar.blocks.items]]
 t = "التغليف والحماية"
 p = "وسائل حماية للأنابيب والحواف، وأحزمة ربط معتمدة لتجنب الخدوش والضرر."
 [[ar.blocks.items]]
 t = "التخزين المؤقت"
-p = "حلول تخزين مؤقت قرب مواقع المشاريع، مع تنظيم الدخول والخروج."
+p = "تخزين قرب مواقع المشاريع، مع تنظيم الدخول والخروج."
 [[ar.blocks.items]]
-t = "التتبّع والتقارير"
-p = "تقارير حالة وتتبّع للرحلات، ومشاركة مستجدات التسليم مع العميل."
+t = "{?live_tracking:التتبّع والتقارير|متابعة الرحلات والتقارير}"
+p = "{?live_tracking:تقارير حالة وتتبّع للرحلات، ومشاركة مستجدات التسليم مع العميل.|تقارير حالة للرحلات، ومشاركة مستجدات التسليم مع العميل.}"
 [[ar.blocks.items]]
 t = "نقل المواد الثقيلة (صبيّات)"
-p = "نقل المواد الثقيلة بأمان داخل المملكة."
+p = "حمولة ثقيلة غير ما سبق؟ صفها لنا في طلب عرض السعر، ونحدد المقطورة المناسبة لها."
 [[ar.blocks.items]]
 t = "التحميل والتنزيل"
 p = "رافعات شوكية من 3 إلى 10 أطنان، وشاحنات بذراع هيدروليكي، وونش سحب للمواقع الصعبة."
@@ -69,16 +69,16 @@ p = "رافعات شوكية من 3 إلى 10 أطنان، وشاحنات بذر
 type = "steps"
 heading = "كيف ننفذ طلبك"
 [[ar.blocks.items]]
-t = "استلام المتطلبات ومسار المشروع"
+t = "استلام المتطلبات والمسار"
 p = "نوع الحمولة وأبعادها ووزنها، وموقعا التحميل والتسليم، والموعد."
 [[ar.blocks.items]]
-t = "معاينة الحمولة والمعدات المطلوبة"
+t = "معاينة الحمولة وتحديد المعدات"
 p = "نحدد المقطورة وعدد الشاحنات وأدوات التثبيت."
 [[ar.blocks.items]]
-t = "إصدار التصاريح وتخطيط المسار"
+t = "تنسيق التصاريح وتخطيط المسار"
 p = "للحمولات الطويلة والعريضة ننسق التصاريح ونختار المسار."
 [[ar.blocks.items]]
-t = "التغليف والتحميل بمنهجية السلامة"
+t = "التغليف والتحميل الآمن"
 p = "نحمي الحمولة ونربطها قبل التحرك."
 [[ar.blocks.items]]
 t = "النقل والتسليم وإصدار التقارير"
@@ -93,12 +93,12 @@ text = "صف لنا الحمولة وأبعادها ووزنها والمسار�
 nav = "Services"
 crumb = "Services"
 title = "Heavy Transport Services in Saudi Arabia | Al Mazboura"
-description = "Heavy transport services in Saudi Arabia: pipes, heavy equipment by lowbed, rebar on flatbed trailers and containers from the port, with permits and packaging."
+description = "Heavy transport in Saudi Arabia: pipes, heavy equipment by lowbed, steel coils and plates on flatbed trailers, and containers from the port, with permits and packaging."
 h1 = "Heavy transport services"
 
 [[en.blocks]]
 type = "page_head"
-lead = "We move the long and heavy loads that ordinary trucks cannot carry: pipes, machinery, rebar and containers. Each load gets the trailer and the securing method that suit it."
+lead = "We move the long and heavy loads that ordinary trucks cannot carry: pipes, machinery, steel coils and plates, and containers. Each load gets the trailer and the securing method that suit it."
 photo = "pipes-wrapped"
 
 [[en.blocks]]
@@ -117,8 +117,8 @@ text = "Drill rigs, cranes and construction machines on multi-axle lowbeds, with
 [[en.blocks.items]]
 page = "steel"
 schematic = "steel"
-title = "Rebar and steel on flatbeds"
-text = "Rebar and structural steel, in bundles stacked and secured with straps and chains."
+title = "Steel coils and plates on flatbeds"
+text = "Coils chocked and chained down, plates stacked flat and secured."
 [[en.blocks.items]]
 page = "containers"
 schematic = "containers"
@@ -138,13 +138,13 @@ t = "Packaging and protection"
 p = "Protection for pipes and edges, and approved straps to prevent scratches and damage."
 [[en.blocks.items]]
 t = "Temporary storage"
-p = "Temporary storage near project sites, with organised entry and exit."
+p = "Storage near project sites, with organised entry and exit."
 [[en.blocks.items]]
-t = "Tracking and reports"
-p = "Trip status reports and tracking, with delivery updates shared with the client."
+t = "{?live_tracking:Tracking and reports|Trip follow-up and reports}"
+p = "{?live_tracking:Trip status reports and tracking, with delivery updates shared with the client.|Trip status reports, with delivery updates shared with the client.}"
 [[en.blocks.items]]
 t = "Heavy materials"
-p = "Heavy materials moved safely within the Kingdom."
+p = "A heavy load not listed here? Describe it in the quote request and we will choose the trailer that suits it."
 [[en.blocks.items]]
 t = "Loading and unloading"
 p = "Forklifts from 3 to 10 tonnes, hydraulic-arm trucks, and a winch for difficult sites."
@@ -153,19 +153,19 @@ p = "Forklifts from 3 to 10 tonnes, hydraulic-arm trucks, and a winch for diffic
 type = "steps"
 heading = "How we carry out your request"
 [[en.blocks.items]]
-t = "Receiving requirements and project route"
-p = "Load type, dimensions and weight, the two sites, and the date."
+t = "Your requirements and route"
+p = "Load type, size and weight, the loading and delivery sites, and the date."
 [[en.blocks.items]]
-t = "Inspecting the load and the equipment needed"
+t = "Load survey and equipment choice"
 p = "We choose the trailer, number of trucks and securing gear."
 [[en.blocks.items]]
 t = "Permits and route planning"
 p = "For long and wide loads we coordinate permits and choose the route."
 [[en.blocks.items]]
-t = "Packaging and loading with safety methodology"
+t = "Packing and safe loading"
 p = "We protect the load and secure it before departure."
 [[en.blocks.items]]
-t = "Transport, delivery and reports"
+t = "Transport, delivery and reporting"
 p = "We follow the trip and share the delivery status with you."
 
 [[en.blocks]]

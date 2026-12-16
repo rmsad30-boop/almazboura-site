@@ -106,7 +106,7 @@ page = "lowbed"
 text = "نقل المعدات الثقيلة باللوبد"
 [[ar.blocks.items]]
 page = "steel"
-text = "نقل حديد التسليح بالتريلات السطحة"
+text = "نقل لفائف وألواح الحديد بالتريلات السطحة"
 [[ar.blocks.items]]
 page = "fleet"
 text = "أسطولنا ومعداتنا"
@@ -177,7 +177,7 @@ items = [
 type = "steps"
 heading = "How a container move runs"
 [[en.blocks.items]]
-t = "Receiving the container details"
+t = "Container details"
 p = "We take the size, weight, port, delivery address and free time."
 [[en.blocks.items]]
 t = "Scheduling"
@@ -216,7 +216,7 @@ page = "lowbed"
 text = "Heavy equipment transport by lowbed"
 [[en.blocks.items]]
 page = "steel"
-text = "Rebar and steel on flatbed trailers"
+text = "Steel coils and plates on flatbed trailers"
 [[en.blocks.items]]
 page = "fleet"
 text = "Our fleet and equipment"

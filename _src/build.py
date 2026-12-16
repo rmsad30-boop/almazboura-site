@@ -51,7 +51,47 @@ def load_toml(path):
         return tomllib.load(f)
 
 
-SITE = load_toml(os.path.join(CONTENT, "site.toml"))
+# ---------------------------------------------------------------- owner switches (_src/settings.toml)
+# In the content files, any table (a block, a list item, an FAQ entry) may carry
+#   when = "name"    keep it only while switch `name` is true
+#   when = "!name"   keep it only while switch `name` is false
+# and any text may carry {?name:text when on|text when off} and {email}.
+# Empty strings left in a list by a switch are dropped (for example a hero chip).
+SETTINGS = load_toml(os.path.join(HERE, "settings.toml"))
+SWITCHES = {k: v for k, v in SETTINGS.items() if isinstance(v, bool)}
+_SWITCH_TEXT = re.compile(r"\{\?([a-z0-9_]+):([^|{}]*)\|([^{}]*)\}")
+
+
+def switch(name):
+    if name not in SWITCHES:
+        sys.exit(f"unknown switch {name!r}: add it to _src/settings.toml")
+    return SWITCHES[name]
+
+
+def apply_settings(x):
+    if isinstance(x, dict):
+        w = x.get("when")
+        if w is not None and switch(w.lstrip("!")) == w.startswith("!"):
+            return None
+        out = {}
+        for k, v in x.items():
+            if k != "when":
+                v = apply_settings(v)
+                if v is not None:
+                    out[k] = v
+        return out
+    if isinstance(x, list):
+        return [v for v in map(apply_settings, x) if v is not None and v != ""]
+    if isinstance(x, str):
+        s = _SWITCH_TEXT.sub(lambda m: m.group(2) if switch(m.group(1)) else m.group(3), x)
+        if "{?" in s:
+            sys.exit(f"bad switch text: {x[:80]!r}")
+        return s.replace("{email}", SETTINGS["email"])
+    return x
+
+
+SITE = apply_settings(load_toml(os.path.join(CONTENT, "site.toml")))
+SITE["email"] = SETTINGS["email"]
 DOMAIN = SITE["domain"].rstrip("/")
 with open(os.path.join(HERE, "images.json"), encoding="utf-8") as f:
     IMAGES = json.load(f)
@@ -62,6 +102,7 @@ for name in sorted(os.listdir(os.path.join(CONTENT, "pages"))):
         p = load_toml(os.path.join(CONTENT, "pages", name))
         if p.get("draft"):
             continue
+        p = apply_settings(p)
         if p["id"] in PAGES:
             sys.exit(f"duplicate page id {p['id']}")
         PAGES[p["id"]] = p
@@ -129,8 +170,19 @@ def photo_text(pid, lang, field="alt"):
 SX_IDS = itertools.count(1)
 
 
+def steel_coil(cx, cy, r, deck, top, pad, reach):
+    """A steel coil lying with its eye crosswise, resting in a cradle, chained through the eye down to the deck."""
+    dx = (r * r - (top - cy) ** 2) ** 0.5
+    x1, x2 = round(cx - dx, 1), round(cx + dx, 1)
+    return (f'<g class="sx-cradle"><path d="M{round(x1 - pad, 1)} {deck} V{top} H{x1} A{r} {r} 0 0 0 {x2} {top} '
+            f'H{round(x2 + pad, 1)} V{deck} Z"/></g>'
+            f'<g class="sx-coil"><circle cx="{cx}" cy="{cy}" r="{r}"/><circle cx="{cx}" cy="{cy}" r="{round(r * 0.72)}" class="sx-thin"/>'
+            f'<circle cx="{cx}" cy="{cy}" r="{round(r * 0.37)}" class="sx-eye"/></g>'
+            f'<g class="sx-chain"><path d="M{cx} {cy} L{cx - reach} {deck} M{cx} {cy} L{cx + reach} {deck}"/></g>')
+
+
 def schematic_tile(kind, L, uid):
-    """4:3 end view of the trailer and its load, sized for service tiles (no text labels)."""
+    """4:3 drawing for service tiles (no text labels): end view of trailer and load; steel is a side close-up."""
     rig = ('<g class="sx-line"><path d="M20 284 H380" class="sx-thin"/>'
            '<rect x="56" y="218" width="288" height="14"/>'
            '<path d="M130 232 V246 M270 232 V246 M130 258 H270" class="sx-thin"/></g>'
@@ -149,19 +201,13 @@ def schematic_tile(kind, L, uid):
         load = ('<g class="sx-end"><circle cx="135" cy="155" r="62"/><circle cx="135" cy="155" r="50" class="sx-thin"/>'
                 '<circle cx="265" cy="155" r="62"/><circle cx="265" cy="155" r="50" class="sx-thin"/></g>'
                 '<g class="sx-strap"><path d="M64 218 V155 A71 71 0 0 1 135 84 H265 A71 71 0 0 1 336 155 V218"/></g>')
-    else:  # steel: rebar bundles, two layers on timber dunnage
-        def bundle(cx, cy):
-            dots = "".join(f'<circle cx="{cx + dx}" cy="{cy + dy}" r="5"/>'
-                           for dx, dy in ((0, 0), (-11, 0), (11, 0), (-22, 0), (22, 0), (-5.5, -9.5), (5.5, -9.5), (-16.5, -9.5),
-                                          (16.5, -9.5), (-5.5, 9.5), (5.5, 9.5), (-16.5, 9.5), (16.5, 9.5), (0, -19), (-11, -19),
-                                          (11, -19), (0, 19), (-11, 19), (11, 19)))
-            return dots
-        bundles = [(110, 176), (200, 176), (290, 176), (155, 102), (245, 102)]
-        load = ('<g class="sx-dunnage">'
-                + "".join(f'<rect x="{x}" y="208" width="44" height="10"/>' for x in (88, 178, 268))
-                + '<rect x="96" y="134" width="208" height="10"/></g>'
-                '<g class="sx-bar">' + "".join(bundle(cx, cy) for cx, cy in bundles) + '</g>'
-                '<g class="sx-strap">' + "".join(f'<circle cx="{cx}" cy="{cy}" r="31"/>' for cx, cy in bundles) + '</g>')
+    else:  # steel, side close-up: a coil lying eye-crosswise in its cradle, chained; plates flat on dunnage
+        rig = ('<g class="sx-line"><path d="M20 284 H380" class="sx-thin"/><rect x="20" y="214" width="360" height="12"/></g>'
+               '<g class="sx-wheel">' + "".join(f'<circle cx="{x}" cy="258" r="24"/>' for x in (262, 320)) + '</g>')
+        load = (steel_coil(120, 132, 70, 214, 170, 16, 92)
+                + '<g class="sx-dunnage">' + "".join(f'<rect x="{x}" y="204" width="16" height="10"/>' for x in (236, 292, 348)) + '</g>'
+                '<g class="sx-plate">' + "".join(f'<rect x="228" y="{y}" width="144" height="12"/>' for y in (192, 180, 168, 156)) + '</g>'
+                '<g class="sx-strap"><path d="M262 150 V214 M338 150 V214"/></g>')
     return (f'<svg class="sx sx--tile sx--{kind}" viewBox="0 0 400 300" role="img" aria-labelledby="{uid}" xmlns="http://www.w3.org/2000/svg">'
             f'<title id="{uid}">{esc(L["title"])}</title>{rig}{load}</svg>')
 
@@ -196,13 +242,14 @@ def schematic(kind, lang, tile=False):
                 '<circle cx="840" cy="104" r="38"/><circle cx="840" cy="104" r="30" class="sx-thin"/>'
                 '<rect x="712" y="142" width="176" height="8"/></g>'
                 + lbl(800, 178, L["end"]) + lbl(400, 72, L["side"]))
-    elif kind == "steel":
-        body = ('<g class="sx-box">'
-                + "".join(f'<rect x="{x}" y="{y}" width="148" height="24"/>' for x in (160, 316, 472) for y in (116, 90))
-                + '</g><g class="sx-strap">' + "".join(f'<path d="M{x} 86 V146"/>' for x in (200, 270, 356, 426, 512, 582)) + '</g>'
-                '<g class="sx-end">' + "".join(f'<circle cx="{cx}" cy="{cy}" r="6"/>' for cx in range(726, 860, 14) for cy in (112, 126))
-                + '<rect x="716" y="142" width="150" height="8"/><path d="M718 102 H864 V136 H718 Z" class="sx-thin"/></g>'
-                + lbl(790, 178, L["end"]) + lbl(400, 72, L["side"]))
+    elif kind == "steel":  # side view: two coils in cradles, a flat plate stack; on the right a larger coil detail
+        body = (steel_coil(230, 100, 34, 140, 118, 9, 52) + steel_coil(350, 100, 34, 140, 118, 9, 52)
+                + '<g class="sx-dunnage">' + "".join(f'<rect x="{x}" y="132" width="14" height="8"/>' for x in (452, 533, 614)) + '</g>'
+                '<g class="sx-plate">' + "".join(f'<rect x="440" y="{y}" width="200" height="10"/>' for y in (122, 112, 102, 92)) + '</g>'
+                '<g class="sx-strap">' + "".join(f'<path d="M{x} 88 V146"/>' for x in (480, 600)) + '</g>'
+                '<g class="sx-line"><rect x="704" y="142" width="172" height="8"/></g>'
+                + steel_coil(790, 82, 52, 142, 112, 16, 76)
+                + lbl(790, 178, L["end"]) + lbl(400, 44, L["side"]))
     uid = f"sx-{kind}-{lang}-{next(SX_IDS)}"
     vbw = 680 if kind == "containers" else 900
     if tile:
@@ -255,7 +302,9 @@ def home_hero(b, lang, ctx):
     if b.get("chips"):
         chips = '<ul class="hh-chips">' + "".join(f"<li>{esc(c)}</li>" for c in b["chips"]) + "</ul>"
     badge = f'<p class="hh-badge">{esc(b["badge"])}</p>' if b.get("badge") else ""
-    return (f'<section class="hh" id="{b.get("anchor", "home")}" aria-labelledby="h1">{pic}'
+    ids = b.get("alias", [])
+    alias = "".join(f'<span class="alias" id="{i}"></span>' for i in ([ids] if isinstance(ids, str) else ids))
+    return (f'<section class="hh" id="{b.get("anchor", "home")}" aria-labelledby="h1">{alias}{pic}'
             f'<div class="wrap hh-wrap"><div class="hh-plate">{badge}'
             f'<h1 id="h1">{b["h1_html"]}</h1><p class="hh-lead">{esc(b["lead"])}</p>{actions(lang)}{chips}</div></div></section>')
 
@@ -271,7 +320,8 @@ def section(b, inner, extra_cls=""):
             head += f'<p>{esc(b["intro"])}</p>'
         head += "</div>"
     lab = f' aria-labelledby="{hid}"' if b.get("heading") else ""
-    alias = f'<span class="alias" id="{b["alias"]}"></span>' if b.get("alias") else ""
+    ids = b.get("alias", [])
+    alias = "".join(f'<span class="alias" id="{i}"></span>' for i in ([ids] if isinstance(ids, str) else ids))
     return f'<section class="sec{tone}{extra_cls}"{a}{lab}>{alias}<div class="wrap">{head}{inner}</div></section>'
 
 
@@ -383,8 +433,8 @@ def render_equipment(b, lang, ctx):
     rows = []
     for e in SITE["equipment"][:b.get("limit", 99)]:
         L = e[lang]
-        spec = f'<span class="eq-spec">{esc(L["spec"])}</span>' if L.get("spec") else ""
-        rows.append(f'<li><h3>{esc(L["t"])} {spec}</h3><p>{esc(L["p"])}</p></li>')
+        spec = f' <span class="eq-spec">{esc(L["spec"])}</span>' if L.get("spec") else ""
+        rows.append(f'<li><h3>{esc(L["t"])}{spec}</h3><p>{esc(L["p"])}</p></li>')
     more = f'<p class="sec-more"><a href="{path_of("fleet", lang)}">{esc(b["more"])}</a></p>' if b.get("more") else ""
     return section(b, f'<ul class="equip">{"".join(rows)}</ul>{more}')
 
@@ -415,7 +465,7 @@ def render_contact(b, lang, ctx):
              f'<li>{icon("phone")}<div><b>{esc(t(lang, "phone"))}</b><a href="tel:{c["phone1"]}" dir="ltr">{c["phone1_display"]}</a>'
              f'<a href="tel:{c["phone2"]}" dir="ltr">{c["phone2_display"]}</a></div></li>'
              f'<li>{icon("whatsapp")}<div><b>{esc(t(lang, "whatsapp"))}</b><a href="https://wa.me/{c["whatsapp"]}" rel="noopener" dir="ltr">{c["phone1_display"]}</a></div></li>'
-             f'<li>{icon("mail")}<div><b>{esc(t(lang, "email"))}</b><a href="mailto:{c["email"]}">{c["email"]}</a></div></li>'
+             f'<li>{icon("mail")}<div><b>{esc(t(lang, "email"))}</b><a href="mailto:{c["email"]}">{esc(c["email"]).replace("@", "<wbr>@")}</a></div></li>'
              f'<li>{icon("clock")}<div><b>{esc(t(lang, "hours_label"))}</b><span>{esc(t(lang, "hours"))}</span></div></li>'
              f'<li>{icon("pin")}<div><b>{esc(t(lang, "location_label"))}</b><span>{esc(t(lang, "location"))}</span>'
              f'<a href="{c["map_url"]}&amp;hl={lang}" rel="noopener">{esc(t(lang, "map_open"))}</a></div></li></ul>')
@@ -440,24 +490,24 @@ def render_quote_form(b, lang, ctx):
     rows = [
         '<fieldset><legend>' + esc(F["group_load"]) + '</legend>',
         field("q-cargo", F["cargo"], f'<select id="q-cargo" name="cargo" required aria-describedby="{{desc}}"><option value="">{esc(F["choose"])}</option>{opts}</select>', req=True),
-        field("q-desc", F["desc"], '<textarea id="q-desc" name="desc" rows="3" aria-describedby="{desc}"></textarea>', F["desc_hint"]),
+        field("q-desc", F["desc"], '<textarea id="q-desc" name="desc" rows="3" maxlength="1000" aria-describedby="{desc}"></textarea>', F["desc_hint"]),
         '<div class="f-row">',
-        field("q-dims", F["dims"], '<input id="q-dims" name="dims" type="text" aria-describedby="{desc}">', F["dims_hint"]),
-        field("q-weight", F["weight"], '<input id="q-weight" name="weight" type="text" inputmode="decimal" aria-describedby="{desc}">', F["weight_hint"]),
-        field("q-qty", F["qty"], '<input id="q-qty" name="qty" type="text" inputmode="numeric" aria-describedby="{desc}">'),
+        field("q-dims", F["dims"], '<input id="q-dims" name="dims" type="text" maxlength="120" aria-describedby="{desc}">', F["dims_hint"]),
+        field("q-weight", F["weight"], '<input id="q-weight" name="weight" type="text" maxlength="40" inputmode="decimal" aria-describedby="{desc}">', F["weight_hint"]),
+        field("q-qty", F["qty"], '<input id="q-qty" name="qty" type="text" maxlength="40" inputmode="numeric" aria-describedby="{desc}">'),
         '</div></fieldset>',
         '<fieldset><legend>' + esc(F["group_route"]) + '</legend><div class="f-row">',
-        field("q-from", F["from"], '<input id="q-from" name="from" type="text" list="q-cities" required autocomplete="off" aria-describedby="{desc}">', F["from_hint"], req=True),
-        field("q-to", F["to"], '<input id="q-to" name="to" type="text" list="q-cities" required autocomplete="off" aria-describedby="{desc}">', F["to_hint"], req=True),
+        field("q-from", F["from"], '<input id="q-from" name="from" type="text" maxlength="120" list="q-cities" required autocomplete="off" aria-describedby="{desc}">', F["from_hint"], req=True),
+        field("q-to", F["to"], '<input id="q-to" name="to" type="text" maxlength="120" list="q-cities" required autocomplete="off" aria-describedby="{desc}">', F["to_hint"], req=True),
         field("q-date", F["date"], '<input id="q-date" name="date" type="date" aria-describedby="{desc}">'),
         f'</div><datalist id="q-cities">{cities}</datalist></fieldset>',
         '<fieldset><legend>' + esc(F["group_contact"]) + '</legend><div class="f-row">',
-        field("q-name", F["name"], '<input id="q-name" name="name" type="text" autocomplete="name" required aria-describedby="{desc}">', req=True),
-        field("q-company", F["company"], '<input id="q-company" name="company" type="text" autocomplete="organization" aria-describedby="{desc}">'),
-        field("q-phone", F["phone"], '<input id="q-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required dir="ltr" aria-describedby="{desc}">', F["phone_hint"], req=True),
-        field("q-email", F["email"], '<input id="q-email" name="email" type="email" autocomplete="email" dir="ltr" aria-describedby="{desc}">'),
+        field("q-name", F["name"], '<input id="q-name" name="name" type="text" maxlength="120" autocomplete="name" required aria-describedby="{desc}">', req=True),
+        field("q-company", F["company"], '<input id="q-company" name="company" type="text" maxlength="120" autocomplete="organization" aria-describedby="{desc}">'),
+        field("q-phone", F["phone"], '<input id="q-phone" name="phone" type="tel" maxlength="40" inputmode="tel" autocomplete="tel" required dir="ltr" aria-describedby="{desc}">', F["phone_hint"], req=True),
+        field("q-email", F["email"], '<input id="q-email" name="email" type="email" maxlength="200" autocomplete="email" dir="ltr" aria-describedby="{desc}">'),
         '</div>',
-        field("q-notes", F["notes"], '<textarea id="q-notes" name="notes" rows="3" aria-describedby="{desc}"></textarea>'),
+        field("q-notes", F["notes"], '<textarea id="q-notes" name="notes" rows="3" maxlength="1000" aria-describedby="{desc}"></textarea>'),
         '</fieldset>',
     ]
     form = (f'<form class="qf" id="quote-form" action="mailto:{SITE["email"]}" method="post" enctype="text/plain" '

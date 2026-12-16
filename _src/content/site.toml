@@ -4,7 +4,7 @@
 domain = "https://almazboura.com"
 name_ar = "شركة المزبورة للخدمات اللوجستية"
 name_en = "Al Mazboura Logistics Company"
-email = "malmossaelec@gmail.com"
+# The contact email lives in _src/settings.toml (owner switches).
 phone1 = "+966548874072"
 phone1_display = "054 887 4072"
 phone2 = "+966500437751"
@@ -174,10 +174,10 @@ cap = "Our fleet in the field"
 
 [photos.pipes-blue-truck.ar]
 alt = "شاحنة فولفو زرقاء تحمل أنبوبًا وبجانبها رافعة"
-cap = "لقطة من عملياتنا"
+cap = "شاحنة تحمل أنبوبًا وبجانبها رافعة"
 [photos.pipes-blue-truck.en]
 alt = "A blue Volvo truck carrying a pipe, with a crane beside it"
-cap = "From our operations"
+cap = "A pipe on our truck, with a crane alongside"
 
 [photos.pipes-site.ar]
 alt = "شاحنة فولفو بيضاء تحمل أنبوبًا كبيرًا في موقع مشروع"
@@ -212,28 +212,28 @@ cap = "An oversized load on a long trailer"
 [schematics.pipes.ar]
 title = "رسم توضيحي: أنابيب مربوطة على مقطورة مسطحة بطول 12 إلى 13 مترًا"
 side = "منظر جانبي: الأنبوب مربوط بالأحزمة"
-end = "مقطع: أنبوبان حسب القطر"
+end = "مقطع: أنبوبان من القطر الكبير"
 deck = "مقطورة مسطحة 12–13 م"
-cap = "على مقطوراتنا المسطحة بطول 12 إلى 13 مترًا تحمل الشاحنة غالبًا أنبوبين، والعدد يعتمد على قطر الأنبوب. رسم توضيحي بغير مقياس."
+cap = "على مقطوراتنا المسطحة بطول 12 إلى 13 مترًا تحمل الشاحنة غالبًا أنبوبين من الأقطار الكبيرة، أما الأنابيب الأصغر فتُنقل في حزم. رسم توضيحي بغير مقياس."
 [schematics.pipes.en]
 title = "Diagram: pipes strapped on a 12 to 13 m flatbed trailer"
 side = "Side view: pipe secured with straps"
-end = "End view: two pipes, by diameter"
+end = "End view: two large pipes"
 deck = "Flatbed trailer, 12–13 m"
-cap = "On our 12 to 13 m flatbeds a truck usually carries two pipes; the number depends on pipe diameter. Diagram, not to scale."
+cap = "On our 12 to 13 m flatbeds a truck usually carries two large-diameter pipes; smaller pipes travel in bundles. Diagram, not to scale."
 
 [schematics.steel.ar]
-title = "رسم توضيحي: حزم حديد مرصوصة ومربوطة على تريلا سطحة"
-side = "منظر جانبي: حزم مرصوصة ومربوطة"
-end = "مقطع: حزم حديد التسليح"
+title = "رسم توضيحي: لفائف حديد في مهودها مربوطة بالسلاسل، وألواح حديد مرصوصة مسطحة على تريلا سطحة"
+side = "منظر جانبي: لفائف في مهودها وألواح مسطحة"
+end = "تفصيل: لفيفة في مهدها"
 deck = "تريلا سطحة 12–13 م"
-cap = "تُرص حزم الحديد على طول التريلا السطحة وتُثبّت بالأحزمة والسلاسل قبل التحرك. رسم توضيحي بغير مقياس."
+cap = "في الرسم: كل لفيفة مستقرة في مهد يمنع تدحرجها ومربوطة بالسلاسل، والألواح مرصوصة مسطحة ومثبتة بالأحزمة. رسم توضيحي بغير مقياس."
 [schematics.steel.en]
-title = "Diagram: steel bundles stacked and strapped on a flatbed trailer"
-side = "Side view: stacked, strapped bundles"
-end = "End view: rebar bundles"
+title = "Diagram: steel coils chained in their cradles and steel plates stacked flat on a flatbed trailer"
+side = "Side view: coils in cradles, plates flat"
+end = "Detail: coil in its cradle"
 deck = "Flatbed trailer, 12–13 m"
-cap = "Steel bundles are stacked along the flatbed and secured with straps and chains before departure. Diagram, not to scale."
+cap = "In the drawing, each coil rests in a cradle that stops it rolling and is chained down; the plates lie flat and are strapped. Diagram, not to scale."
 
 [schematics.containers.ar]
 title = "رسم توضيحي: حاويتان 20 قدمًا على مقطورة مسطحة"
@@ -281,7 +281,7 @@ required_mark = "(مطلوب)"
 optional_mark = "(اختياري)"
 choose = "اختر نوع الحمولة"
 cargo = "نوع الحمولة"
-cargo_options = [["pipes", "أنابيب ومواسير"], ["lowbed", "معدات ثقيلة (لوبد)"], ["steel", "حديد التسليح وحديد إنشائي"], ["containers", "حاويات"], ["materials", "مواد ثقيلة (صبيّات)"], ["other", "حمولة أخرى"]]
+cargo_options = [["pipes", "أنابيب ومواسير"], ["lowbed", "معدات ثقيلة (لوبد)"], ["steel", "لفائف وألواح الحديد"], ["containers", "حاويات"], ["materials", "مواد ثقيلة (صبيّات)"], ["other", "حمولة أخرى"]]
 desc = "وصف الحمولة"
 desc_hint = "مثال: أنابيب حديد مغلّفة، أو حفّارة مجنزرة مع موديلها."
 dims = "الأبعاد"
@@ -335,7 +335,7 @@ required_mark = "(required)"
 optional_mark = "(optional)"
 choose = "Choose the load type"
 cargo = "Load type"
-cargo_options = [["pipes", "Pipes"], ["lowbed", "Heavy equipment (lowbed)"], ["steel", "Rebar and structural steel"], ["containers", "Containers"], ["materials", "Heavy materials"], ["other", "Other load"]]
+cargo_options = [["pipes", "Pipes"], ["lowbed", "Heavy equipment (lowbed)"], ["steel", "Steel coils and plates"], ["containers", "Containers"], ["materials", "Heavy materials"], ["other", "Other load"]]
 desc = "Describe the load"
 desc_hint = "For example: coated steel pipes, or a crawler drill rig and its model."
 dims = "Dimensions"

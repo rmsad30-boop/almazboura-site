@@ -1,4 +1,4 @@
-# Projects / work gallery. Real company photos only; no client names or project details until the owner supplies them.
+# Our work gallery (page id "projects", slug /projects/ kept for old links; named "Our work" until real case studies exist). Real company photos only; no client names or project details until the owner supplies them.
 id = "projects"
 slug = "projects/"
 parent = "home"
@@ -6,11 +6,11 @@ og = "projects"
 images = ["pipes-flanged", "pipes-crane-yard", "pipes-single", "pipes-wrapped", "lowbed-drill", "pipes-loading", "pipes-ramps", "pipes-two-trucks", "pipes-blue-truck", "pipes-site", "lowbed-crane", "lowbed-sany"]
 
 [ar]
-nav = "مشاريعنا"
-crumb = "مشاريعنا"
-title = "مشاريعنا: صور من نقل الأنابيب والمعدات الثقيلة | المزبورة"
+nav = "أعمالنا"
+crumb = "أعمالنا"
+title = "أعمالنا: صور من نقل الأنابيب والمعدات الثقيلة | المزبورة"
 description = "صور حقيقية من أعمال المزبورة: أنابيب كبيرة القطر على المقطورات، تحميل بالرافعات في الساحات، ومعدات ثقيلة على اللوبد، وفيديو لحمولة استثنائية."
-h1 = "مشاريعنا وأعمالنا"
+h1 = "أعمالنا في نقل الأنابيب والمعدات الثقيلة"
 
 [[ar.blocks]]
 type = "page_head"
@@ -36,11 +36,11 @@ heading = "مشروعك القادم يحتاج نقلًا ثقيلًا؟"
 text = "أرسل تفاصيل الحمولة والمسار، ونعود إليك بعرض سعر."
 
 [en]
-nav = "Projects"
-crumb = "Projects"
-title = "Our Projects: Pipe and Heavy Equipment Transport Photos | Al Mazboura"
+nav = "Our work"
+crumb = "Our work"
+title = "Our Work: Pipe and Heavy Equipment Transport Photos | Al Mazboura"
 description = "Real photos from Al Mazboura jobs: large-diameter pipes on trailers, crane loading in pipe yards, heavy equipment on lowbeds, and a video of an oversized load."
-h1 = "Our projects and work"
+h1 = "Our work in pipe and heavy equipment transport"
 
 [[en.blocks]]
 type = "page_head"

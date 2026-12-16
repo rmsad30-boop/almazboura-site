@@ -26,7 +26,7 @@ html = """
 <h2>ملفات تعريف الارتباط والإحصاءات</h2>
 <p>لا يستخدم الموقع ملفات تعريف ارتباط ولا أدوات إحصاء أو إعلانات. تُحمَّل الخطوط من خدمة Google Fonts، وعندها يصل عنوان IP لجهازك إلى Google كما في أي طلب على الإنترنت. وإذا فتحت موقعنا على خرائط Google أو واتساب أو LinkedIn، تنطبق سياسات تلك الخدمات.</p>
 <h2>للتواصل بشأن بياناتك</h2>
-<p>لأي سؤال عن بياناتك أو لطلب حذف مراسلاتك معنا، راسلنا على <a href="mailto:malmossaelec@gmail.com">malmossaelec@gmail.com</a>.</p>
+<p>لأي سؤال عن بياناتك أو لطلب حذف مراسلاتك معنا، راسلنا على <a href="mailto:{email}">{email}</a>.</p>
 """
 
 [en]
@@ -51,5 +51,5 @@ html = """
 <h2>Cookies and analytics</h2>
 <p>The site uses no cookies and no analytics or advertising tools. Fonts load from Google Fonts, so your device's IP address reaches Google as with any web request. If you open our location in Google Maps, WhatsApp or LinkedIn, those services' own policies apply.</p>
 <h2>Questions about your data</h2>
-<p>For any question about your data, or to ask us to delete our correspondence with you, email <a href="mailto:malmossaelec@gmail.com">malmossaelec@gmail.com</a>.</p>
+<p>For any question about your data, or to ask us to delete our correspondence with you, email <a href="mailto:{email}">{email}</a>.</p>
 """

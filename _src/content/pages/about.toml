@@ -38,7 +38,7 @@ t = "رؤيتنا"
 p = "أن نكون الخيار الأول في قطاع الخدمات اللوجستية ونقل الأنابيب على مستوى المملكة."
 [[ar.blocks.items]]
 t = "رسالتنا"
-p = "تقديم خدمات نقل آمنة وفعالة تساهم في إنجاز المشاريع الوطنية بكفاءة عالية."
+p = "تقديم خدمات نقل آمنة وموثوقة تساهم في إنجاز المشاريع الوطنية."
 [[ar.blocks.items]]
 t = "قيمنا"
 p = "الجودة، والأمان، والالتزام، والشفافية، وخدمة العملاء."
@@ -48,7 +48,7 @@ type = "list"
 heading = "كيف نعمل"
 cols = 2
 [[ar.blocks.items]]
-t = "أسطول لوبد للحمولات الثقيلة"
+t = "أسطول للحمولات الثقيلة"
 p = "لوبد متعدد المحاور ومقطورات مسطحة 12–13 م وتريلات حاملة للأنابيب."
 [[ar.blocks.items]]
 t = "السلامة والتدريب"
@@ -96,7 +96,7 @@ t = "Our vision"
 p = "To be the first choice in logistics and pipe transport across the Kingdom."
 [[en.blocks.items]]
 t = "Our mission"
-p = "To deliver safe, efficient transport services that help complete national projects with high efficiency."
+p = "To deliver safe, reliable transport services that help complete national projects."
 [[en.blocks.items]]
 t = "Our values"
 p = "Quality, safety, commitment, transparency and customer service."
@@ -106,7 +106,7 @@ type = "list"
 heading = "How we work"
 cols = 2
 [[en.blocks.items]]
-t = "A lowbed fleet for heavy loads"
+t = "A fleet for heavy loads"
 p = "Multi-axle lowbeds, 12–13 m flatbeds and pipe-carrier trailers."
 [[en.blocks.items]]
 t = "Safety and training"

@@ -1,0 +1,259 @@
+# DRAFT, NOT BUILT (draft = true). The earlier steel page (rebar and structural steel), kept for when the owner
+# confirms the company carries rebar or structural steel. Company papers so far show steel coils and plates only
+# (see steel.toml). To publish: confirm with the owner, merge what is true into steel.toml, keep one page per topic.
+draft = true
+id = "steel-rebar"
+slug = "services/rebar-flatbed/"
+parent = "services"
+service = true
+og = "home"
+
+[ar]
+nav = "حديد التسليح"
+crumb = "نقل حديد التسليح"
+title = "نقل حديد التسليح بتريلا سطحة في السعودية | المزبورة"
+description = "نقل حديد التسليح والحديد الإنشائي على تريلات سطحة بطول 12–13 م، مع رص الحزم وتثبيتها بالأحزمة والسلاسل، ورافعات شوكية للتحميل في الساحات. اطلب عرض سعر."
+h1 = "نقل حديد التسليح بالتريلات السطحة"
+service_type = "نقل حديد التسليح"
+
+[[ar.blocks]]
+type = "page_head"
+lead = "ننقل حديد التسليح والحديد الإنشائي من المصانع والساحات إلى مواقع المشاريع، على تريلات سطحة بطول 12 إلى 13 مترًا. نرص الحزم ونثبتها بالأحزمة والسلاسل قبل أن تتحرك الشاحنة."
+schematic = "steel"
+cargo = "steel"
+[[ar.blocks.facts]]
+k = "المقطورة"
+v = "تريلا سطحة 12–13 م"
+[[ar.blocks.facts]]
+k = "التثبيت"
+v = "أحزمة شد وسلاسل وأركان حماية"
+[[ar.blocks.facts]]
+k = "التحميل في الساحات"
+v = "رافعات شوكية من 3 إلى 10 أطنان"
+
+[[ar.blocks]]
+type = "text"
+heading = "ما الذي ننقله"
+html = """
+<ul>
+<li><strong>حديد التسليح</strong> في حزم مربوطة، من المصنع أو الساحة إلى موقع الصب.</li>
+<li><strong>الحديد الإنشائي</strong> مثل حديد الزوايا.</li>
+<li><strong>لفائف الحديد</strong>: نؤكد طريقة التحميل والتثبيت بعد معرفة وزن اللفة وقطرها وعددها.</li>
+</ul>
+<p>نستخدم التريلات السطحة، أي المقطورات المسطحة الطويلة التي تسحبها شاحنة، لأن طول المنصة يناسب أطوال الحديد ويسمح بتوزيع الحزم على طولها.</p>
+"""
+
+[[ar.blocks]]
+type = "list"
+heading = "كيف نثبت الحديد على التريلا"
+intro = "الحديد ثقيل وأطرافه حادة، والحزمة التي تتحرك على الطريق خطر على الشاحنة وعلى من حولها. لذلك يمر التحميل بهذه الخطوات:"
+cols = 2
+[[ar.blocks.items]]
+t = "رص الحزم"
+p = "تُرص الحزم على طول التريلا بحيث يتوزع الوزن عليها."
+[[ar.blocks.items]]
+t = "أحزمة شد وسلاسل"
+p = "تُشد على الحزم في أكثر من نقطة، حتى لا تتحرك عند الفرملة أو في المنعطفات."
+[[ar.blocks.items]]
+t = "أركان حماية عند الحواف"
+p = "توضع بين الحزام والحديد عند الحواف الحادة، فتحمي الحزام والحمولة."
+[[ar.blocks.items]]
+t = "التغطية عند الحاجة"
+p = "إن كانت الحمولة تحتاج تغطية من المطر أو الغبار، أخبرنا عند الطلب لنتفق على طريقة التغطية قبل التحميل."
+
+[[ar.blocks]]
+type = "checklist"
+heading = "لعرض سعر دقيق، أرسل لنا"
+cta = "اطلب عرض سعر لنقل حديد التسليح"
+cargo = "steel"
+items = [
+  "نوع الحديد: تسليح أو إنشائي أو لفائف",
+  "الوزن الإجمالي بالطن",
+  "طول القطع أو الحزم",
+  "عدد الحزم، أو عدد اللفائف ووزن اللفة وقطرها",
+  "موقع التحميل وموقع التسليم",
+  "طريقة التحميل والتنزيل في الموقعين",
+  "تاريخ التحميل المطلوب",
+]
+
+[[ar.blocks]]
+type = "steps"
+heading = "كيف ننفذ نقل حديد التسليح"
+[[ar.blocks.items]]
+t = "استلام المتطلبات ومسار المشروع"
+p = "نستلم نوع الحديد ووزنه وموقعي التحميل والتسليم."
+[[ar.blocks.items]]
+t = "تحديد المعدات المطلوبة"
+p = "نحدد عدد التريلات وأدوات التثبيت وطريقة التحميل."
+[[ar.blocks.items]]
+t = "تخطيط المسار"
+p = "نختار المسار المناسب لطول الحمولة ووزنها."
+[[ar.blocks.items]]
+t = "التحميل بمنهجية السلامة"
+p = "نرص الحزم ونثبتها ونحمي الحواف قبل التحرك."
+[[ar.blocks.items]]
+t = "النقل والتسليم وإصدار التقارير"
+p = "نتابع الرحلة ونشاركك حالة التسليم."
+
+[[ar.blocks]]
+type = "faq"
+heading = "أسئلة عن نقل حديد التسليح"
+[[ar.blocks.items]]
+q = "ما الفرق بين التريلا السطحة والسطحة؟"
+a = "التريلا السطحة مقطورة مسطحة طويلة تسحبها شاحنة، وتُستخدم لنقل حديد التسليح والأنابيب والحمولات الطويلة. أما كلمة «سطحة» وحدها فتُطلق غالبًا على سيارات نقل السيارات المعطلة."
+[[ar.blocks.items]]
+q = "كم طول التريلا السطحة لديكم؟"
+a = "مقطوراتنا المسطحة بطول 12 إلى 13 مترًا."
+[[ar.blocks.items]]
+q = "هل تنقلون لفائف الحديد؟"
+a = "أرسل وزن اللفة وقطرها وعدد اللفائف، ونؤكد لك طريقة التحميل والتثبيت قبل عرض السعر."
+[[ar.blocks.items]]
+q = "هل تحمّلون في ساحة الحديد؟"
+a = "لدينا رافعات شوكية من 3 إلى 10 أطنان للتحميل والتفريغ داخل الساحات. أخبرنا بمعدات الرفع المتوفرة في كل موقع."
+
+[[ar.blocks]]
+type = "links"
+heading = "خدمات أخرى"
+[[ar.blocks.items]]
+page = "pipes"
+text = "نقل المواسير وأنابيب المياه"
+[[ar.blocks.items]]
+page = "lowbed"
+text = "نقل المعدات الثقيلة باللوبد"
+[[ar.blocks.items]]
+page = "containers"
+text = "نقل الحاويات من الميناء"
+[[ar.blocks.items]]
+page = "fleet"
+text = "أسطولنا ومعداتنا"
+
+[[ar.blocks]]
+type = "cta"
+heading = "عندك حديد يحتاج نقلًا؟"
+text = "أرسل النوع والوزن والأطوال والمسار، ونعود إليك بعرض سعر."
+cargo = "steel"
+
+[en]
+nav = "Steel and rebar"
+crumb = "Steel and rebar transport"
+title = "Rebar and Steel Flatbed Transport, Saudi Arabia | Al Mazboura"
+description = "Rebar and structural steel on 12–13 m flatbed trailers, with bundles stacked and secured by straps and chains, and forklifts for yard loading. Request a quote."
+h1 = "Rebar and steel transport on flatbed trailers"
+service_type = "Steel and rebar flatbed transport"
+
+[[en.blocks]]
+type = "page_head"
+lead = "We carry rebar and structural steel from mills and yards to project sites on flatbed trailers 12 to 13 m long. Bundles are stacked and secured with straps and chains before the truck moves."
+schematic = "steel"
+cargo = "steel"
+[[en.blocks.facts]]
+k = "Trailer"
+v = "Flatbed, 12–13 m"
+[[en.blocks.facts]]
+k = "Securing"
+v = "Ratchet straps, chains and corner protectors"
+[[en.blocks.facts]]
+k = "Yard loading"
+v = "Forklifts from 3 to 10 tonnes"
+
+[[en.blocks]]
+type = "text"
+heading = "What we carry"
+html = """
+<ul>
+<li><strong>Rebar</strong> in tied bundles, from the mill or yard to the pour site.</li>
+<li><strong>Structural steel</strong> such as steel angles.</li>
+<li><strong>Steel coils</strong>: we confirm the loading and securing method once we know the coil weight, diameter and count.</li>
+</ul>
+<p>We use flatbed trailers because the long deck suits steel lengths and lets the bundles be spread along it.</p>
+"""
+
+[[en.blocks]]
+type = "list"
+heading = "How we secure steel on the trailer"
+intro = "Steel is heavy and its edges are sharp; a bundle that shifts on the road endangers the truck and everyone around it. So loading follows these steps:"
+cols = 2
+[[en.blocks.items]]
+t = "Stacking the bundles"
+p = "Bundles are stacked along the trailer so the weight is spread over the deck."
+[[en.blocks.items]]
+t = "Ratchet straps and chains"
+p = "Tensioned over the bundles at several points so they do not move under braking or in bends."
+[[en.blocks.items]]
+t = "Corner protectors on edges"
+p = "Placed between strap and steel at sharp edges, protecting both the strap and the load."
+[[en.blocks.items]]
+t = "Covering when needed"
+p = "If the load needs covering from rain or dust, tell us when you order so we agree how to cover it before loading."
+
+[[en.blocks]]
+type = "checklist"
+heading = "For an accurate quote, send us"
+cta = "Request a steel transport quote"
+cargo = "steel"
+items = [
+  "Steel type: rebar, structural or coils",
+  "Total weight in tonnes",
+  "Length of the pieces or bundles",
+  "Number of bundles, or number of coils with coil weight and diameter",
+  "Loading site and delivery site",
+  "How loading and unloading will be done at each site",
+  "Required loading date",
+]
+
+[[en.blocks]]
+type = "steps"
+heading = "How a steel job runs"
+[[en.blocks.items]]
+t = "Receiving requirements and project route"
+p = "We take the steel type, weight and the two sites."
+[[en.blocks.items]]
+t = "Choosing the equipment"
+p = "We set the number of trailers, the securing gear and the loading method."
+[[en.blocks.items]]
+t = "Route planning"
+p = "We choose a route that suits the load's length and weight."
+[[en.blocks.items]]
+t = "Loading with safety methodology"
+p = "We stack, secure and edge-protect the bundles before departure."
+[[en.blocks.items]]
+t = "Transport, delivery and reports"
+p = "We follow the trip and share the delivery status with you."
+
+[[en.blocks]]
+type = "faq"
+heading = "Questions about steel transport"
+[[en.blocks.items]]
+q = "What is the difference between a flatbed trailer and a tow flatbed?"
+a = "A flatbed trailer is a long flat semi-trailer pulled by a truck, used for steel, pipes and long loads. In Saudi usage the word «سطحة» on its own usually means a car-towing truck."
+[[en.blocks.items]]
+q = "How long are your flatbed trailers?"
+a = "Our flatbed trailers are 12 to 13 m long."
+[[en.blocks.items]]
+q = "Do you transport steel coils?"
+a = "Send the coil weight, diameter and count, and we confirm the loading and securing method before quoting."
+[[en.blocks.items]]
+q = "Can you load at the steel yard?"
+a = "We have forklifts from 3 to 10 tonnes for loading and unloading inside yards. Tell us what lifting equipment is available at each site."
+
+[[en.blocks]]
+type = "links"
+heading = "Other services"
+[[en.blocks.items]]
+page = "pipes"
+text = "Pipe transport"
+[[en.blocks.items]]
+page = "lowbed"
+text = "Heavy equipment transport by lowbed"
+[[en.blocks.items]]
+page = "containers"
+text = "Container transport from the port"
+[[en.blocks.items]]
+page = "fleet"
+text = "Our fleet and equipment"
+
+[[en.blocks]]
+type = "cta"
+heading = "Have steel to move?"
+text = "Send the type, weight, lengths and route, and we will come back with a quote."
+cargo = "steel"

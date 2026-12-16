@@ -8,7 +8,7 @@ og = "home"
 nav = "طلب عرض سعر"
 crumb = "طلب عرض سعر"
 title = "اطلب عرض سعر لنقل أنابيب أو معدات ثقيلة | المزبورة"
-description = "اطلب عرض سعر من المزبورة لنقل الأنابيب والمعدات الثقيلة وحديد التسليح والحاويات: اكتب الحمولة والمسار والموعد وأرسل الطلب عبر واتساب أو البريد."
+description = "اطلب عرض سعر من المزبورة لنقل الأنابيب والمعدات الثقيلة ولفائف وألواح الحديد والحاويات: اكتب الحمولة والمسار والموعد وأرسل الطلب عبر واتساب أو البريد."
 h1 = "اطلب عرض سعر"
 
 [[ar.blocks]]
@@ -31,7 +31,7 @@ heading = "أو تواصل معنا مباشرة"
 nav = "Request a quote"
 crumb = "Request a quote"
 title = "Request a Quote for Pipe or Heavy Equipment Transport | Al Mazboura"
-description = "Request a quote from Al Mazboura for pipes, heavy equipment, rebar or containers: describe the load, route and date, then send it by WhatsApp or email."
+description = "Request a quote from Al Mazboura for pipes, heavy equipment, steel coils and plates, or containers: describe the load, route and date, then send it by WhatsApp or email."
 h1 = "Request a quote"
 
 [[en.blocks]]
