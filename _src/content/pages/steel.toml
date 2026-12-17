@@ -21,7 +21,7 @@ service_type = "نقل لفائف وألواح الحديد"
 [[ar.blocks]]
 type = "page_head"
 lead = "ننقل لفائف الحديد وألواحه بين مدن المملكة وموانئها على تريلات سطحة بطول 12 إلى 13 مترًا. نسند اللفائف ونربطها بالسلاسل، ونرص الألواح مسطحة ونثبتها قبل أن تتحرك الشاحنة."
-schematic = "steel"
+photo = "steel-coil-truck"
 cargo = "steel"
 [[ar.blocks.facts]]
 k = "المقطورة"
@@ -145,7 +145,7 @@ service_type = "Steel coil and plate flatbed transport"
 [[en.blocks]]
 type = "page_head"
 lead = "We carry steel coils and steel plates between the Kingdom's cities and ports on flatbed trailers 12 to 13 m long. Coils are chocked and chained down, and plates are stacked flat and secured before the truck moves."
-schematic = "steel"
+photo = "steel-coil-truck"
 cargo = "steel"
 [[en.blocks.facts]]
 k = "Trailer"

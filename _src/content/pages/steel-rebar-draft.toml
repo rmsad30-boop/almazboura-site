@@ -18,7 +18,7 @@ service_type = "نقل حديد التسليح"
 [[ar.blocks]]
 type = "page_head"
 lead = "ننقل حديد التسليح من المصانع والساحات إلى مواقع المشاريع، على تريلات سطحة بطول 12 إلى 13 مترًا. نرص الحزم ونثبتها بالأحزمة والسلاسل قبل أن تتحرك الشاحنة."
-schematic = "rebar"
+photo = "rebar-bundle"
 cargo = "steel"
 [[ar.blocks.facts]]
 k = "المقطورة"
@@ -145,7 +145,7 @@ service_type = "Rebar flatbed transport"
 [[en.blocks]]
 type = "page_head"
 lead = "We carry rebar from mills and yards to project sites on flatbed trailers 12 to 13 m long. Bundles are stacked and secured with straps and chains before the truck moves."
-schematic = "rebar"
+photo = "rebar-bundle"
 cargo = "steel"
 [[en.blocks.facts]]
 k = "Trailer"

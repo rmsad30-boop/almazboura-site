@@ -35,7 +35,7 @@ v = "مواد تغليف وأركان حماية وأحزمة معتمدة"
 [[ar.blocks]]
 type = "text"
 heading = "ما الذي ننقله، وعلى أي مقطورة"
-schematic = "pipes"
+photo = "pipes-blue-truck"
 html = """
 <p>ننقل أنابيب المياه الفولاذية الكبيرة القطر، والأنابيب ذات الفلنجات، وحزم الأنابيب الأصغر. نختار المقطورة حسب قطر الأنبوب وطوله ووزنه:</p>
 <ul>
@@ -173,7 +173,7 @@ v = "Wrapping, corner protectors and approved straps"
 [[en.blocks]]
 type = "text"
 heading = "What we carry, and on which trailer"
-schematic = "pipes"
+photo = "pipes-blue-truck"
 html = """
 <p>We carry large-diameter steel water pipes, flanged pipes and bundles of smaller pipes. The trailer is chosen by pipe diameter, length and weight:</p>
 <ul>

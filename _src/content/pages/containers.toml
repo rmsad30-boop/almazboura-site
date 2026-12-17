@@ -18,7 +18,7 @@ service_type = "نقل حاويات من الميناء"
 [[ar.blocks]]
 type = "page_head"
 lead = "ننقل حاويات 20 و40 قدمًا من الميناء إلى المستودع أو موقع المشروع، وبين المدن داخل المملكة، على مقطورات مسطحة. نرتب موعد الاستلام حسب المهلة المتبقية للحاوية."
-schematic = "containers"
+photo = "container-truck"
 cargo = "containers"
 [[ar.blocks.facts]]
 k = "مقاسات الحاويات"
@@ -128,7 +128,7 @@ service_type = "Container transport from port"
 [[en.blocks]]
 type = "page_head"
 lead = "We move 20 ft and 40 ft containers from the port to your warehouse or project site, and between cities in Saudi Arabia, on flatbed trailers. Pickup is scheduled around the free time the container has left."
-schematic = "containers"
+photo = "container-truck"
 cargo = "containers"
 [[en.blocks.facts]]
 k = "Container sizes"

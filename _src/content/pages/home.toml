@@ -86,12 +86,12 @@ title = "نقل المعدات الثقيلة باللوبد"
 text = "لوبد متعدد المحاور، ودراسة المسار والارتفاعات قبل التحرك."
 [[ar.blocks.items]]
 page = "steel"
-schematic = "steel"
+photo = "steel-coil-truck"
 title = "نقل لفائف وألواح الحديد"
 text = "تريلات سطحة: اللفائف مربوطة بالسلاسل، والألواح مرصوصة مسطحة."
 [[ar.blocks.items]]
 page = "containers"
-schematic = "containers"
+photo = "container-truck"
 title = "نقل الحاويات من الميناء"
 text = "حاويات 20 و40 قدمًا من الميناء إلى المستودع أو الموقع."
 
@@ -262,12 +262,12 @@ title = "Heavy equipment by lowbed"
 text = "Multi-axle lowbeds, with a route and height check before departure."
 [[en.blocks.items]]
 page = "steel"
-schematic = "steel"
+photo = "steel-coil-truck"
 title = "Steel coils and plates"
 text = "Flatbed trailers: coils chained down, plates stacked flat."
 [[en.blocks.items]]
 page = "containers"
-schematic = "containers"
+photo = "container-truck"
 title = "Containers from the port"
 text = "20 ft and 40 ft containers from the port to your warehouse or site."
 

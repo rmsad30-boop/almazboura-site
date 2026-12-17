@@ -158,6 +158,25 @@ cap = "تجهيز الحمولة للنقل"
 alt = "A crane loading a pipe onto a Volvo truck"
 cap = "Preparing a load for transport"
 
+[photos.steel-coil-truck.ar]
+alt = "لفة حديد على سطحة مقطورة، مسنودة على عوارض خشبية ومربوطة بأحزمة"
+cap = "صورة توضيحية: لفة حديد على سطحة مقطورة"
+[photos.steel-coil-truck.en]
+alt = "A steel coil on a flatbed trailer deck, resting on timber dunnage and strapped down"
+cap = "Illustrative photo: a steel coil on a flatbed deck"
+[photos.container-truck.ar]
+alt = "شاحنة تحمل حاوية بحرية بجانب رافعة شوكية"
+cap = "صورة توضيحية: شاحنة تحمل حاوية"
+[photos.container-truck.en]
+alt = "A truck carrying a shipping container, with a forklift beside it"
+cap = "Illustrative photo: a truck carrying a container"
+[photos.rebar-bundle.ar]
+alt = "أسياخ حديد تسليح مرصوصة"
+cap = "صورة توضيحية: أسياخ حديد التسليح"
+[photos.rebar-bundle.en]
+alt = "Stacked steel reinforcing bars"
+cap = "Illustrative photo: steel rebar"
+
 [photos.pipes-ramps.ar]
 alt = "أنابيب كبيرة القطر على مقطورات لوبد ومنحدراتها مرفوعة"
 cap = "أنابيب كبيرة على مقطورات لوبد"

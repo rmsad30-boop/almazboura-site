@@ -35,6 +35,10 @@ PHOTOS = {
     "pipes-site": ("assets/img/Gallery_bb.jpg", None),
     "lowbed-crane": ("assets/img/Gallery_bg.jpg", None),
     "lowbed-sany": ("assets/img/Gallery_b2.jpg", None),
+    # Free stock photos (not our fleet); sources and licences in _src/PHOTO_CREDITS.md
+    "steel-coil-truck": ("assets/img/stock/steel-coil-truck.jpg", None),
+    "container-truck": ("assets/img/stock/container-truck.jpg", None),
+    "rebar-bundle": ("assets/img/stock/rebar-bundle.jpg", None),
     "video-poster": ("_src/video-poster.png", None),
 }
 

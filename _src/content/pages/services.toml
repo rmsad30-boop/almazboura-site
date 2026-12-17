@@ -32,17 +32,17 @@ title = "نقل المعدات الثقيلة باللوبد"
 text = "حفارات ورافعات ومعدات إنشاء على لوبد متعدد المحاور، مع دراسة المسار والارتفاعات."
 [[ar.blocks.items]]
 page = "steel"
-schematic = "steel"
+photo = "steel-coil-truck"
 title = "نقل لفائف وألواح الحديد بالتريلات السطحة"
 text = "لفائف مسنودة ومربوطة بالسلاسل، وألواح مرصوصة مسطحة ومثبتة."
 [[ar.blocks.items]]
 page = "steel-rebar"
-schematic = "rebar"
+photo = "rebar-bundle"
 title = "نقل حديد التسليح بالتريلات السطحة"
 text = "حزم مرصوصة على طول التريلا ومثبتة بأحزمة الشد والسلاسل."
 [[ar.blocks.items]]
 page = "containers"
-schematic = "containers"
+photo = "container-truck"
 title = "نقل الحاويات من الميناء"
 text = "حاويات 20 و40 قدمًا من الميناء إلى المستودع أو موقع المشروع."
 
@@ -121,17 +121,17 @@ title = "Heavy equipment by lowbed"
 text = "Drill rigs, cranes and construction machines on multi-axle lowbeds, with a route and height study."
 [[en.blocks.items]]
 page = "steel"
-schematic = "steel"
+photo = "steel-coil-truck"
 title = "Steel coils and plates on flatbeds"
 text = "Coils chocked and chained down, plates stacked flat and secured."
 [[en.blocks.items]]
 page = "steel-rebar"
-schematic = "rebar"
+photo = "rebar-bundle"
 title = "Rebar on flatbeds"
 text = "Bundles stacked along the trailer and secured with ratchet straps and chains."
 [[en.blocks.items]]
 page = "containers"
-schematic = "containers"
+photo = "container-truck"
 title = "Containers from the port"
 text = "20 ft and 40 ft containers from the port to your warehouse or project site."
 
