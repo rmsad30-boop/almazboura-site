@@ -593,6 +593,7 @@ def org_node(lang):
         "image": DOMAIN + "/assets/img/v3/og-home.jpg",
         "email": SITE["email"],
         "telephone": SITE["phone1"],
+        "vatID": SITE["vat_number"],
         "address": {"@type": "PostalAddress", "addressLocality": t(lang, "city"), "addressCountry": "SA"},
         "areaServed": {"@type": "Country", "name": t(lang, "country")},
         "contactPoint": [{"@type": "ContactPoint", "telephone": SITE["phone1"], "contactType": "sales",
@@ -678,7 +679,9 @@ def footer(lang):
             f'<li><a href="mailto:{SITE["email"]}">{SITE["email"]}</a></li>'
             f'<li>{esc(t(lang, "hours"))}</li><li>{esc(t(lang, "location"))}</li>'
             f'<li><a href="{SITE["linkedin"]}" rel="noopener">{icon("linkedin")}<span>LinkedIn</span></a></li></ul></div>'
-            f'</div><div class="wrap ftr-base"><p>© {year} {esc(t(lang, "name_full"))}. {esc(t(lang, "rights"))}</p></div></footer>'
+            f'</div><div class="wrap ftr-base"><p>© {year} {esc(t(lang, "name_full"))}. {esc(t(lang, "rights"))}</p>'
+            f'<p class="ftr-ids"><span>{esc(t(lang, "cr_label"))}: <bdi dir="ltr">{SITE["cr_number"]}</bdi></span>'
+            f'<span>{esc(t(lang, "vat_label"))}: <bdi dir="ltr">{SITE["vat_number"]}</bdi></span></p></div></footer>'
             f'<nav class="abar" aria-label="{esc(t(lang, "abar_label"))}">'
             f'<a href="tel:{SITE["phone1"]}">{icon("phone")}<span>{esc(t(lang, "abar_call"))}</span></a>'
             f'<a href="https://wa.me/{SITE["whatsapp"]}" rel="noopener">{icon("whatsapp")}<span>{esc(t(lang, "abar_wa"))}</span></a>'

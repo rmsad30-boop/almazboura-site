@@ -443,6 +443,8 @@ html[dir="rtl"] .qf input[dir="ltr"] { text-align: right; }
 .ftr-brand b { color: #fff; }
 .ftr-brand p { max-width: 40ch; }
 .ftr-base { padding-block: 20px 28px; border-top: 1px solid #3a4048; font-size: 0.875rem; }
+.ftr-base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; }
+.ftr-ids { display: flex; flex-wrap: wrap; gap: 4px 24px; }
 @media (max-width: 899px) { .ftr-in { grid-template-columns: repeat(2, minmax(0, 1fr)); } .ftr-brand { grid-column: 1 / -1; } }
 @media (max-width: 499px) { .ftr-in { grid-template-columns: 1fr; } }
 
