@@ -1,4 +1,4 @@
-# Fleet and equipment. Types only: no truck counts (the 130+ figure is unverified).
+# Fleet and equipment. Types only: no truck counts (the home page shows 66 trucks, confirmed by Ahmed 2026-12-17).
 id = "fleet"
 slug = "fleet/"
 parent = "home"

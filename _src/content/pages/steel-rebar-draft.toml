@@ -1,7 +1,6 @@
-# DRAFT, NOT BUILT (draft = true). The earlier steel page (rebar and structural steel), kept for when the owner
-# confirms the company carries rebar or structural steel. Company papers so far show steel coils and plates only
-# (see steel.toml). To publish: confirm with the owner, merge what is true into steel.toml, keep one page per topic.
-draft = true
+# Service page: rebar on flatbed trailers. Ahmed confirmed in chat on 2026-12-17 that the company carries rebar.
+# Structural steel is NOT confirmed: do not add it. Steel coils and plates have their own page (steel.toml).
+# The file keeps its old name (steel-rebar-draft.toml) so history stays readable; it is built now.
 id = "steel-rebar"
 slug = "services/rebar-flatbed/"
 parent = "services"
@@ -12,14 +11,14 @@ og = "home"
 nav = "حديد التسليح"
 crumb = "نقل حديد التسليح"
 title = "نقل حديد التسليح بتريلا سطحة في السعودية | المزبورة"
-description = "نقل حديد التسليح والحديد الإنشائي على تريلات سطحة بطول 12–13 م، مع رص الحزم وتثبيتها بالأحزمة والسلاسل، ورافعات شوكية للتحميل في الساحات. اطلب عرض سعر."
+description = "نقل حديد التسليح على تريلات سطحة بطول 12–13 م، مع رص الحزم وتثبيتها بالأحزمة والسلاسل، ورافعات شوكية للتحميل في الساحات. اطلب عرض سعر."
 h1 = "نقل حديد التسليح بالتريلات السطحة"
 service_type = "نقل حديد التسليح"
 
 [[ar.blocks]]
 type = "page_head"
-lead = "ننقل حديد التسليح والحديد الإنشائي من المصانع والساحات إلى مواقع المشاريع، على تريلات سطحة بطول 12 إلى 13 مترًا. نرص الحزم ونثبتها بالأحزمة والسلاسل قبل أن تتحرك الشاحنة."
-schematic = "steel"
+lead = "ننقل حديد التسليح من المصانع والساحات إلى مواقع المشاريع، على تريلات سطحة بطول 12 إلى 13 مترًا. نرص الحزم ونثبتها بالأحزمة والسلاسل قبل أن تتحرك الشاحنة."
+schematic = "rebar"
 cargo = "steel"
 [[ar.blocks.facts]]
 k = "المقطورة"
@@ -37,8 +36,7 @@ heading = "ما الذي ننقله"
 html = """
 <ul>
 <li><strong>حديد التسليح</strong> في حزم مربوطة، من المصنع أو الساحة إلى موقع الصب.</li>
-<li><strong>الحديد الإنشائي</strong> مثل حديد الزوايا.</li>
-<li><strong>لفائف الحديد</strong>: نؤكد طريقة التحميل والتثبيت بعد معرفة وزن اللفة وقطرها وعددها.</li>
+<li><strong>لفائف وألواح الحديد</strong>: لها صفحة خاصة، «نقل لفائف وألواح الحديد».</li>
 </ul>
 <p>نستخدم التريلات السطحة، أي المقطورات المسطحة الطويلة التي تسحبها شاحنة، لأن طول المنصة يناسب أطوال الحديد ويسمح بتوزيع الحزم على طولها.</p>
 """
@@ -67,7 +65,7 @@ heading = "لعرض سعر دقيق، أرسل لنا"
 cta = "اطلب عرض سعر لنقل حديد التسليح"
 cargo = "steel"
 items = [
-  "نوع الحديد: تسليح أو إنشائي أو لفائف",
+  "نوع الحديد: تسليح أو لفائف أو ألواح",
   "الوزن الإجمالي بالطن",
   "طول القطع أو الحزم",
   "عدد الحزم، أو عدد اللفائف ووزن اللفة وقطرها",
@@ -115,6 +113,9 @@ a = "لدينا رافعات شوكية من 3 إلى 10 أطنان للتحمي
 type = "links"
 heading = "خدمات أخرى"
 [[ar.blocks.items]]
+page = "steel"
+text = "نقل لفائف وألواح الحديد"
+[[ar.blocks.items]]
 page = "pipes"
 text = "نقل المواسير وأنابيب المياه"
 [[ar.blocks.items]]
@@ -134,17 +135,17 @@ text = "أرسل النوع والوزن والأطوال والمسار، ون�
 cargo = "steel"
 
 [en]
-nav = "Steel and rebar"
-crumb = "Steel and rebar transport"
-title = "Rebar and Steel Flatbed Transport, Saudi Arabia | Al Mazboura"
-description = "Rebar and structural steel on 12–13 m flatbed trailers, with bundles stacked and secured by straps and chains, and forklifts for yard loading. Request a quote."
-h1 = "Rebar and steel transport on flatbed trailers"
-service_type = "Steel and rebar flatbed transport"
+nav = "Rebar"
+crumb = "Rebar transport"
+title = "Rebar Flatbed Transport, Saudi Arabia | Al Mazboura"
+description = "Rebar on 12–13 m flatbed trailers, with bundles stacked and secured by straps and chains, and forklifts for yard loading. Request a quote."
+h1 = "Rebar transport on flatbed trailers"
+service_type = "Rebar flatbed transport"
 
 [[en.blocks]]
 type = "page_head"
-lead = "We carry rebar and structural steel from mills and yards to project sites on flatbed trailers 12 to 13 m long. Bundles are stacked and secured with straps and chains before the truck moves."
-schematic = "steel"
+lead = "We carry rebar from mills and yards to project sites on flatbed trailers 12 to 13 m long. Bundles are stacked and secured with straps and chains before the truck moves."
+schematic = "rebar"
 cargo = "steel"
 [[en.blocks.facts]]
 k = "Trailer"
@@ -162,8 +163,7 @@ heading = "What we carry"
 html = """
 <ul>
 <li><strong>Rebar</strong> in tied bundles, from the mill or yard to the pour site.</li>
-<li><strong>Structural steel</strong> such as steel angles.</li>
-<li><strong>Steel coils</strong>: we confirm the loading and securing method once we know the coil weight, diameter and count.</li>
+<li><strong>Steel coils and plates</strong>: they have their own page, "Steel coils and plates on flatbeds".</li>
 </ul>
 <p>We use flatbed trailers because the long deck suits steel lengths and lets the bundles be spread along it.</p>
 """
@@ -192,7 +192,7 @@ heading = "For an accurate quote, send us"
 cta = "Request a steel transport quote"
 cargo = "steel"
 items = [
-  "Steel type: rebar, structural or coils",
+  "Steel type: rebar, coils or plates",
   "Total weight in tonnes",
   "Length of the pieces or bundles",
   "Number of bundles, or number of coils with coil weight and diameter",
@@ -239,6 +239,9 @@ a = "We have forklifts from 3 to 10 tonnes for loading and unloading inside yard
 [[en.blocks]]
 type = "links"
 heading = "Other services"
+[[en.blocks.items]]
+page = "steel"
+text = "Steel coils and plates transport"
 [[en.blocks.items]]
 page = "pipes"
 text = "Pipe transport"

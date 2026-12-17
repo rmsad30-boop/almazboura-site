@@ -201,6 +201,12 @@ def schematic_tile(kind, L, uid):
         load = ('<g class="sx-end"><circle cx="135" cy="155" r="62"/><circle cx="135" cy="155" r="50" class="sx-thin"/>'
                 '<circle cx="265" cy="155" r="62"/><circle cx="265" cy="155" r="50" class="sx-thin"/></g>'
                 '<g class="sx-strap"><path d="M64 218 V155 A71 71 0 0 1 135 84 H265 A71 71 0 0 1 336 155 V218"/></g>')
+    elif kind == "rebar":  # side close-up: tied bar bundles stacked along the deck on dunnage, strapped
+        rig = ('<g class="sx-line"><path d="M20 284 H380" class="sx-thin"/><rect x="20" y="214" width="360" height="12"/></g>'
+               '<g class="sx-wheel">' + "".join(f'<circle cx="{x}" cy="258" r="24"/>' for x in (262, 320)) + '</g>')
+        load = ('<g class="sx-dunnage">' + "".join(f'<rect x="{x}" y="204" width="16" height="10"/>' for x in (44, 192, 340)) + '</g>'
+                '<g class="sx-plate">' + "".join(f'<rect x="28" y="{y}" width="344" height="7" rx="3"/>' for y in range(194, 130, -9)) + '</g>'
+                '<g class="sx-strap"><path d="M104 126 V214 M200 126 V214 M296 126 V214"/></g>')
     else:  # steel, side close-up: a coil lying eye-crosswise in its cradle, chained; plates flat on dunnage
         rig = ('<g class="sx-line"><path d="M20 284 H380" class="sx-thin"/><rect x="20" y="214" width="360" height="12"/></g>'
                '<g class="sx-wheel">' + "".join(f'<circle cx="{x}" cy="258" r="24"/>' for x in (262, 320)) + '</g>')
@@ -250,6 +256,19 @@ def schematic(kind, lang, tile=False):
                 '<g class="sx-line"><rect x="704" y="142" width="172" height="8"/></g>'
                 + steel_coil(790, 82, 52, 142, 112, 16, 76)
                 + lbl(790, 178, L["end"]) + lbl(400, 44, L["side"]))
+    elif kind == "rebar":  # side view: tied bar bundles along the deck on dunnage, strapped; on the right a bundle end view
+        bars = "".join(f'<circle cx="{790 + dx}" cy="{y}" r="7"/>'
+                       for y, xs in ((128, (-42, -28, -14, 0, 14, 28, 42)), (116, (-35, -21, -7, 7, 21, 35)),
+                                     (104, (-28, -14, 0, 14, 28)), (92, (-21, -7, 7, 21)))
+                       for dx in xs)
+        body = ('<g class="sx-dunnage">' + "".join(f'<rect x="{x}" y="132" width="14" height="8"/>' for x in (170, 393, 616)) + '</g>'
+                '<g class="sx-plate">' + "".join(f'<rect x="156" y="{y}" width="488" height="6" rx="3"/>' for y in (125, 118, 111, 104, 97)) + '</g>'
+                '<g class="sx-strap">' + "".join(f'<path d="M{x} 92 V146"/>' for x in (240, 400, 560)) + '</g>'
+                '<g class="sx-line"><rect x="704" y="142" width="172" height="8"/></g>'
+                '<g class="sx-dunnage"><rect x="740" y="135" width="14" height="7"/><rect x="826" y="135" width="14" height="7"/></g>'
+                '<g class="sx-end">' + bars + '</g>'
+                '<g class="sx-strap"><path d="M740 135 L760 82 H820 L840 135"/></g>'
+                + lbl(790, 178, L["end"]) + lbl(400, 72, L["side"]))
     uid = f"sx-{kind}-{lang}-{next(SX_IDS)}"
     vbw = 680 if kind == "containers" else 900
     if tile:

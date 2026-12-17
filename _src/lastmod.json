@@ -1,7 +1,7 @@
 {
  "/": {
   "date": "2026-12-17",
-  "hash": "904894fe84c73f82c5a58fdde47e95d6d2016cd47a04ddbe0046dd16e1dee1ff"
+  "hash": "5bc5136456325d2b44f507432a34a2c8b76a964fad5319a86798697c5fe4716e"
  },
  "/about/": {
   "date": "2026-12-17",
@@ -9,7 +9,7 @@
  },
  "/en/": {
   "date": "2026-12-17",
-  "hash": "283a4798ed28986d9863a2c317461cbad0f7c44c6788483cb4615069bcf363f2"
+  "hash": "b9303723a7eb1df1ad2ac910da709814ce84a68c203441a5c261e1ee5b4678d4"
  },
  "/en/about/": {
   "date": "2026-12-17",
@@ -37,7 +37,7 @@
  },
  "/en/services/": {
   "date": "2026-12-17",
-  "hash": "bb417e6ef9a6661da358a26f6bd9889787c8a12d9e80ba5b9765bab3fa6a8964"
+  "hash": "9976a10e8984a99c78431bf2a7f2277f19476bec4d6d82d6bc4bfe6e83ff1fb4"
  },
  "/en/services/container-transport/": {
   "date": "2026-12-17",
@@ -51,9 +51,13 @@
   "date": "2026-12-17",
   "hash": "c773e386f98d9de642e59c3ca97b6c793ca36441728d718c9e8de935eac3d409"
  },
+ "/en/services/rebar-flatbed/": {
+  "date": "2026-12-17",
+  "hash": "330cdec24420fde2cd001689384d44bee86b8f31ea801dea50b37803b33dd3d1"
+ },
  "/en/services/steel-coil-flatbed/": {
   "date": "2026-12-17",
-  "hash": "0999457f7909017b2475ad083555f6323fda6c7528f273e644de7c6bb68cd2d6"
+  "hash": "42f934056498698a672b230798a13b9274d6bda5d3bd447d08aae9429381b328"
  },
  "/faq/": {
   "date": "2026-12-17",
@@ -77,7 +81,7 @@
  },
  "/services/": {
   "date": "2026-12-17",
-  "hash": "1fae8156fcd916739c4a96f821d06fa0419b80bea0f1a0435649df18f587a34b"
+  "hash": "5ef118f3ccc8d996ddf4107a3f7142f5f2d53fab7612c333a3e9bd2b0c300695"
  },
  "/services/container-transport/": {
   "date": "2026-12-17",
@@ -91,8 +95,12 @@
   "date": "2026-12-17",
   "hash": "b0c90095b523cd86c563b478bf006d87c25d928a15b45dfb2fea82e07070da09"
  },
+ "/services/rebar-flatbed/": {
+  "date": "2026-12-17",
+  "hash": "d9db461e686afa49c0c0b86b977ae435012ab1536bd3ee0a134efe151c11337f"
+ },
  "/services/steel-coil-flatbed/": {
   "date": "2026-12-17",
-  "hash": "4895ca3b75f544e6e200c019ce4b0b46e773d986a6ac8b86e67a2100f1e7670e"
+  "hash": "25254395bc99533b2a5726df287ad58f6e3e312f319905cb05c407d84b1df5d1"
  }
 }

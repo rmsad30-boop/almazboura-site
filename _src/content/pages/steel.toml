@@ -1,6 +1,6 @@
 # Service page: steel coils and steel plates on flatbed trailers. Evidence: company waybills ("Steel Coil",
 # "Steel Plates") and tax invoices for steel transport from the west (Jeddah, Jeddah port, Yanbu) to the Eastern Province.
-# Rebar and structural steel are NOT evidenced: that text is kept, unbuilt, in steel-rebar-draft.toml.
+# Rebar has its own page (steel-rebar-draft.toml, built; Ahmed confirmed rebar 2026-12-17). Structural steel is NOT confirmed.
 # Do not add customers, orders, prices, capacities, coil weights or certificates. Routes only as written below.
 # Primary phrases (C_seo.md): AR "نقل لفائف الحديد" / "تريلا سطحة" (never "نقل حديد" or "سطحة" alone);
 # EN "steel coil / flatbed transport saudi". No company photo of a steel load yet: the page uses a labelled drawing.

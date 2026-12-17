@@ -235,6 +235,19 @@ end = "Detail: coil chocked"
 deck = "Flatbed trailer, 12–13 m"
 cap = "In the drawing, each coil is chocked on both sides so it cannot roll and is chained down; the plates lie flat and are strapped. Diagram, not to scale."
 
+[schematics.rebar.ar]
+title = "رسم توضيحي: حزم حديد تسليح مرصوصة على طول تريلا سطحة فوق فواصل خشبية، ومثبتة بأحزمة الشد"
+side = "منظر جانبي: حزم مرصوصة ومربوطة"
+end = "تفصيل: مقطع حزمة"
+deck = "تريلا سطحة 12–13 م"
+cap = "في الرسم: حزم حديد التسليح مرصوصة على طول التريلا فوق فواصل، ومثبتة بأحزمة الشد في أكثر من نقطة. رسم توضيحي بغير مقياس."
+[schematics.rebar.en]
+title = "Diagram: rebar bundles stacked along a flatbed trailer on dunnage and secured with ratchet straps"
+side = "Side view: bundles stacked and strapped"
+end = "Detail: bundle cross-section"
+deck = "Flatbed trailer, 12–13 m"
+cap = "In the drawing, rebar bundles lie along the trailer on dunnage and are strapped down at several points. Diagram, not to scale."
+
 [schematics.containers.ar]
 title = "رسم توضيحي: حاويتان 20 قدمًا على مقطورة مسطحة"
 box = "حاوية 20 قدمًا (6.06 م)"

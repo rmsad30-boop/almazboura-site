@@ -22,14 +22,14 @@ anchor = "home"
 alias = "top"
 badge = "{?quote_24h:عرض سعر تفصيلي خلال 24 ساعة عمل|}"
 h1_html = 'شركة المزبورة <span class="hl">للخدمات اللوجستية</span>'
-lead = "شركة نقل معدات ثقيلة وأنابيب مياه مقرها الرياض. ننقل المواسير والمعدات الثقيلة ولفائف وألواح الحديد والحاويات على لوبد متعدد المحاور وتريلات سطحة، مع تخطيط المسار وتنسيق التصاريح وتثبيت آمن للحمولة."
+lead = "شركة نقل معدات ثقيلة وأنابيب مياه مقرها الرياض. ننقل المواسير والمعدات الثقيلة ولفائف وألواح الحديد وحديد التسليح والحاويات على لوبد متعدد المحاور وتريلات سطحة، مع تخطيط المسار وتنسيق التصاريح وتثبيت آمن للحمولة."
 chips = ["{?support_24_7:خدمة عملاء 24/7|}", "في جميع أنحاء المملكة", "{?live_tracking:تتبّع لحظي|}"]
 
 [[ar.blocks]]
 type = "stats"
 when = "figures"
 [[ar.blocks.items]]
-n = "130+"
+n = "66"
 label = "شاحنة عاملة"
 [[ar.blocks.items]]
 n = "30,000+"
@@ -198,14 +198,14 @@ anchor = "home"
 alias = "top"
 badge = "{?quote_24h:A detailed quote within 24 business hours|}"
 h1_html = 'Al Mazboura <span class="hl">Logistics Company</span>'
-lead = "A Riyadh-based heavy transport company for water pipes and heavy equipment. We move pipes, machinery, steel coils and plates, and containers on multi-axle lowbeds and flatbed trailers, with route planning, permit coordination and secure tie-down."
+lead = "A Riyadh-based heavy transport company for water pipes and heavy equipment. We move pipes, machinery, steel coils and plates, rebar, and containers on multi-axle lowbeds and flatbed trailers, with route planning, permit coordination and secure tie-down."
 chips = ["{?support_24_7:24/7 customer service|}", "Across the Kingdom", "{?live_tracking:Live tracking|}"]
 
 [[en.blocks]]
 type = "stats"
 when = "figures"
 [[en.blocks.items]]
-n = "130+"
+n = "66"
 label = "Trucks in operation"
 [[en.blocks.items]]
 n = "30,000+"
