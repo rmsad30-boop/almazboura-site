@@ -488,6 +488,9 @@ def render_contact(b, lang, ctx):
              f'<li>{icon("clock")}<div><b>{esc(t(lang, "hours_label"))}</b><span>{esc(t(lang, "hours"))}</span></div></li>'
              f'<li>{icon("pin")}<div><b>{esc(t(lang, "location_label"))}</b><span>{esc(t(lang, "location"))}</span>'
              f'<a href="{c["map_url"]}&amp;hl={lang}" rel="noopener">{esc(t(lang, "map_open"))}</a></div></li></ul>')
+    inner += (f'<div class="map-embed"><iframe src="{c["map_embed"].replace("{lang}", lang)}" '
+              f'title="{esc(t(lang, "location_label"))}" loading="lazy" allowfullscreen '
+              f'referrerpolicy="strict-origin-when-cross-origin"></iframe></div>')
     if b.get("button"):
         inner += f'<p class="sec-more"><a class="btn btn--red" href="{path_of("quote", lang)}#quote">{esc(b["button"])}</a></p>'
     return section(b, inner)

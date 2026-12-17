@@ -358,6 +358,9 @@ html[lang="en"] .cta h2 { font-size: clamp(2rem, 1.5rem + 1.6vw, 2.75rem); }
 .channels li > div { min-width: 0; }
 .channels .ic { width: 24px; height: 24px; margin-top: 4px; color: var(--red); }
 .channels b { display: block; margin-bottom: 2px; }
+.map-embed { margin-top: 40px; aspect-ratio: 16 / 7; border: 1px solid var(--rule); border-radius: 2px; overflow: hidden; background: var(--steel); }
+.map-embed iframe { display: block; width: 100%; height: 100%; border: 0; }
+@media (max-width: 699px) { .map-embed { aspect-ratio: 4 / 3; } }
 .channels a, .channels span { display: block; width: fit-content; }
 .channels a { font-weight: 600; text-decoration-color: var(--red); max-width: 100%; overflow-wrap: anywhere; }
 .channels span { color: #3a4048; }

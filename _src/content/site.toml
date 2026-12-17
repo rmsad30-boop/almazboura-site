@@ -11,7 +11,9 @@ phone2 = "+966500437751"
 phone2_display = "050 043 7751"
 whatsapp = "966548874072"
 linkedin = "https://www.linkedin.com/company/almazbura-logistics"
-map_url = "https://www.google.com/maps/search/?api=1&amp;query=24.61856677817916,46.83701625938186"
+map_url = "https://maps.google.com/?cid=8739406226043414462"
+# Google Maps embed of the company place (from Ahmed, 2026-12-17); {lang} is replaced by ar / en.
+map_embed = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3627.148482259255!2d46.837016299999995!3d24.6185668!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2fa7eab6ec18e9%3A0x79489ba8c327a7be!2z2LTYsdmD2Kkg2KfZhNmF2LLYqNmI2LHYqSDZhNmE2K7Yr9mF2KfYqiDYp9mE2YTZiNis2LPYqtmK2Kk!5e0!3m2!1s{lang}!2ssa!4v1797494282939!5m2!1s{lang}!2ssa"
 
 # Header navigation (page ids). The quote page is the red button.
 nav = ["services", "fleet", "projects", "about", "faq"]
