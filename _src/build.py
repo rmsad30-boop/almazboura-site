@@ -486,7 +486,7 @@ def render_contact(b, lang, ctx):
              f'<li>{icon("whatsapp")}<div><b>{esc(t(lang, "whatsapp"))}</b><a href="https://wa.me/{c["whatsapp"]}" rel="noopener" dir="ltr">{c["phone1_display"]}</a></div></li>'
              f'<li>{icon("mail")}<div><b>{esc(t(lang, "email"))}</b><a href="mailto:{c["email"]}">{esc(c["email"]).replace("@", "<wbr>@")}</a></div></li>'
              f'<li>{icon("clock")}<div><b>{esc(t(lang, "hours_label"))}</b><span>{esc(t(lang, "hours"))}</span></div></li>'
-             f'<li>{icon("pin")}<div><b>{esc(t(lang, "location_label"))}</b><span>{esc(t(lang, "location"))}</span>'
+             f'<li>{icon("pin")}<div><b>{esc(t(lang, "location_label"))}</b><span>{esc(t(lang, "location"))}</span><span class="addr">{esc(t(lang, "address"))}</span>'
              f'<a href="{c["map_url"]}&amp;hl={lang}" rel="noopener">{esc(t(lang, "map_open"))}</a></div></li></ul>')
     inner += (f'<div class="map-embed"><iframe src="{c["map_embed"].replace("{lang}", lang)}" '
               f'title="{esc(t(lang, "location_label"))}" loading="lazy" allowfullscreen '
@@ -594,7 +594,8 @@ def org_node(lang):
         "email": SITE["email"],
         "telephone": SITE["phone1"],
         "vatID": SITE["vat_number"],
-        "address": {"@type": "PostalAddress", "addressLocality": t(lang, "city"), "addressCountry": "SA"},
+        "address": {"@type": "PostalAddress", "streetAddress": t(lang, "address").split(t(lang, "city"))[0].rstrip("، ,"),
+                    "addressLocality": t(lang, "city"), "postalCode": "14322", "addressCountry": "SA"},
         "areaServed": {"@type": "Country", "name": t(lang, "country")},
         "contactPoint": [{"@type": "ContactPoint", "telephone": SITE["phone1"], "contactType": "sales",
                           "areaServed": "SA", "availableLanguage": ["ar", "en"]},
@@ -677,7 +678,7 @@ def footer(lang):
             f'<li><a href="tel:{SITE["phone1"]}" dir="ltr">{SITE["phone1_display"]}</a></li>'
             f'<li><a href="tel:{SITE["phone2"]}" dir="ltr">{SITE["phone2_display"]}</a></li>'
             f'<li><a href="mailto:{SITE["email"]}">{SITE["email"]}</a></li>'
-            f'<li>{esc(t(lang, "hours"))}</li><li>{esc(t(lang, "location"))}</li>'
+            f'<li>{esc(t(lang, "hours"))}</li><li>{esc(t(lang, "address"))}</li>'
             f'<li><a href="{SITE["linkedin"]}" rel="noopener">{icon("linkedin")}<span>LinkedIn</span></a></li></ul></div>'
             f'</div><div class="wrap ftr-base"><p>© {year} {esc(t(lang, "name_full"))}. {esc(t(lang, "rights"))}</p>'
             f'<p class="ftr-ids"><span>{esc(t(lang, "cr_label"))}: <bdi dir="ltr">{SITE["cr_number"]}</bdi></span>'

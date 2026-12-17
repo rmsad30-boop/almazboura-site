@@ -364,6 +364,7 @@ html[lang="en"] .cta h2 { font-size: clamp(2rem, 1.5rem + 1.6vw, 2.75rem); }
 .channels a, .channels span { display: block; width: fit-content; }
 .channels a { font-weight: 600; text-decoration-color: var(--red); max-width: 100%; overflow-wrap: anywhere; }
 .channels span { color: #3a4048; }
+.channels .addr { margin-top: 2px; font-size: 0.9375rem; }
 @media (min-width: 900px) { .channels { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (min-width: 1200px) { .channels { grid-template-columns: repeat(2, minmax(0, 1fr)) max-content repeat(2, minmax(0, 1fr)); } }
 
